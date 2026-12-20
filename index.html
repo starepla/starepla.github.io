@@ -17,7 +17,7 @@ nav{margin-left:auto;gap:clamp(18px,3.4vw,50px)}nav a:first-child{color:inherit}
 nav a,button,a{font-weight:500}#theme{line-height:1}small,.legend,.note,.toolset i,figcaption,#profiles span,footer{font:13px/1.5 var(--mono);letter-spacing:0}
 small{font-weight:600;color:var(--red)}small:before{display:none}
 h1,h2,h3,#analysis strong{font:600 clamp(29px,3.1vw,42px)/1.1 Arial,sans-serif;letter-spacing:-.05em}
-h1{font-size:clamp(58px,7.7vw,106px);letter-spacing:-.078em;margin:20px 0 26px;font-weight:600;line-height:1.03}
+h1{font-size:clamp(58px,7.7vw,106px);letter-spacing:-.047em;word-spacing:.055em;margin:20px 0 26px;font-weight:600;line-height:1.03}
 .intro{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:5%;padding:56px 0 62px}
 .identity p,.pair p{font-size:clamp(17px,1.42vw,21px);line-height:1.55;letter-spacing:-.016em;margin:0 0 30px;max-width:55ch}
 .identity p{max-width:46ch}.identity small{text-transform:uppercase;letter-spacing:.06em}
@@ -338,6 +338,7 @@ $('saveText').onclick=()=>{
 keys()
 if(location.protocol==='https:' && location.hostname.endsWith('.github.io')){
  let badge=new Image()
+ badge.onerror=()=>{$('visits').textContent='Görüntüleme sayısı alınamadı'}
  badge.referrerPolicy='no-referrer';badge.alt='Sayfa görüntüleme sayısı'
  badge.onload=()=>{let note=document.createElement('a');note.href='https://hits.sh/privacy/';note.textContent='Hits.sh ↗';note.rel='noopener noreferrer';note.title='Sayfa görüntülemeleri sayılır. Tekil kişi sayısı değildir.';$('visits').append(badge,' ',note)}
  badge.src='https://hits.sh/'+location.hostname+'.svg?style=flat-square&label=G%C3%B6r%C3%BCnt%C3%BCleme&color=1749d9&labelColor=273248'
