@@ -1,0 +1,204 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Alper Yıldız · Türkoloji ve Dijital Sosyal Bilimler</title>
+<style>
+:root{--bg:#faf8f2;--paper:#fffefa;--ink:#192c40;--red:#932e41;--line:#dcd9d1;--muted:#505e68;--wash:#f6eae6}
+.dark{--bg:#12202e;--paper:#192a3a;--ink:#f6f1e8;--red:#ffabb4;--line:#3c4a55;--muted:#c0ccd4;--wash:#392e39;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Segoe UI',Arial,sans-serif}header,footer,nav,.row,.top{display:flex;align-items:center;gap:22px;flex-wrap:wrap}header,footer,.top{justify-content:space-between}header,main,footer{width:min(1120px,89%);margin:auto}header{padding:22px 0;border-bottom:1px solid var(--line)}a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}button{background:none;border:0;padding:0}nav,a,.btn,button{font-weight:600;font-size:15px}nav{gap:30px}a:hover,button:hover,nav a:first-child,.accent{color:var(--red)}.logo{font: bold 25px Georgia;letter-spacing:-1px}.logo span{color:var(--red)}svg{vertical-align:middle}#theme{border-left:1px solid var(--line);padding-left:22px}
+.hero{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;padding:36px 0 40px;gap:2%}small{color:var(--red);letter-spacing:2px;font:bold 12px Arial}small:before{content:'';display:inline-block;width:34px;border-top:2px solid;vertical-align:middle;margin-right:12px}h1,h2,h3{font:normal 40px/1.14 Georgia,'Times New Roman',serif;letter-spacing:-1.3px;margin:0}h1{font-size:clamp(55px,7vw,92px);letter-spacing:-4px;margin:9px 0 14px}p{color:var(--muted);margin:12px 0 23px}.hero p{font-size:19px;max-width:490px;line-height:1.65}.btn{background:#922f42;color:white!important;padding:12px 19px;border-radius:7px;display:inline-block}.btn:hover{background:#742036}.btn b{margin-left:14px}.hero svg{width:100%;color:var(--ink)}section{border-top:1px solid var(--line);padding:36px 0 54px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:26px}.card{border:1px solid var(--line);border-radius:12px;background:var(--paper);padding:25px;text-align:left;font-weight:400;transition:.2s}.card:hover{transform:translateY(-3px);border-color:var(--red)}.card svg{color:var(--red);background:var(--wash);padding:10px;border-radius:10px;width:49px;height:49px}.card .top{color:var(--red);font-size:23px}h3{font-size:27px;letter-spacing:-.7px;margin-top:20px}.card p{margin-bottom:0}footer{border-top:1px solid var(--line);padding:22px 0;font-size:14px}dialog{color:inherit;border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:28px;width:min(820px,95%);max-height:90dvh}dialog::backdrop{background:#0f203399}dialog h2{font-size:31px}#close{font-size:28px}textarea,input,select{background:var(--bg);border:1px solid var(--line);border-radius:6px;font:inherit;color:inherit;padding:8px;max-width:100%}textarea{width:100%;height:140px;resize:vertical}dialog .row{gap:14px;margin:12px 0;font-size:14px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:6px;border-bottom:1px solid var(--line);text-align:left;overflow-wrap:anywhere}#out{overflow:auto;max-height:340px}.kw td:first-child{text-align:right}.kw td:nth-child(2){color:var(--red);font-weight:bold;text-align:center}#status{margin:12px 0}#save{color:var(--red)}[hidden]{display:none!important}
+@media(max-width:820px){.grid,.hero{grid-template-columns:1fr}.hero svg{max-width:430px;margin:auto}.hero{padding-bottom:12px}nav{gap:15px}header{gap:10px}h2{font-size:32px}.hero p{font-size:17px}.row{gap:15px}.card{padding:20px}dialog{padding:16px}dialog h2{font-size:24px}.top{gap:6px}}
+#araclar h2{margin-top:12px}.bar,.presets,.workspace,#criteria{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.bar{background:var(--ink);color:var(--bg);padding:14px 20px;border-radius:9px;gap:20px}.bar button:hover{color:inherit;text-decoration:underline}.bar b{margin-right:auto}.presets{margin:22px 0;font-size:14px;gap:8px}.presets button{font-size:13px;padding:6px 10px;border-radius:20px;border:1px solid var(--line)}.presets button:hover,.presets .on{color:var(--red);background:var(--wash);border-color:var(--red)}.workspace{align-items:start;display:grid;grid-template-columns:315px minmax(0,1fr);gap:18px}
+#criteria,.results,#importer{background:var(--paper);padding:18px;border:1px solid var(--line);border-radius:10px}#criteria{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font:600 13px/1.6 'Segoe UI',sans-serif}#criteria .top,.check{grid-column:1/-1}#criteria input:not([type=checkbox]),#criteria select{width:100%;font-weight:400;margin-top:4px}#criteria b{font-size:16px}.workspace button,details a{color:var(--red)}button:disabled{opacity:.4;cursor:default}.scroll{overflow:auto}#hits td,thead th{white-space:nowrap;padding:9px 7px}thead th{color:var(--muted);font-size:12px}#hits tr:hover{background:var(--bg)}.results .top:last-child,details{margin-top:16px}#analysis{margin:16px 0;background:var(--wash);border-radius:8px;padding:16px;font-size:14px;overflow-wrap:anywhere}#analysis strong{display:block;font:26px Georgia;margin-bottom:6px;color:var(--red)}summary{cursor:pointer;font-weight:bold}#importer{margin-top:10px}#demo[hidden]{display:none}
+@media(max-width:950px){.workspace{grid-template-columns:minmax(0,1fr)}#criteria,.results{padding:12px}.bar{gap:10px}.bar b{width:100%}}</style>
+<header><a href="#" class="logo">Alper Yıldız<span>.</span></a><nav><a href="#">Ana sayfa</a><a href="#araclar">Sorgula</a><a href="#cards">Araçlar</a><button id="bio">Hakkımda</button><button id="theme" aria-label="Temayı değiştir"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button></nav></header>
+<main><div class="hero"><div><small>ARAŞTIRMA GÖREVLİSİ</small><h1>Alper Yıldız<span class="accent">.</span></h1><p>Türkoloji ve dijital sosyal bilimler alanında çalışıyorum. Burada Türkçe metinleri incelemek için geliştirdiğim hesaplamalı dil bilimi araçlarını paylaşıyorum.</p><div class="row"><a class="btn" href="#araclar">Sözcük sorgula <b>↓</b></a><a href="https://github.com/starepla" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+<svg viewBox="0 0 520 400" aria-label="Açık bir kitaptan yükselen sözcük ağı" role="img" id="art" fill="none" stroke="currentColor"></svg></div>
+<section id="araclar">
+<small>TÜRKOLOJİ LABORATUVARI</small>
+<h2>Türkçe Sözcük Sorgulama Motoru</h2>
+<p>Harf, hece ve ünlü örüntülerini birlikte arayın. Bir sözcüğün çözümlemesini görmek için sonuçtaki adına tıklayın.</p>
+<div class="bar"><b id="dataset"></b><button id="upload">Kendi metnimi kullan ↓</button><button id="demo">Örnek listeye dön</button></div>
+<div id="importer" hidden><textarea id="raw" placeholder="Metin veya sözcük listesi yapıştırın…" aria-label="Sorgu verisi"></textarea>
+<div class="row"><input type="file" id="txt" accept=".txt,text/plain" aria-label="UTF-8 TXT dosyası"><button class="btn" id="apply">Bu metni kullan</button></div><p id="warning" role="status">UTF-8 TXT · Metniniz tarayıcınızda kalır.</p></div>
+<div class="presets"><b>Hazır sorgular</b><button>3 heceli · -lık</button><button>Yalnız büyük uyuma uyan</button><button>CVC-CV-CVC</button><button>İkinci ünlüsü yuvarlak</button><button>Çift ünsüzle başlayan</button></div>
+<div class="workspace">
+<form id="criteria"><div class="top"><b>Filtreler</b><button type="button" id="wipe">Sıfırla</button></div>
+<label>Sonu<input id="end" placeholder="lık"></label>
+<label>İçerdiği harfler<input id="letters" placeholder="ö, ü"></label>
+<label>Başlangıç<input id="start" placeholder="gö"></label>
+<label>Hece sayısı<input id="num" type="number" min="1" placeholder="Tümü"></label>
+<label>Hece kalıbı<input id="pattern" placeholder="CVC-CV-CVC"></label>
+<label>Son hece<select id="closed"><option value="">Tümü</option><option>Açık</option><option>Kapalı</option></select></label>
+<label>Büyük ünlü uyumu<select id="big"></select></label>
+<label>Küçük ünlü uyumu<select id="little"></select></label>
+<label>Ünlünün sırası<input id="position" type="number" min="1" placeholder="Herhangi"></label>
+<label>Ünlü özelliği<select id="kind"><option value="">Tümü</option><option>Yuvarlak</option><option>Düz</option><option>Kalın</option><option>İnce</option><option>Dar</option><option>Geniş</option></select></label>
+<label class="check"><input id="pair" type="checkbox"> İlk iki harfi ünsüz</label>
+</form>
+<div class="results"><div class="top"><b id="total" aria-live="polite"></b><button id="csv">CSV indir ↓</button></div>
+<div id="analysis"></div><div class="scroll"><table><thead><tr><th>Sözcük</th><th>Heceler</th><th>Kalıp</th><th>Büyük uyum</th><th>Küçük uyum</th><th>Adet</th></tr></thead><tbody id="hits"></tbody></table></div>
+<div class="top"><button id="prev">← Önceki</button><span id="pages"></span><button id="next">Sonraki →</button></div></div></div>
+<details><summary>Yöntem, kapsam ve kaynaklar</summary>
+<p>Örnek liste, filtreleri denemek için elle seçilmiş biçimlerden oluşur. Kendi metninizde harf dizileri Türkçe küçük harfe çevrilerek sayılır. Kesme ve kısa çizgi sınır kabul edilir. Türk alfabesi dışındaki harfleri içeren diziler ve ünlüsüz biçimler atlanır. Â, î, û sırasıyla a, i, u gibi değerlendirilir. Ek ayrımı yapılmaz. “Sonu” alanı harf dizisini arar.</p>
+<p>V ünlü, C ünsüz harfi gösterir. Ğ bir C sayılır. İki ünlü arasındaki son ünsüz sonraki heceye katılır. Bitişik ünlüler ayrı hecelenir. Tek hecede uyum değerlendirilmez. Büyük uyumda ilk ünlüyle kalınlık ve incelik, küçük uyumda ardışık ünlüler arasındaki düzlük ve yuvarlaklık ilişkisi sınanır. Alıntılar, birleşikler ve ek istisnaları otomatik tanınmaz. Sonuçlar yazıdaki örüntüyü gösterir, sözcüğün kökeni veya doğruluğu hakkında hüküm vermez.</p>
+TDK · <a href="https://tdk.gov.tr/icerik/yazim-kurallari/hece-yapisi-ve-satir-sonunda-kelimelerin-bolunmesi/">Hece yapısı</a> · <a href="https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-unlu-uyumu/">Büyük ünlü uyumu</a> · <a href="https://tdk.gov.tr/icerik/yazim-kurallari/kucuk-unlu-uyumu/">Küçük ünlü uyumu</a></details>
+</section><section><h2>Derlem Atölyesi</h2><div class="grid" id="cards"></div></section></main>
+<footer>© 2026 Alper Yıldız<a href="#">Başa dön ↑</a></footer>
+<dialog id="panel"><div class="top"><h2 id="title"></h2><button id="close" aria-label="Kapat">×</button></div><p id="info"></p><div id="form"><div class="row"><button id="sample">Örnek metin</button><button id="load">TXT aç</button><input type="file" accept=".txt,text/plain" hidden id="file"><button id="clear">Sil</button></div><textarea id="source" aria-label="Kaynak metin" placeholder="Metninizi buraya yapıştırın…"></textarea><div class="row" id="opts"></div><div class="row"><button class="btn" id="run">Çözümle</button><button hidden id="save"></button></div><div id="status" role="status"></div><div id="out"></div></div></dialog>
+<script>
+const $=id=>document.getElementById(id)
+let seed=44,rand=()=> (seed=seed*16807%2147483647)/2147483647
+let art='<defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="currentColor" stroke="none"/></pattern></defs><ellipse cx="260" cy="193" rx="248" ry="175" fill="url(#dots)" opacity=".24" stroke="none"/>'
+for(let r of [113,167])art+='<circle cx="260" cy="205" r="'+r+'" opacity=".24" stroke-dasharray="3 5"/>'
+let nodes=[[260,311],[188,218],[297,224],[248,158],[138,140],[335,117],[389,179],[208,75],[100,206],[422,90],[280,38],[65,122],[357,248],[440,221],[151,53],[237,250]]
+for(let i=0;i<40;i++)nodes.push([65+rand()*390,55+rand()*207])
+nodes.forEach(([x,y],i)=>nodes.slice(0,i).forEach(([a,b],j)=>{if(Math.hypot(a-x,b-y)<(i<16?130:83))art+='<path d="M'+x+' '+y+' L'+a+' '+b+'" opacity="'+(i<16?.48:.2)+'" stroke-width=".85"/>'}))
+nodes.forEach(([x,y],i)=>art+='<circle cx="'+x+'" cy="'+y+'" r="'+(i<8?6:i<16?4:1.9)+'" fill="'+(i%3?'currentColor':'var(--red)')+'" stroke="var(--bg)"/>')
+for(let [x,y,s] of [[224,143,'anlam'],[88,125,'söz'],[314,98,'bağlam'],[396,166,'dil'],[145,204,'metin'],[304,219,'kavram']])art+='<text x="'+x+'" y="'+y+'" font-family="Georgia" font-style="italic" font-size="21" stroke="var(--bg)" stroke-width="6" paint-order="stroke" fill="var(--red)">'+s+'</text>'
+for(let side of [1,-1]){
+art+='<g transform="translate(260 0) scale('+side+' 1)"><path fill="currentColor" d="M0 368 Q12 368 17 361 L210 345 169 280 0 320Z"/>'
+for(let i=0;i<14;i++)art+='<path fill="var(--bg)" stroke-width=".9" d="M0 '+(361-i*.65)+' Q68 '+(345-i*3)+'  '+(206-i*1.6)+' '+(339-i*1.55)+' L148 259 Q63 248 0 306Z"/>'
+art+='<path fill="var(--bg)" stroke-width="1.6" d="M0 354 Q65 303 185 316 L139 248 Q60 243 0 301Z"/>'
+for(let i=0;i<15;i++)art+='<path stroke-width=".85" stroke-dasharray=" '+(3+rand()*12)+' 2 4 2" d="M10 '+(299+i*3.3)+' Q63 '+(251+i*3.7)+' '+(133+i*2.9)+' '+(255+i*3.7)+'"/>'
+art+='</g>'}
+$('art').innerHTML=art
+
+const titles=['Sözcük sıklığı','Bağlamlı dizin','Metin temizleme','Hakkımda']
+const descriptions=['Sözcüklerin kaç kez geçtiğini ve metindeki yüzdelik payını hesaplayın.','Bir sözcüğü sağ ve sol bağlamıyla birlikte satır satır inceleyin (KWIC).','Fazla boşlukları, satır sonlarını ve noktalama işaretlerini düzenleyin.']
+const paths=['M4 20V10M10 20V4M16 20V8M22 20V14','M2 5H22M2 12H6M18 12H22M2 19H22M9 9H15V15H9Z','M3 21L16 8L19 11L6 21ZM7 2V8M4 5H10M20 2V6M18 4H22M18 16V22M15 19H21']
+let mode,blob
+function reset(){ $('save').hidden=true;$('out').replaceChildren();$('status').textContent='';blob=null }
+function show(i){
+mode=i;reset();$('title').textContent=titles[i];$('form').hidden=i===3
+$('info').textContent=['Harf dizileri ve iç kesmeyle yazılan biçimler birer sözcük sayılır. Ekler korunur.','Tek bir sözcüğün tam eşleşmelerini arayın. Bağlam genişliği her iki yön için ayrı ayrı uygulanır.','İstediğiniz işlemleri seçin. Kaynak metniniz korunur.','Çağ Üniversitesi Türk Dili ve Edebiyatı Bölümünde araştırma görevlisiyim. Mersin Üniversitesinde yürüttüğüm doktora çalışmamda Türkçede eş anlamlılığı Çerçeve Anlambilim Kuramı açısından inceliyorum.'][i]+(i===3?'':' Metniniz yalnızca tarayıcınızda işlenir.')
+$('opts').innerHTML=i===2?['Fazla boşlukları kaldır','Satırları birleştir','Noktalamayı kaldır','Türkçe küçük harfe dönüştür'].map((s,j)=>'<label><input type="checkbox" id="c'+j+'" '+(!j?'checked':'')+'> '+s+'</label>').join(''):(i===1?'<input id="query" placeholder="Aranacak sözcük" aria-label="Aranacak sözcük"><label>Bağlam ± <select id="width"><option>3</option><option selected>5</option><option>10</option></select></label>':'')+'<label><input id="exact" type="checkbox"> Büyük/küçük harfi ayırt et</label>'
+$('run').textContent=['Hesapla','Ara','Temizle'][i];$('panel').showModal()
+}
+descriptions.forEach((s,i)=>{let b=document.createElement('button');b.className='card';b.innerHTML='<div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[i]+'"/></svg>↗</div><h3>'+titles[i]+'</h3><p>'+s+'</p>';b.onclick=()=>show(i);$('cards').append(b)})
+$('theme').onclick=()=>document.body.classList.toggle('dark')
+$('bio').onclick=()=>show(3);$('close').onclick=()=>$('panel').close()
+$('form').oninput=reset
+$('sample').onclick=()=>{reset();$('source').value='Dil, düşünceyi   biçimlendirir. Bir sözcüğün anlamı bağlama göre değişir.\nDil ve kültür arasındaki ilişki, dil araştırmalarına yön verir.';if(mode===1)$('query').value='dil'}
+$('clear').onclick=()=>{reset();$('source').value=''}
+$('load').onclick=()=>$('file').click()
+$('file').onchange=async e=>{let f=e.target.files[0];if(f){reset();$('source').value=await f.text();e.target.value=''}}
+const words=s=>s.normalize().match(/\p{L}[\p{L}\p{M}]*(?:['’]\p{L}[\p{L}\p{M}]*)*/gu)||[]
+function run(){
+reset()
+let s=$('source').value,stat=$('status'),out=$('out')
+if(!s.trim())return stat.textContent='Önce bir metin girin.'
+let data
+if(mode===2){
+if($('c1').checked)s=s.replace(/\r?\n/g,' ')
+if($('c2').checked)s=s.replace(/\p{P}+/gu,' ')
+if($('c0').checked)s=s.split('\n').map(l=>l.trim().replace(/\s+/g,' ')).join('\n').replace(/\n{3,}/g,'\n\n').trim()
+if($('c3').checked)s=s.toLocaleLowerCase('tr')
+let t=document.createElement('textarea');t.readOnly=true;t.value=s;t.setAttribute('aria-label','Temizlenmiş metin');out.append(t);data=s;stat.textContent='Temizlenmiş metin · '+words(s).length+' sözcük'
+}else{
+let w=words(s),rows=[],head,fold=x=>$('exact').checked?x:x.toLocaleLowerCase('tr')
+if(!w.length)return stat.textContent='Metinde sözcük bulunamadı.'
+if(mode===0){
+let counts=new Map()
+for(let a of w){let k=fold(a);counts.set(k,(counts.get(k)||0)+1)}
+rows=Array.from(counts).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'tr')).map(([k,n])=>[k,n,(n*100/w.length).toFixed(3).replace('.',',')])
+head=['Sözcük','Sıklık','Pay (%)'];stat.textContent=w.length+' sözcük · '+rows.length+' farklı biçim'
+}else{
+let q=$('query').value.trim().normalize(),n=Number($('width').value)
+if(words(q)[0]!==q)return stat.textContent='Arama alanına tek bir sözcük girin.'
+w.forEach((a,i)=>{if(fold(a)===fold(q))rows.push([w.slice(Math.max(0,i-n),i).join(' '),a,w.slice(i+1,i+n+1).join(' '),i+1])})
+head=['Sol bağlam','Sözcük','Sağ bağlam','Sıra'];stat.textContent=rows.length+' eşleşme'
+if(!rows.length)return
+}
+let table=document.createElement('table');if(mode)table.className='kw'
+;[head,...rows.slice(0,200)].forEach((r,i)=>{let tr=table.insertRow();for(let v of r){let cell=document.createElement(i?'td':'th');cell.textContent=v;tr.append(cell)}})
+out.append(table);if(rows.length>200)stat.textContent+=' · İlk 200 satır gösteriliyor. CSV tümünü içerir.'
+data='\uFEFF'+[head,...rows].map(r=>r.map(v=>'"'+v+'"').join(';')).join('\r\n')
+}
+blob=new Blob([data],{type:mode===2?'text/plain;charset=utf-8':'text/csv;charset=utf-8'})
+$('save').hidden=false;$('save').textContent=mode===2?'TXT indir':'CSV indir'
+}
+$('run').onclick=run
+$('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=['siklik.csv','dizin.csv','temiz.txt'][mode];document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+
+const examples='ad at az aç ak ağ ay av aşk alt ant art baş taş el ev ok ot su söz yaz yol göz dil diş yurt gök gül gün ses düş yüz kul kuş kar kır kış kök dağ köy iş uç üst ilk son güç renk türk dört tren spor kral plan grup şart sert genç harf kırk saat aile şiir şair şuur bilim kitap kitaplık karanlık aydınlık insanlık insan insanlar insanlıklar insanlıkta yazlık kışlık yıllık ayrılık sağlık bağlılık başlık arkadaşlık varlık hastalık hazırlık ağırlık azınlık yakınlık kalınlık sıcaklık dalgınlık boşluk gençlik güzellik sözlük sözlükçü gözlük gözlükçü özgürlük büyüklük kültür türkü türkçe türkoloji filoloji edebiyat araştırma araştırmacı yazı yazılı yazar yazmak okur okumak okumalı okuyucu okuma anlam anlamlı eş anlamlılık anlatı anlatım bağlam kavram sözcük sözcükler kelime sözdizimi söylem cümle tümce hece ünlü ünsüz derlem derleme metin metinler veri dizin madde ek köken biçim biçimbirim sesbilim tarih zaman mekân dünya doğa doğum doğumlu ölüm ölü öykü örtü örüntü övgü öğüt ömür ünlüler bölüm çözüm çözümleme görünüm gönül gördüm gözüm özlem özgün özgür köprü kömür köylü sürü ürün üzüm üzengi gümüş gülüş gülümse gökyüzü gelecek çocuk çocukluk yolculuk yorgunluk dostluk yumurta boyunduruk burun dudak bilezik gelincik kırlangıç beşik vergi yüzük yağmur çamur kavuk kavun kabuk avuç avurt tavuk hamur sabun armut pamuk havuç çabuk kavurmak savurmak kavuşmak elma anne baba kardeş hangi hani şişman dahi inanmak araba arı ağaç ağaçlık çiçek çimen orman bahçe deniz denizler yıldız yıldızlar toprak bulut güneş gece gündüz ışık ışıklar İstanbul İzmir Ankara Çanakkale Mersin Edirne okul öğrenci öğretmen eğitim öğretim üniversite ders sınıf kapı pencere masa kalem defter çalışma çalışkan çalışmak arkadaş arkadaşlar tencere korkmak altlık birlik sevgi sevgiyle sevda sevincim sevmek mutluluk bilgisayar yazılım bilgi gazete tiyatro radyo doktor kontrol program sürpriz bandrol portre santral trafik sporcu sporcular müzik müze güzel güzellikler kuşlar yanak yürek yüreksiz ilgi ilginç gelenek geleneksel düşünce düşünmek düşünür söylemek görmek gelmek gitmek hayal hayaller kanatlar yollar yolcular dağlar çiçekler bahçeler okullar kalemler kitaplar kapılar zamanlar çocuklar güzeller gemiler'
+const lower=s=>s.normalize('NFC').toLocaleLowerCase('tr'),plain=s=>s.replaceAll('â','a').replaceAll('î','i').replaceAll('û','u')
+const classes={Kalın:'aıou',İnce:'eiöü',Yuvarlak:'oöuü',Düz:'aeıi',Dar:'ıiuü',Geniş:'aeoö'}
+const vowel=c=>'aeiıoöuü'.includes(c)
+function parseWord(w,count){
+ let s=plain(w),parts=[],v=[],last=-1,from=0,badB=[],badS=[]
+ for(let k=0;k<s.length;k++)if(vowel(s[k])){
+ let a=s[k],b=v.at(-1)
+ if(last>=0){
+ let split=Math.max(last+1,k-1)
+ parts.push(w.slice(from,split));from=split
+ if(classes.Kalın.includes(v[0])!==classes.Kalın.includes(a))badB.push((v.length+1)+'. ünlü ('+a+')')
+ if(!(classes.Düz.includes(b)?classes.Düz:'uüae').includes(a))badS.push(b+' → '+a)
+ }
+ last=k;v.push(a)
+ }
+ if(!v.length)return null
+ parts.push(w.slice(from))
+ let state=bad=>v.length===1?'Tek hece':bad.length?'Uymaz':'Uyar'
+ return {w,count,v,sy:parts.join('-'),cv:parts.map(x=>[...plain(x)].map(c=>vowel(c)?'V':'C').join('')).join('-'),big:state(badB),little:state(badS),badB,badS,closed:vowel(s.at(-1))?'Açık':'Kapalı'}
+}
+function corpus(t){
+ let counts=new Map()
+ for(let w of lower(t).match(/\p{L}[\p{L}\p{M}]*/gu)||[])if(/^[abcçdefgğhıijklmnoöprsştuüvyzâîû]+$/.test(w))counts.set(w,(counts.get(w)||0)+1)
+ return [...counts].map(([w,n])=>parseWord(w,n)).filter(Boolean).sort((x,y)=>x.w.localeCompare(y.w,'tr'))
+}
+let db=[],filtered=[],page=0,size=10
+let fields=['start','end','letters','num','pattern','closed','big','little','position','kind']
+for(let key of ['big','little'])$(key).innerHTML='<option value="">Tümü</option><option>Uyar</option><option>Uymaz</option><option>Tek hece</option>'
+function searchLab(){
+ let [a,z,l,n,p,c,b,m,j,k]=fields.map(id=>$(id).value.trim())
+ a=lower(a);z=lower(z);l=lower(l).replace(/[,\s]/g,'');p=p.toUpperCase()
+ filtered=db.filter(r=>r.w.startsWith(a)&&r.w.endsWith(z)&&[...l].every(x=>r.w.includes(x))&&(!n||r.v.length===+n)&&(!p||p===r.cv)&&(!c||r.closed===c)&&(!b||r.big===b)&&(!m||r.little===m)&&(!$('pair').checked||r.cv.startsWith('CC'))&&(!j||r.v[j-1])&&(!k||(j?classes[k].includes(r.v[j-1]):r.v.some(x=>classes[k].includes(x)))))
+ page=0;renderLab()
+}
+function explain(r){
+ $('analysis').innerHTML='<strong>'+r.sy+' · '+r.cv+'</strong>Ünlüler '+r.v.join(' → ')+' · '+r.v.length+' hece · '+r.closed+' son hece<br>'+(r.v.length===1?'Tek hecede ünlü uyumu değerlendirilmez.':'Büyük uyum '+(r.badB.length?'sağlanmıyor. İlk ünlüden farklı sırada olanlar '+r.badB.join(', '):'sağlanıyor.')+'<br>Küçük uyum '+(r.badS.length?'sağlanmıyor. Aykırı geçiş '+r.badS.join(', '):'sağlanıyor.'))
+}
+const rowData=r=>[r.w,r.sy,r.cv,r.big,r.little,r.count]
+function renderLab(){
+ let len=filtered.length,cur=filtered.slice(page*size,page*size+size)
+ $('total').textContent=len+' farklı biçim · '+filtered.reduce((s,r)=>s+r.count,0)+' kullanım'
+ $('hits').replaceChildren();$('csv').disabled=!len
+ $('prev').disabled=!page;$('next').disabled=(page+1)*size>=len
+ $('pages').textContent=len?(page+1)+' / '+Math.ceil(len/size):''
+ if(!len){$('analysis').textContent='Eşleşme yok. Bir filtreyi kaldırın veya sorguyu sıfırlayın.';return}
+ explain(cur[0])
+ for(let r of cur){
+ let tr=$('hits').insertRow()
+ rowData(r).forEach((x,i)=>{let td=tr.insertCell();if(i)td.textContent=x;else{let btn=document.createElement('button');btn.textContent=x;btn.onclick=()=>explain(r);td.append(btn)}})
+ }
+}
+const presets=[{num:3,end:'lık'},{big:'Uyar',little:'Uymaz'},{pattern:'CVC-CV-CVC'},{position:2,kind:'Yuvarlak'},{pair:true}]
+let buttons=[...document.querySelectorAll('.presets button')]
+function choose(i){
+ $('criteria').reset()
+ buttons.forEach((btn,j)=>btn.classList.toggle('on',j===i))
+ for(let [k,v] of Object.entries(presets[i]||{}))$(k)[k==='pair'?'checked':'value']=v
+ searchLab()
+}
+buttons.forEach((btn,i)=>btn.onclick=()=>choose(i))
+$('criteria').oninput=()=>{buttons.forEach(btn=>btn.classList.remove('on'));searchLab()}
+$('criteria').onsubmit=e=>e.preventDefault()
+$('wipe').onclick=()=>choose(-1)
+$('prev').onclick=()=>{page--;renderLab()}
+$('next').onclick=()=>{page++;renderLab()}
+$('upload').onclick=()=>$('importer').hidden=!$('importer').hidden
+$('txt').onchange=async e=>{let f=e.target.files[0];if(f)try{$('raw').value=await f.text()}catch{$('warning').textContent='Dosya okunamadı.'}}
+function use(t,demo){
+ let list=corpus(t)
+ if(!list.length){$('warning').textContent='İşlenebilir sözcük bulunamadı. Mevcut liste korundu.';return}
+ db=list;$('dataset').textContent=(demo?'Örnek liste':'Kendi metnim')+' · '+db.length+' farklı biçim'
+ $('demo').hidden=demo;$('importer').hidden=true;$('warning').textContent='UTF-8 TXT · Metniniz tarayıcınızda kalır.'
+ if(demo){$('raw').value='';$('txt').value=''}
+ choose(demo?0:-1)
+}
+$('demo').onclick=()=>use(examples,true)
+$('apply').onclick=()=>use($('raw').value,false)
+$('csv').onclick=()=>{
+ let lines=['Sözcük;Heceleme;Kalıp;Büyük uyum;Küçük uyum;Adet;Hece sayısı;Ünlüler;Son hece;Büyük uyum ayrıntısı;Küçük uyum ayrıntısı',...filtered.map(r=>[...rowData(r),r.v.length,r.v.join('-'),r.closed,r.badB.join(', '),r.badS.join(', ')].join(';'))]
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='turkce-sorgu.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+}
+use(examples,true)
+</script></html>
