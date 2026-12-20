@@ -1,5 +1,5 @@
 <!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Alper Yıldız · Türkoloji ve Dijital Sosyal Bilimler</title>
-<style>
+<meta name="referrer" content="no-referrer"><meta name="description" content="Alper Yıldız’ın dil bilimi çalışmaları, Türkçe sözcük sorgulama motoru, çeviri yazı klavyesi ve derlem araçları."><style>
 :root{--bg:#faf8f2;--paper:#fffefa;--ink:#192c40;--red:#932e41;--line:#dcd9d1;--muted:#505e68;--wash:#f6eae6}
 .dark{--bg:#12202e;--paper:#192a3a;--ink:#f6f1e8;--red:#ffabb4;--line:#3c4a55;--muted:#c0ccd4;--wash:#392e39;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Segoe UI',Arial,sans-serif}header,footer,nav,.row,.top{display:flex;align-items:center;gap:22px;flex-wrap:wrap}header,footer,.top{justify-content:space-between}header,main,footer{width:min(1120px,89%);margin:auto}header{padding:22px 0;border-bottom:1px solid var(--line)}a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}button{background:none;border:0;padding:0}nav,a,.btn,button{font-weight:600;font-size:15px}nav{gap:30px}a:hover,button:hover,nav a:first-child,.accent{color:var(--red)}.logo{font: bold 25px Georgia;letter-spacing:-1px}.logo span{color:var(--red)}svg{vertical-align:middle}#theme{border-left:1px solid var(--line);padding-left:22px}
@@ -7,18 +7,81 @@
 @media(max-width:820px){.grid,.hero{grid-template-columns:1fr}.hero svg{max-width:430px;margin:auto}.hero{padding-bottom:12px}nav{gap:15px}header{gap:10px}h2{font-size:32px}.hero p{font-size:17px}.row{gap:15px}.card{padding:20px}dialog{padding:16px}dialog h2{font-size:24px}.top{gap:6px}}
 #araclar h2{margin-top:12px}.bar,.presets,.workspace,#criteria{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.bar{background:var(--ink);color:var(--bg);padding:14px 20px;border-radius:9px;gap:20px}.bar button:hover{color:inherit;text-decoration:underline}.bar b{margin-right:auto}.presets{margin:22px 0;font-size:14px;gap:8px}.presets button{font-size:13px;padding:6px 10px;border-radius:20px;border:1px solid var(--line)}.presets button:hover,.presets .on{color:var(--red);background:var(--wash);border-color:var(--red)}.workspace{align-items:start;display:grid;grid-template-columns:315px minmax(0,1fr);gap:18px}
 #criteria,.results,#importer{background:var(--paper);padding:18px;border:1px solid var(--line);border-radius:10px}#criteria{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font:600 13px/1.6 'Segoe UI',sans-serif}#criteria .top,.check{grid-column:1/-1}#criteria input:not([type=checkbox]),#criteria select{width:100%;font-weight:400;margin-top:4px}#criteria b{font-size:16px}.workspace button,details a{color:var(--red)}button:disabled{opacity:.4;cursor:default}.scroll{overflow:auto}#hits td,thead th{white-space:nowrap;padding:9px 7px}thead th{color:var(--muted);font-size:12px}#hits tr:hover{background:var(--bg)}.results .top:last-child,details{margin-top:16px}#analysis{margin:16px 0;background:var(--wash);border-radius:8px;padding:16px;font-size:14px;overflow-wrap:anywhere}#analysis strong{display:block;font:26px Georgia;margin-bottom:6px;color:var(--red)}summary{cursor:pointer;font-weight:bold}#importer{margin-top:10px}#demo[hidden]{display:none}
-@media(max-width:950px){.workspace{grid-template-columns:minmax(0,1fr)}#criteria,.results{padding:12px}.bar{gap:10px}.bar b{width:100%}}</style>
-<header><a href="#" class="logo">Alper Yıldız<span>.</span></a><nav><a href="#">Ana sayfa</a><a href="#araclar">Sorgula</a><a href="#cards">Araçlar</a><button id="bio">Hakkımda</button><button id="theme" aria-label="Temayı değiştir"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button></nav></header>
-<main><div class="hero"><div><small>ARAŞTIRMA GÖREVLİSİ</small><h1>Alper Yıldız<span class="accent">.</span></h1><p>Türkoloji ve dijital sosyal bilimler alanında çalışıyorum. Burada Türkçe metinleri incelemek için geliştirdiğim hesaplamalı dil bilimi araçlarını paylaşıyorum.</p><div class="row"><a class="btn" href="#araclar">Sözcük sorgula <b>↓</b></a><a href="https://github.com/starepla" target="_blank" rel="noopener">GitHub ↗</a></div></div>
-<svg viewBox="0 0 520 400" aria-label="Açık bir kitaptan yükselen sözcük ağı" role="img" id="art" fill="none" stroke="currentColor"></svg></div>
-<section id="araclar">
-<small>TÜRKOLOJİ LABORATUVARI</small>
-<h2>Türkçe Sözcük Sorgulama Motoru</h2>
-<p>Harf, hece ve ünlü örüntülerini birlikte arayın. Bir sözcüğün çözümlemesini görmek için sonuçtaki adına tıklayın.</p>
+@media(max-width:950px){.workspace{grid-template-columns:minmax(0,1fr)}#criteria,.results{padding:12px}.bar{gap:10px}.bar b{width:100%}}
+:root{--ink:#131924;--bg:#fafbfc;--red:#184ade;--paper:white;--muted:#505c70;--line:#ced5de;--wash:#e9efff;--mono:'Cascadia Mono',Consolas,monospace}
+.dark{--ink:#f5f8ff;--bg:#11151d;--red:#9cbaff;--paper:#191f2b;--muted:#bcc7db;--line:#384357;--wash:#202e4c}
+body{font-family:Arial,"Helvetica Neue",sans-serif;line-height:1.55}
+:focus-visible{outline:3px solid #ef8604;outline-offset:4px}
+header,main,footer{width:min(1180px,90%)}header{gap:20px;padding:23px 0}
+nav{margin-left:auto;gap:clamp(18px,3.4vw,50px)}nav a:first-child{color:inherit}nav a:hover,nav a:first-child:hover{color:var(--red)}
+nav a,button,a{font-weight:500}#theme{line-height:1}small,.legend,.note,.toolset i,figcaption,#profiles span,footer{font:13px/1.5 var(--mono);letter-spacing:0}
+small{font-weight:600;color:var(--red)}small:before{display:none}
+h1,h2,h3,#analysis strong{font:600 clamp(29px,3.1vw,42px)/1.1 Arial,sans-serif;letter-spacing:-.05em}
+h1{font-size:clamp(58px,7.7vw,106px);letter-spacing:-.078em;margin:20px 0 26px;font-weight:600;line-height:1.03}
+.intro{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:5%;padding:56px 0 62px}
+.identity p,.pair p{font-size:clamp(17px,1.42vw,21px);line-height:1.55;letter-spacing:-.016em;margin:0 0 30px;max-width:55ch}
+.identity p{max-width:46ch}.identity small{text-transform:uppercase;letter-spacing:.06em}
+.btn{background:#1749d9;border-radius:3px;padding:13px 19px;font-weight:600}.btn:hover{background:#1139af}.btn span{padding-left:14px}
+.uline{text-decoration:underline;text-underline-offset:5px}
+figure{margin:0}.plate{background:#1547d5;color:white;min-width:0;padding:20px 24px;position:relative}
+.legend,figcaption,.sect{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.legend{border-bottom:1px solid #ffffff60;padding-bottom:11px}
+#diagram{position:relative;aspect-ratio:500/280;margin:10px 0;container-type:inline-size}
+#diagram svg{width:100%;height:100%;display:block}
+#diagram button{position:absolute;transform:translate(-50%,-50%);background:#1547d5;border-radius:50%;width:12.5%;aspect-ratio:1;font-size:clamp(24px,8.6cqw,54px);font-weight:500;line-height:1;padding:0 0 .11em;border:1px solid #ffffff96}
+#diagram button[aria-pressed=true],#diagram button:hover{background:#e3ff74;color:#122f8e;border-color:#e3ff74}
+figcaption{border-top:1px solid #ffffff60;padding-top:12px;flex-wrap:wrap}figcaption button{color:#e3ff74;font:inherit;text-decoration:underline;text-underline-offset:3px}figcaption button:hover{color:white}
+section{padding:45px 0 64px}.sect{align-items:baseline;flex-wrap:wrap;margin-bottom:27px}
+.note,#profiles span,footer,.toolset span,.pub span{color:var(--muted)}
+.toolset>button{width:100%;display:grid;grid-template-columns:5% 40% 1fr auto;align-items:center;gap:12px;text-align:left;border-top:1px solid var(--line);padding:20px 8px;transition:background .16s}
+.toolset>button:hover,.toolset>button[aria-expanded=true]{background:var(--wash)}
+.toolset i,.toolset b,.pub:after,#profiles a:after{color:var(--red)}.toolset strong,.pub strong{font-size:clamp(20px,1.78vw,26px);font-weight:500;line-height:1.24;letter-spacing:-.035em}
+.toolset b{font-size:23px;font-weight:400}.toolset>button[aria-expanded=true] b{transform:rotate(180deg)}
+.toolset>button:last-child{border-bottom:1px solid var(--line)}
+#lab{padding:16px 0 38px}#collapse{color:var(--red);margin-top:20px}
+.bar,.presets button,#criteria,.results,#importer,input,textarea,select,#analysis,dialog{border-radius:3px}
+#analysis strong{font-size:22px;letter-spacing:-.02em}.bar{background:#192843;color:white}
+.pair{display:grid;grid-template-columns:36% 1fr;gap:6%}
+.pub,#profiles a{display:block;position:relative;padding-right:38px}.pub+.pub{border-top:1px solid var(--line);margin-top:24px;padding-top:24px}
+.pub strong{display:block;margin:10px 0}.pub:after,#profiles a:after{content:"↗";position:absolute;right:4px;bottom:50%;transform:translateY(50%);font-size:22px}
+#profiles a{border-top:1px solid var(--line);padding-block:14px;font-size:19px;letter-spacing:-.02em}
+#profiles span{padding-left:10px}
+.mail{font-size:clamp(19px,2.3vw,30px);color:var(--red);letter-spacing:-.04em}
+#compose label,#compose input{display:block;width:100%;margin:10px 0}#compose p{font-size:14px;margin-top:10px}
+#keyboard textarea{font:22px/1.55 "Segoe UI",sans-serif}#exitKey{font-size:26px}
+#symbols div{display:flex;gap:5px;flex-wrap:wrap;margin:10px 0 15px}#symbols button{border:1px solid var(--line);min-width:40px;padding:4px 6px;font-size:21px}
+#symbols button:hover,#shiftKey[aria-pressed=true]{background:var(--wash);color:var(--red)}
+#visits img{vertical-align:middle}#visits a{font-size:12px}#visits:empty{display:none}
+@media(max-width:910px){.intro{gap:3%;padding:40px 0}.plate{padding:16px}.identity p{font-size:16px}.identity .row{gap:15px}.note,figcaption,.legend{font-size:12px}.toolset>button{grid-template-columns:5% 37% 1fr auto}.identity .btn{padding:12px}.pair{grid-template-columns:30% 1fr}.intro h1{font-size:7.5vw}}
+@media(max-width:740px){header{gap:12px;padding:14px 0}nav{order:3;width:100%;justify-content:space-between;gap:6px;flex-wrap:wrap}nav a{font-size:14px}#theme{border:0}.intro,.pair{grid-template-columns:1fr;gap:30px}.intro h1{font-size:clamp(50px,14vw,80px);margin:13px 0 17px}.intro{padding:33px 0}.identity p{font-size:17px;margin-bottom:21px}.identity small{font-size:12px}.plate{padding:13px}.toolset>button{grid-template-columns:26px 1fr auto;padding:18px 0;gap:5px}.toolset span{grid-column:2;font-size:14px}.toolset b{grid-row:1;grid-column:3}.toolset strong{font-size:19px}.sect{margin-bottom:18px}.pair,section{padding:32px 0}.legend,figcaption{font-size:11px}.pair p{font-size:17px}#profiles span{display:block;padding:0}#criteria,.results{padding:9px}#diagram button{min-width:34px}.row{gap:12px}.btn{font-size:14px}}
+
+</style>
+<body><header id="ust"><a class="logo" href="#ust" aria-label="Alper Yıldız ana sayfa"><svg viewBox="0 0 70 36" width="62" height="34" fill="none" stroke="currentColor" stroke-width="5"><path d="M3 34L16 3M54 34L67 3" stroke="var(--red)" stroke-width="3"/><path d="M14 30L25 7L36 30M18 23H32M34 7L43 20V30M43 20L52 7"/></svg></a><nav><a href="#araclar">Araçlar</a><a href="#yayinlar">Yayınlar</a><a href="#profil">Akademik profil</a><a href="#iletisim">İletişim</a></nav><button id="theme" aria-label="Koyu temayı aç" title="Temayı değiştir"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button></header>
+<main>
+<div class="intro">
+<div class="identity"><small>ARŞ. GÖR. &nbsp; / &nbsp; ÇAĞ ÜNİVERSİTESİ</small>
+<h1>Alper Yıldız</h1>
+<p>Türkçede anlam, bağlam ve eş anlamlılık üzerine çalışıyorum. Burada dil araştırmalarında kullandığım dijital araçları ve yayınlarımı paylaşıyorum.</p>
+<div class="row"><a class="btn" href="#araclar">Araştırma araçları <span>↓</span></a><a class="uline" href="#profil">Hakkımda</a></div></div>
+<figure class="plate">
+<div class="legend"><span>Türkçenin ünlüleri</span><span>01 / 08</span></div>
+<div id="diagram" role="group" aria-label="Bir ünlü seçin">
+<svg viewBox="0 0 500 280" aria-hidden="true"><defs><pattern id="dot" patternUnits="userSpaceOnUse" width="13" height="13"><circle cx="1" cy="1" r="0.9" fill="white" opacity=".41"/></pattern></defs>
+<path fill="url(#dot)" d="M4 2H496V279H4Z"/>
+<path fill="#fff" opacity=".07" d="M71 98L187 39H425V181L309 240H71Z"/>
+<g stroke="white" fill="none" stroke-width="1.5"><path d="M71 98L187 39H425V181L309 240H71V98H309V240M309 98L425 39"/><path stroke-dasharray="4 5" opacity=".65" d="M71 240L187 181V39M187 181H425"/></g>
+<path id="rays" fill="none" stroke="#e3ff74" stroke-width="2.6"/></svg>
+</div>
+<figcaption><span id="vinfo" aria-live="polite"></span><button id="findV" title="Seçilen ünlüyü içeren sözcükleri bul">Örnekleri bul ↘</button></figcaption>
+</figure></div>
+<section id="araclar"><div class="sect"><h2>Araştırma araçları</h2><span class="note">Metinleriniz tarayıcınızda işlenir.</span></div>
+<div class="toolset">
+<button id="labToggle" aria-controls="lab" aria-expanded="false"><i>01</i><strong>Türkçe sözcük sorgulama</strong><span>Hece yapısı, ünlü uyumu ve harf dizileri</span><b>↘</b></button>
+<div id="lab" hidden><p>Harf, hece ve ünlü örüntülerini birlikte arayın. Bir sözcüğün çözümlemesini görmek için sonuçtaki adına tıklayın.</p>
 <div class="bar"><b id="dataset"></b><button id="upload">Kendi metnimi kullan ↓</button><button id="demo">Örnek listeye dön</button></div>
 <div id="importer" hidden><textarea id="raw" placeholder="Metin veya sözcük listesi yapıştırın…" aria-label="Sorgu verisi"></textarea>
 <div class="row"><input type="file" id="txt" accept=".txt,text/plain" aria-label="UTF-8 TXT dosyası"><button class="btn" id="apply">Bu metni kullan</button></div><p id="warning" role="status">UTF-8 TXT · Metniniz tarayıcınızda kalır.</p></div>
-<div class="presets"><b>Hazır sorgular</b><button>3 heceli · -lık</button><button>Yalnız büyük uyuma uyan</button><button>CVC-CV-CVC</button><button>İkinci ünlüsü yuvarlak</button><button>Çift ünsüzle başlayan</button></div>
+<div class="presets"><b>Hazır sorgular</b><button>3 heceli · -lık</button><button>Büyük uyuma uyan, küçük uyuma uymayan</button><button>CVC-CV-CVC</button><button>İkinci ünlüsü yuvarlak</button><button>Çift ünsüzle başlayan</button></div>
 <div class="workspace">
 <form id="criteria"><div class="top"><b>Filtreler</b><button type="button" id="wipe">Sıfırla</button></div>
 <label>Sonu<input id="end" placeholder="lık"></label>
@@ -40,30 +103,40 @@
 <p>Örnek liste, filtreleri denemek için elle seçilmiş biçimlerden oluşur. Kendi metninizde harf dizileri Türkçe küçük harfe çevrilerek sayılır. Kesme ve kısa çizgi sınır kabul edilir. Türk alfabesi dışındaki harfleri içeren diziler ve ünlüsüz biçimler atlanır. Â, î, û sırasıyla a, i, u gibi değerlendirilir. Ek ayrımı yapılmaz. “Sonu” alanı harf dizisini arar.</p>
 <p>V ünlü, C ünsüz harfi gösterir. Ğ bir C sayılır. İki ünlü arasındaki son ünsüz sonraki heceye katılır. Bitişik ünlüler ayrı hecelenir. Tek hecede uyum değerlendirilmez. Büyük uyumda ilk ünlüyle kalınlık ve incelik, küçük uyumda ardışık ünlüler arasındaki düzlük ve yuvarlaklık ilişkisi sınanır. Alıntılar, birleşikler ve ek istisnaları otomatik tanınmaz. Sonuçlar yazıdaki örüntüyü gösterir, sözcüğün kökeni veya doğruluğu hakkında hüküm vermez.</p>
 TDK · <a href="https://tdk.gov.tr/icerik/yazim-kurallari/hece-yapisi-ve-satir-sonunda-kelimelerin-bolunmesi/">Hece yapısı</a> · <a href="https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-unlu-uyumu/">Büyük ünlü uyumu</a> · <a href="https://tdk.gov.tr/icerik/yazim-kurallari/kucuk-unlu-uyumu/">Küçük ünlü uyumu</a></details>
-</section><section><h2>Derlem Atölyesi</h2><div class="grid" id="cards"></div></section></main>
-<footer>© 2026 Alper Yıldız<a href="#">Başa dön ↑</a></footer>
+<button id="collapse">Sorgu alanını kapat ↑</button></div>
+<button id="kbdToggle"><i>02</i><strong>Çeviri yazı klavyesi</strong><span>Türkoloji metinleri için özel işaretler</span><b>↗</b></button>
+<button data-n="1"><i>03</i><strong>Bağlamlı dizin</strong><span>Bir sözcüğün sağ ve sol bağlamları (KWIC)</span><b>↗</b></button>
+<button data-n="0"><i>04</i><strong>Sözcük sıklığı</strong><span>Metindeki sözcük sayıları ve yüzdelik payları</span><b>↗</b></button>
+<button data-n="2"><i>05</i><strong>Metin temizleme</strong><span>Boşluk, satır sonu ve noktalama düzenleme</span><b>↗</b></button>
+</div></section>
+<section id="yayinlar" class="pair"><h2>Seçili yayınlar</h2><div>
+<a class="pub" href="https://www.paradigmaakademiyayinlari.com/wp-content/uploads/2025/01/yapi-anlam-ve-kullanim-ozellikleri-bakimindan-turk-atasozleri.pdf#page=455" target="_blank" rel="noopener noreferrer"><small>Sempozyum bildirisi &nbsp; / &nbsp; PDF</small><strong>Sosyal Medyada Atasözlerinin Anlam Değişmeleri: Twitter (X) Örneği</strong><span>Yapı, Anlam ve Kullanım Özellikleri Bakımından Türk Atasözleri</span></a>
+<a class="pub" href="https://dergipark.org.tr/tr/pub/cagtarihkultur/article/1498560" target="_blank" rel="noopener noreferrer"><small>Kitap incelemesi &nbsp; / &nbsp; 2024</small><strong>Aristoteles'ten Nizamü'l-Mülk'e Siyasetnameler ve Bir Siyasetname Örneği Miftahu'l-Adl</strong><span>Çağ Tarih-Kültür</span></a></div></section>
+<section id="profil" class="pair"><h2>Akademik profil</h2><div>
+<p>Çağ Üniversitesi Türk Dili ve Edebiyatı Bölümünde araştırma görevlisiyim. Lisans ve yüksek lisans eğitimimi Atatürk Üniversitesinde tamamladım. Mersin Üniversitesinde yürüttüğüm doktora çalışmasında Türkçedeki eş anlamlı sözcükleri Çerçeve Anlambilim Kuramı açısından inceliyorum.</p>
+<div id="profiles">
+<a href="https://www.cag.edu.tr/tr/akademik-kadro/511/hakkinda">Çağ Üniversitesi</a>
+<a href="https://orcid.org/0000-0001-5788-9558">ORCID <span>0000-0001-5788-9558</span></a>
+<a href="https://dergipark.org.tr/tr/pub/@alperyildiz">DergiPark</a>
+<a href="https://cag.academia.edu/AlperYILDIZ">Academia.edu</a>
+</div></div></section>
+<section class="pair" id="iletisim"><h2>İletişim</h2><div><p>Yayınlarım, araştırma iş birlikleri veya araçlarla ilgili önerileriniz için bana yazabilirsiniz.</p>
+<div class="row"><a class="mail" href="mailto:alperyildiz@cag.edu.tr">alperyildiz@cag.edu.tr ↗</a><button class="uline" id="copyMail">Adresi kopyala</button></div>
+<details><summary>Mesaj taslağı hazırla</summary><form id="compose"><label>Konu<input id="subject" maxlength="105" required></label><label>Mesaj<textarea id="message" maxlength="900" required></textarea></label><button class="btn">E-posta uygulamasında aç ↗</button><p>Mesajı açılan e-posta uygulamasından gönderebilirsiniz.</p></form></details>
+</div></section></main>
+<footer><span>© 2026 Alper Yıldız</span><span id="visits"></span><a href="#ust">Başa dön ↑</a></footer>
+<dialog id="keyboard" aria-labelledby="kbdtitle"><div class="top"><h2 id="kbdtitle">Çeviri yazı klavyesi</h2><button aria-label="Klavyeyi kapat" id="exitKey">×</button></div><p>İşaretleri imlecin bulunduğu yere ekleyin. Kullandığınız yayının çeviri yazı sistemini esas alın.</p>
+<textarea id="editor" aria-label="Çeviri yazı metni" spellcheck="false" placeholder="Metninizi yazın veya yapıştırın…"></textarea>
+<div class="row"><button id="shiftKey" aria-pressed="false">⇧ Büyük harf</button><button id="backKey">Son eklemeyi geri al</button></div>
+<div id="symbols"></div>
+<div class="row"><button class="btn" id="copyText">Metni kopyala</button><button id="saveText">TXT indir ↓</button><span role="status" id="keyStatus"></span></div></dialog>
+
 <dialog id="panel"><div class="top"><h2 id="title"></h2><button id="close" aria-label="Kapat">×</button></div><p id="info"></p><div id="form"><div class="row"><button id="sample">Örnek metin</button><button id="load">TXT aç</button><input type="file" accept=".txt,text/plain" hidden id="file"><button id="clear">Sil</button></div><textarea id="source" aria-label="Kaynak metin" placeholder="Metninizi buraya yapıştırın…"></textarea><div class="row" id="opts"></div><div class="row"><button class="btn" id="run">Çözümle</button><button hidden id="save"></button></div><div id="status" role="status"></div><div id="out"></div></div></dialog>
 <script>
 const $=id=>document.getElementById(id)
-let seed=44,rand=()=> (seed=seed*16807%2147483647)/2147483647
-let art='<defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="currentColor" stroke="none"/></pattern></defs><ellipse cx="260" cy="193" rx="248" ry="175" fill="url(#dots)" opacity=".24" stroke="none"/>'
-for(let r of [113,167])art+='<circle cx="260" cy="205" r="'+r+'" opacity=".24" stroke-dasharray="3 5"/>'
-let nodes=[[260,311],[188,218],[297,224],[248,158],[138,140],[335,117],[389,179],[208,75],[100,206],[422,90],[280,38],[65,122],[357,248],[440,221],[151,53],[237,250]]
-for(let i=0;i<40;i++)nodes.push([65+rand()*390,55+rand()*207])
-nodes.forEach(([x,y],i)=>nodes.slice(0,i).forEach(([a,b],j)=>{if(Math.hypot(a-x,b-y)<(i<16?130:83))art+='<path d="M'+x+' '+y+' L'+a+' '+b+'" opacity="'+(i<16?.48:.2)+'" stroke-width=".85"/>'}))
-nodes.forEach(([x,y],i)=>art+='<circle cx="'+x+'" cy="'+y+'" r="'+(i<8?6:i<16?4:1.9)+'" fill="'+(i%3?'currentColor':'var(--red)')+'" stroke="var(--bg)"/>')
-for(let [x,y,s] of [[224,143,'anlam'],[88,125,'söz'],[314,98,'bağlam'],[396,166,'dil'],[145,204,'metin'],[304,219,'kavram']])art+='<text x="'+x+'" y="'+y+'" font-family="Georgia" font-style="italic" font-size="21" stroke="var(--bg)" stroke-width="6" paint-order="stroke" fill="var(--red)">'+s+'</text>'
-for(let side of [1,-1]){
-art+='<g transform="translate(260 0) scale('+side+' 1)"><path fill="currentColor" d="M0 368 Q12 368 17 361 L210 345 169 280 0 320Z"/>'
-for(let i=0;i<14;i++)art+='<path fill="var(--bg)" stroke-width=".9" d="M0 '+(361-i*.65)+' Q68 '+(345-i*3)+'  '+(206-i*1.6)+' '+(339-i*1.55)+' L148 259 Q63 248 0 306Z"/>'
-art+='<path fill="var(--bg)" stroke-width="1.6" d="M0 354 Q65 303 185 316 L139 248 Q60 243 0 301Z"/>'
-for(let i=0;i<15;i++)art+='<path stroke-width=".85" stroke-dasharray=" '+(3+rand()*12)+' 2 4 2" d="M10 '+(299+i*3.3)+' Q63 '+(251+i*3.7)+' '+(133+i*2.9)+' '+(255+i*3.7)+'"/>'
-art+='</g>'}
-$('art').innerHTML=art
-
 const titles=['Sözcük sıklığı','Bağlamlı dizin','Metin temizleme','Hakkımda']
-const descriptions=['Sözcüklerin kaç kez geçtiğini ve metindeki yüzdelik payını hesaplayın.','Bir sözcüğü sağ ve sol bağlamıyla birlikte satır satır inceleyin (KWIC).','Fazla boşlukları, satır sonlarını ve noktalama işaretlerini düzenleyin.']
-const paths=['M4 20V10M10 20V4M16 20V8M22 20V14','M2 5H22M2 12H6M18 12H22M2 19H22M9 9H15V15H9Z','M3 21L16 8L19 11L6 21ZM7 2V8M4 5H10M20 2V6M18 4H22M18 16V22M15 19H21']
+
+
 let mode,blob
 function reset(){ $('save').hidden=true;$('out').replaceChildren();$('status').textContent='';blob=null }
 function show(i){
@@ -72,9 +145,6 @@ $('info').textContent=['Harf dizileri ve iç kesmeyle yazılan biçimler birer s
 $('opts').innerHTML=i===2?['Fazla boşlukları kaldır','Satırları birleştir','Noktalamayı kaldır','Türkçe küçük harfe dönüştür'].map((s,j)=>'<label><input type="checkbox" id="c'+j+'" '+(!j?'checked':'')+'> '+s+'</label>').join(''):(i===1?'<input id="query" placeholder="Aranacak sözcük" aria-label="Aranacak sözcük"><label>Bağlam ± <select id="width"><option>3</option><option selected>5</option><option>10</option></select></label>':'')+'<label><input id="exact" type="checkbox"> Büyük/küçük harfi ayırt et</label>'
 $('run').textContent=['Hesapla','Ara','Temizle'][i];$('panel').showModal()
 }
-descriptions.forEach((s,i)=>{let b=document.createElement('button');b.className='card';b.innerHTML='<div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[i]+'"/></svg>↗</div><h3>'+titles[i]+'</h3><p>'+s+'</p>';b.onclick=()=>show(i);$('cards').append(b)})
-$('theme').onclick=()=>document.body.classList.toggle('dark')
-$('bio').onclick=()=>show(3);$('close').onclick=()=>$('panel').close()
 $('form').oninput=reset
 $('sample').onclick=()=>{reset();$('source').value='Dil, düşünceyi   biçimlendirir. Bir sözcüğün anlamı bağlama göre değişir.\nDil ve kültür arasındaki ilişki, dil araştırmalarına yön verir.';if(mode===1)$('query').value='dil'}
 $('clear').onclick=()=>{reset();$('source').value=''}
@@ -201,4 +271,76 @@ $('csv').onclick=()=>{
  let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='turkce-sorgu.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
 }
 use(examples,true)
-</script></html>
+const vowelsGrid=[['i',71,98],['ı',309,98],['ü',187,39],['u',425,39],['e',71,240],['a',309,240],['ö',187,181],['o',425,181]]
+let selectedV
+function pickVowel(i){
+ const [v,x,y]=vowelsGrid[i];selectedV=v
+ document.querySelectorAll('#diagram button').forEach((btn,j)=>btn.setAttribute('aria-pressed',i===j))
+ $('rays').setAttribute('d',[1,2,4].map(d=>'M'+x+' '+y+'L'+vowelsGrid[i^d].slice(1).join(' ')).join(' '))
+ document.querySelector('.legend span:last-child').textContent='0'+(i+1)+' / 08'
+ $('vinfo').textContent=[v,i&1?'Kalın':'İnce',i&2?'yuvarlak':'düz',i&4?'geniş':'dar'].join(' · ')
+}
+vowelsGrid.forEach(([v,x,y],i)=>{
+ const b=document.createElement('button');b.textContent=v;b.style.left=x/5+'%';b.style.top=y/2.8+'%'
+ b.onclick=()=>pickVowel(i);$('diagram').append(b)
+})
+pickVowel(2)
+function labOpen(on){
+ $('lab').hidden=!on;$('labToggle').setAttribute('aria-expanded',on)
+ $('labToggle').scrollIntoView({block:'start'})
+}
+$('labToggle').onclick=()=>labOpen($('lab').hidden)
+$('collapse').onclick=()=>{labOpen(false);$('labToggle').focus()}
+$('findV').onclick=()=>{choose(-1);$('letters').value=selectedV;searchLab();labOpen(true)}
+document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>show(Number(b.dataset.n)))
+$('theme').onclick=()=>{let dark=document.body.classList.toggle('dark');$('theme').setAttribute('aria-label',dark?'Açık temayı aç':'Koyu temayı aç')}
+$('close').onclick=()=>$('panel').close()
+$('compose').onsubmit=e=>{
+ e.preventDefault()
+ const link=document.querySelector('.mail').getAttribute('href')
+ location.href=link+'?subject='+encodeURIComponent($('subject').value)+'&body='+encodeURIComponent($('message').value)
+}
+async function copyValue(value,where,base){
+ if(!value){where.textContent='Önce bir metin yazın.';return}
+ try{await navigator.clipboard.writeText(value);where.textContent='Kopyalandı'}
+ catch{window.prompt('Kopyalamak için metni seçin',value);where.textContent=base}
+ setTimeout(()=>where.textContent=base,2200)
+}
+$('copyMail').onclick=()=>copyValue('alperyildiz@cag.edu.tr',$('copyMail'),'Adresi kopyala')
+const ed=$('editor'), keyGroups=[['Ünlüler','ā ē ė ı ī i î ō ö ū ü ȫ ǖ ä ǟ ə â û å ǔ'],['Ünsüzler','ḅ ç ḍ ġ ğ ḥ ḫ ḳ ḷ ñ ŋ ṇ ṛ ṣ ś s̱ ş ṭ ṯ ẕ ẓ ż ž ḏ ǧ ḡ ḵ ḫ ḑ ḉ'],['Diğer işaretler','ʿ ʾ ʽ ʼ ː ◌̄ ◌̣ ◌̆ ◌̇ ◌̈ ◌̃ ◌̱ ◌̌ ⟨ ⟩ · …']]
+let caps=false,edits=[]
+function keys(){
+ $('symbols').replaceChildren()
+ for(let [label,letters] of keyGroups){
+ let group=document.createElement('div'),title=document.createElement('small');title.textContent=label
+ for(let c of new Set(letters.split(' ').map(x=>caps?x.toLocaleUpperCase('tr'):x))){
+ let b=document.createElement('button');b.textContent=c;b.type='button'
+ b.onclick=()=>{
+ const s=ed.selectionStart,t=ed.selectionEnd
+ edits.push([ed.value,s,t]);if(edits.length>40)edits.shift()
+ ed.setRangeText(c.replace('◌',''),s,t,'end');ed.focus();$('backKey').disabled=false;$('keyStatus').textContent=''
+ };group.append(b)
+ }
+ $('symbols').append(title,group)
+ }
+}
+$('shiftKey').onclick=()=>{caps=!caps;$('shiftKey').setAttribute('aria-pressed',caps);keys()}
+$('backKey').disabled=true
+$('backKey').onclick=()=>{if(edits.length){let [text,s,t]=edits.pop();ed.value=text;ed.focus();ed.setSelectionRange(s,t)}$('backKey').disabled=!edits.length}
+ed.oninput=()=>{edits=[];$('backKey').disabled=true;$('keyStatus').textContent=''}
+$('kbdToggle').onclick=()=>{$('keyboard').showModal();ed.focus()}
+$('exitKey').onclick=()=>$('keyboard').close()
+$('copyText').onclick=()=>copyValue(ed.value,$('keyStatus'),'')
+$('saveText').onclick=()=>{
+ if(!ed.value){$('keyStatus').textContent='Önce bir metin yazın.';return}
+ const a=document.createElement('a');a.download='ceviri-yazi.txt';a.href=URL.createObjectURL(new Blob([ed.value],{type:'text/plain;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+}
+keys()
+if(location.protocol==='https:' && location.hostname.endsWith('.github.io')){
+ let badge=new Image()
+ badge.referrerPolicy='no-referrer';badge.alt='Sayfa görüntüleme sayısı'
+ badge.onload=()=>{let note=document.createElement('a');note.href='https://hits.sh/privacy/';note.textContent='Hits.sh ↗';note.rel='noopener noreferrer';note.title='Sayfa görüntülemeleri sayılır. Tekil kişi sayısı değildir.';$('visits').append(badge,' ',note)}
+ badge.src='https://hits.sh/'+location.hostname+'.svg?style=flat-square&label=G%C3%B6r%C3%BCnt%C3%BCleme&color=1749d9&labelColor=273248'
+}
+
+</script></body></html>
