@@ -55,7 +55,7 @@ section{padding:45px 0 64px}.sect{align-items:baseline;flex-wrap:wrap;margin-bot
 @media(max-width:910px){.intro{gap:3%;padding:40px 0}.plate{padding:16px}.identity p{font-size:16px}.identity .row{gap:15px}.note,figcaption,.legend{font-size:12px}.toolset>button{grid-template-columns:5% 37% 1fr auto}.identity .btn{padding:12px}.pair{grid-template-columns:30% 1fr}.intro h1{font-size:7.5vw}}
 @media(max-width:740px){header{gap:12px;padding:14px 0}nav{order:3;width:100%;justify-content:space-between;gap:6px;flex-wrap:wrap}nav a{font-size:14px}#theme{border:0}.intro,.pair{grid-template-columns:1fr;gap:30px}.intro h1{font-size:clamp(50px,14vw,80px);margin:13px 0 17px}.intro{padding:33px 0}.identity p{font-size:17px;margin-bottom:21px}.identity small{font-size:12px}.plate{padding:13px}.toolset>button{grid-template-columns:26px 1fr auto;padding:18px 0;gap:5px}.toolset span{grid-column:2;font-size:14px}.toolset b{grid-row:1;grid-column:3}.toolset strong{font-size:19px}.sect{margin-bottom:18px}.pair,section{padding:32px 0}.legend,figcaption{font-size:11px}.pair p{font-size:17px}#profiles span{display:block;padding:0}#criteria,.results{padding:9px}#diagram button{min-width:34px}.row{gap:12px}.btn{font-size:14px}}
 
-header{padding-block:17px}a.logo{display:block;line-height:0;color:#343434;width:76px}a.logo svg{display:block;width:100%;height:auto}.dark a.logo{color:#f4f6fa}.logo:hover{opacity:.83}@media(max-width:840px){header{gap:12px}nav{gap:18px}a.logo{width:64px}}@media(max-width:740px){header{padding-block:14px}nav{gap:6px}}</style>
+header{padding-block:17px}a.logo{display:block;line-height:0;color:#343434;width:76px}a.logo svg{display:block;width:100%;height:auto}.dark a.logo{color:#f4f6fa}.logo:hover{opacity:.83}@media(max-width:840px){header{gap:12px}nav{gap:18px}a.logo{width:64px}}@media(max-width:740px){header{padding-block:14px}nav{gap:6px}}#dx{padding:26px 0;border-top:3px solid var(--red);overflow-wrap:anywhere}#dx h3{margin:0;font-size:23px}#dx p{margin:10px 0 16px;font-size:15px}#dx button:not(.btn){color:var(--red);font-weight:600}#dx .row{gap:16px;margin:14px 0}#dx input:not([type=checkbox]),#dx textarea{display:block;width:100%;margin:5px 0 14px}#dx #dxQuery{width:min(100%,285px);margin:0}#dx summary{margin-bottom:14px}#dxMsg{color:var(--red);margin:14px 0}#dxStats{background:var(--ink);color:var(--bg);padding:14px 18px}#dxCols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(295px,1fr);gap:24px;padding:24px 0 34px}#dx .dxEdit{background:var(--paper);padding:18px;border:1px solid var(--line);align-self:start}#dxGloss{height:90px}#dxRows label{display:grid;grid-template-columns:auto minmax(66px,auto) 1fr;column-gap:9px;align-items:baseline;border-top:1px solid var(--line);padding:9px 4px;cursor:pointer}#dxRows label:has(:checked){background:var(--wash)}#dxRows small{font:13px var(--mono)}#dxRows em{font-size:13px;color:var(--red);grid-column:3}#dxRows mark{color:var(--red);background:var(--wash);font-weight:bold}#dxRows{max-height:475px;overflow:auto;margin-bottom:10px}#dxEntries{max-height:450px;overflow:auto}#dxEntries article{padding:12px 0;border-top:1px solid var(--line)}#dxEntries button{font-size:20px}#dxEntries div{white-space:pre-wrap}#dxEntries span{color:var(--muted)}#dx button:disabled{opacity:.45}#dizin{scroll-margin-top:12px;border-bottom:1px solid var(--line)}@media(max-width:760px){#dxCols{grid-template-columns:minmax(0,1fr)}#dx .row{gap:12px}#dxRows{max-height:290px}}</style>
 <body><header id="ust"><a class="logo" href="#ust" aria-label="Alper Yıldız ana sayfa"><svg viewBox="10 19 172 100" width="76" height="44" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M11.5 84 73 22.7Q74.7 21 77 21H110.5L49 82.4Q47.5 84 45 84ZM81.5 117.2 142.8 56Q144.6 54.3 147 54.3H180.5L119.3 115.5Q117.5 117.2 115.2 117.2Z"/><circle cx="95.4" cy="69.45" r="12.65"/></svg></a><nav><a href="#araclar">Araçlar</a><a href="#yayinlar">Yayınlar</a><a href="#profil">Akademik profil</a><a href="#iletisim">İletişim</a></nav><button id="theme" aria-label="Koyu temayı aç" title="Temayı değiştir"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button></header>
 <main>
 <div class="intro">
@@ -108,6 +108,29 @@ TDK · <a href="https://tdk.gov.tr/icerik/yazim-kurallari/hece-yapisi-ve-satir-s
 <button data-n="1"><i>03</i><strong>Bağlamlı dizin</strong><span>Bir sözcüğün sağ ve sol bağlamları (KWIC)</span><b>↗</b></button>
 <button data-n="0"><i>04</i><strong>Sözcük sıklığı</strong><span>Metindeki sözcük sayıları ve yüzdelik payları</span><b>↗</b></button>
 <button data-n="2"><i>05</i><strong>Metin temizleme</strong><span>Boşluk, satır sonu ve noktalama düzenleme</span><b>↗</b></button>
+<button id="dizin" aria-expanded="false" aria-controls="dx"><i>06</i><strong>Dizin</strong><span>Tarihî metinlerden tanıklı dizin ve sözlük oluşturma</span><b>↘</b></button>
+<div id="dx" hidden>
+<div class="top"><h2>Dizin</h2><button id="dxClose">Kapat ×</button></div>
+<p>Metindeki biçimleri seçin, madde başına bağlayın ve her tanığı geçtiği yerde inceleyin. Çalışmayı saklamak için sayfadan ayrılmadan önce proje dosyanızı indirin.</p>
+<div class="row"><button id="dxEx">Örnekle başla</button><button id="dxRead">TXT aç</button><button id="dxLoad">Proje aç</button><input id="dxFile" hidden type="file"><button id="dxBackup">Projeyi kaydet ↓</button></div>
+<details id="dxSource" open><summary>Kaynak metin</summary>
+<label>Eser veya nüsha adı<input id="dxName" placeholder="Eser adı veya nüsha kısaltması"></label>
+<label>Her satırın başına varsa varak ve satır numarasını yazın.<textarea id="dxText" spellcheck="false" placeholder="[12a/4] Ol kişi geldi.&#10;12b/7 Yine gelür."></textarea></label>
+<p>12a/4, [12b/7] ve 12v/3 biçimleri tanınır. Numarasız satırlara dosyadaki satır sırası verilir. Büyük ve küçük harfler ile çeviri yazı işaretleri korunur. Sayılar ve noktalama dizine alınmaz. Sözcük içindeki kesme ve kısa çizgi korunur.</p>
+<button class="btn" id="dxBuild">Metni dizinle</button></details>
+<div id="dxMsg" role="status"></div>
+<div id="dxBody" hidden>
+<div id="dxStats"></div>
+<div id="dxCols"><div><h3>Tanıklar</h3>
+<div class="row"><input id="dxQuery" type="search" aria-label="Biçim veya madde başı ara" placeholder="Biçim veya madde başı ara"><label><input type="checkbox" id="dxOnly"> Atanmamışlar</label></div>
+<div class="row"><button id="dxAll">Eşleşenleri seç</button><button id="dxNone">Seçimi kaldır</button></div>
+<div id="dxRows"></div><div class="top"><button id="dxPrev">← Geri</button><span id="dxPage"></span><button id="dxNext">İleri →</button></div></div>
+<div class="dxEdit"><h3 id="dxCount">Madde başı</h3><p>Her kullanımı ayrı seçebilirsiniz. Aynı yazılıştaki farklı anlamlar için yüz¹ ve yüz² gibi ayrı başlıklar kullanın.</p>
+<form id="dxForm"><label>Madde başı<input id="dxLemma" required list="dxList" placeholder="gel-"></label><datalist id="dxList"></datalist>
+<label>Sözcük türü<input id="dxPos" placeholder="Fiil"></label><label>Anlam ve açıklama<textarea id="dxGloss" placeholder="Bir yere ulaşmak"></textarea></label>
+<div class="row"><button class="btn" id="dxAssign">Seçimi maddeye bağla</button><button type="button" id="dxRemove">Bağı kaldır</button></div></form>
+<p>Bir başlığın türü ve anlamı o başlığa bağlı bütün tanıklar için geçerlidir.</p></div></div>
+<div class="top"><h3>Tanıklı sözlük</h3><div class="row"><button id="dxTxt">Sözlük TXT ↓</button><button id="dxCsv">Tüm tanıklar CSV ↓</button></div></div><p>Bir maddeyi düzenlemek için başlığına tıklayın. Sözlüğe yalnızca onayladığınız tanıklar girer.</p><div id="dxEntries"></div></div></div>
 </div></section>
 <section id="yayinlar" class="pair"><h2>Seçili yayınlar</h2><div>
 <a class="pub" href="https://www.paradigmaakademiyayinlari.com/wp-content/uploads/2025/01/yapi-anlam-ve-kullanim-ozellikleri-bakimindan-turk-atasozleri.pdf#page=455" target="_blank" rel="noopener noreferrer"><small>Sempozyum bildirisi &nbsp; / &nbsp; PDF</small><strong>Sosyal Medyada Atasözlerinin Anlam Değişmeleri: Twitter (X) Örneği</strong><span>Yapı, Anlam ve Kullanım Özellikleri Bakımından Türk Atasözleri</span></a>
@@ -344,4 +367,71 @@ if(location.protocol==='https:' && location.hostname.endsWith('.github.io')){
  badge.src='https://hits.sh/'+location.hostname+'.svg?style=flat-square&label=G%C3%B6r%C3%BCnt%C3%BCleme&color=1749d9&labelColor=273248'
 }
 
+
+;(()=>{
+const el=k=>document.getElementById('dx'+k), msg=x=>el('Msg').textContent=x, link=document.getElementById('dizin')
+const node=(tag,s)=>{let x=document.createElement(tag);x.textContent=s??'';return x}
+const order=new Intl.Collator('tr',{numeric:true}).compare
+let rows=[],defs=new Map(),sel=new Set(),found=[],pg=0,source='',name='',dirty=false,entries=[],isProject=false
+const demo='[12a/4] Ol kişi geldi.\n[12a/5] Her kim gelür ise görür.\n[12b/7] Yine geldi, yine geldi.\n[13a/2] Ben daḫı geldüm.\n[13a/3] Yüz kişi geldi.\n[13b/1] Yüz sürüp gitdi.'
+function tokenize(text){
+ const items=[]
+ text.split(/\r\n?|\n/).forEach((line,i)=>{
+ let m=line.match(/^\s*[\[(]?\s*(\d+[abrvABRV]?)\s*\/\s*(\d+)\s*[\])]?\s*[:.]?\s*/u),ref=m?m[1]+'/'+m[2]:'sıra '+(i+1),s=line.slice(m?m[0].length:0)
+ for(let hit of s.matchAll(/[\p{L}ʿʾ][\p{L}\p{M}]*(?:[-'’][\p{L}\p{M}]+)*/gu)){
+ let w=hit[0];items.push({id:items.length,ref,s,w,start:hit.index,line:i+1,lemma:''})
+ }
+ });return items
+}
+function load(text,title,project){if(typeof text!=='string')throw Error();text=text.replace(/\r\n?/g,'\n');
+ let next=tokenize(text),dict=new Map()
+ if(!next.length)return msg('Sözcük bulunamadı. Kaynak metni kontrol edin.')
+ if(project){if(project.format!=='dizin-1'||project.keys.length!==next.length||typeof title!=='string')throw Error()
+ for(let a of project.defs){if(!Array.isArray(a)||a.length!==3||!a.every(x=>typeof x==='string'))throw Error();dict.set(a[0],a.slice(1))}
+ next.forEach((r,i)=>{let key=project.keys[i];if(key!==''&&!dict.has(key))throw Error();r.lemma=key})}
+ if(dirty&&!confirm('Mevcut çalışmanın yerine yeni metin açılsın mı? Kaydedilmemiş atamalar kaybolacak.'))return
+ rows=next;defs=dict;source=text;name=title;dirty=false;sel.clear();el('Name').value=name;el('Text').value=source;el('Form').reset();el('Query').value='';el('Only').checked=false;el('Body').hidden=false;el('Source').open=false;msg('Her satırdaki vurgulu sözcük ayrı bir tanıktır.');update()
+}
+function status(){el('Count').textContent=sel.size+' tanık seçildi';el('Remove').disabled=!sel.size;el('Assign').disabled=!sel.size&&!defs.has(el('Lemma').value.trim());el('Assign').textContent=sel.size?'Seçimi maddeye bağla':'Maddeyi güncelle'}
+function search(){let q=lower(el('Query').value.trim());found=rows.filter(r=>(!el('Only').checked||!r.lemma)&&(!q||lower(r.w).includes(q)||lower(r.lemma).includes(q)));pg=0;paint()}
+function paint(){let list=el('Rows');list.replaceChildren();list.scrollTop=0
+ for(let r of found.slice(pg*40,pg*40+40)){
+ let label=node('label'),box=node('input'),context=node('span');box.type='checkbox';box.checked=sel.has(r.id);box.onchange=()=>{if(box.checked)sel.add(r.id);else sel.delete(r.id);status()}
+ let end=r.start+r.w.length;context.append((r.start>55?'…':'')+r.s.slice(Math.max(0,r.start-55),r.start),node('mark',r.w),r.s.slice(end,end+55)+(r.s.length>end+55?'…':''));label.append(box,node('small',r.ref),context);if(r.lemma)label.append(node('em','→ '+r.lemma));list.append(label)
+ }
+ if(!found.length)list.textContent='Eşleşen tanık yok.'
+ el('Page').textContent=found.length+' tanık'+(found.length?' · '+(pg+1)+' / '+Math.ceil(found.length/40):'');el('Prev').disabled=!pg;el('Next').disabled=40*(pg+1)>=found.length;status()
+}
+function update(){let groups=new Map(),assigned=0
+ for(let r of rows){if(!r.lemma)continue;assigned++;if(!groups.has(r.lemma))groups.set(r.lemma,new Map());let forms=groups.get(r.lemma);if(!forms.has(r.w))forms.set(r.w,[]);forms.get(r.w).push(r.ref)}
+ el('Stats').textContent=(name||'Metin')+' · '+rows.length+' tanık · '+(rows.length-assigned)+' atanmamış · '+groups.size+' madde';el('List').replaceChildren();el('Entries').replaceChildren();entries=[]
+ for(let k of [...defs.keys()])if(!groups.has(k))defs.delete(k)
+ for(let k of [...groups.keys()].sort(order)){
+ let [pos,gloss]=defs.get(k),head=[k,pos,gloss].filter(Boolean).join(' — '),article=node('article'),button=node('button',k),lines=[];button.onclick=()=>{el('Lemma').value=k;fill();el('Lemma').focus()};article.append(button,node('span',head.slice(k.length)));el('List').append(node('option',k))
+ let forms=groups.get(k);for(let w of [...forms.keys()].sort(order)){let loc=new Map();for(let ref of forms.get(w))loc.set(ref,(loc.get(ref)||0)+1);let line=w+' ('+forms.get(w).length+') — '+[...loc].map(([key,n])=>key+(n>1?' ×'+n:'')).join(', ');article.append(node('div',line));lines.push(line)}
+ entries.push([head,...lines].join('\n'));el('Entries').append(article)
+ }
+ el('Txt').disabled=!entries.length;if(!entries.length)el('Entries').textContent='İlk maddeyi oluşturduğunuzda sözlüğünüz burada görünecek.';search()
+}
+function fill(){let def=defs.get(el('Lemma').value.trim());[el('Pos').value,el('Gloss').value]=def||['',''];status()}
+function assign(remove){let key=remove?'':el('Lemma').value.trim().normalize();if(!remove&&!key)return msg('Madde başı girin.')
+ if(!sel.size&&!defs.has(key))return msg('Önce tanık seçin.')
+ if([...sel].some(id=>rows[id].lemma&&rows[id].lemma!==key)&&!confirm('Seçili tanıkların mevcut madde bağlantısı değişsin mi?'))return
+ if(key)defs.set(key,[el('Pos').value.trim(),el('Gloss').value.trim()]);for(let id of sel)rows[id].lemma=key
+ msg(sel.size?sel.size+' tanık '+(remove?'serbest bırakıldı.':key+' maddesine bağlandı.'):'Madde güncellendi.');dirty=true;sel.clear();el('Form').reset();update()
+}
+
+function save(file,body,type){let a=node('a');a.download=file;a.href=URL.createObjectURL(new Blob([body],{type}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+function clean(){if(el('Text').value!==source||el('Name').value!==name){msg('Metin veya eser adı değişti. Önce metni dizinleyin.');el('Source').open=true;return false}return true}
+el('Backup').onclick=()=>{if(!rows.length)return msg('Önce metni dizinleyin.');if(!clean())return;save('dizin-proje.json',JSON.stringify({format:'dizin-1',name,source,keys:rows.map(r=>r.lemma),defs:[...defs].map(([k,v])=>[k,...v])}),'application/json');msg('Proje indirme isteği oluşturuldu. Yalnızca onaylanan atamalar kaydedilir.')}
+el('Csv').onclick=()=>{if(!clean())return;let data=[['Eser','Sıra','Konum','Biçim','Madde başı','Tür','Anlam','Satır','Satır içi konum (karakter)'],...rows.map(r=>[name,r.id+1,r.ref,r.w,r.lemma,...(defs.get(r.lemma)||['','']),r.s,[...r.s.slice(0,r.start)].length+1])];save('dizin-taniklar.csv','\uFEFF'+data.map(line=>line.map(x=>'"'+String(x).replace(/^(?=\s*[=+@-])/u,"'").replaceAll('"','""')+'"').join(';')).join('\r\n'),'text/csv;charset=utf-8')}
+el('Txt').onclick=()=>{if(clean())save('dizin-sozluk.txt',[name,...entries].filter(Boolean).join('\n\n'),'text/plain;charset=utf-8')}
+function file(p){isProject=p;el('File').accept=p?'.json':'.txt';el('File').value='';el('File').click()}
+el('File').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let txt=await f.text();if(isProject){let data=JSON.parse(txt);load(data.source,data.name,data)}else load(txt,f.name)}catch{msg('Dosya okunamadı. UTF-8 metin veya Dizin proje dosyası seçin.')}}
+el('Read').onclick=()=>file(false);el('Load').onclick=()=>file(true);el('Ex').onclick=()=>{load(demo,'Örnek metin · Temsilî tanıklar');if(source===demo){el('Query').value='gel';search();msg('“Eşleşenleri seç” ile altı tanığı seçin. Madde başına gel-, türe fiil yazıp onaylayın.')}}
+el('Build').onclick=()=>load(el('Text').value.replace(/\r\n?/g,'\n'),el('Name').value)
+el('Prev').onclick=()=>{pg--;paint()};el('Next').onclick=()=>{pg++;paint()};el('Only').onchange=el('Query').oninput=()=>{sel.clear();search()};el('All').onclick=()=>{sel=new Set(found.map(r=>r.id));paint()};el('None').onclick=()=>{sel.clear();paint()};el('Lemma').oninput=fill;el('Form').onsubmit=e=>{e.preventDefault();if(clean())assign(false)};el('Remove').onclick=()=>{if(clean())assign(true)}
+function toggle(on){el('').hidden=!on;link.setAttribute('aria-expanded',String(on));history.replaceState(null,'',on?'#dizin':'#araclar');link.scrollIntoView()}
+link.onclick=()=>toggle(el('').hidden);el('Close').onclick=()=>toggle(false);if(location.hash==='#dizin')toggle(true);window.addEventListener('hashchange',()=>{if(location.hash==='#dizin')toggle(true)})
+})()
 </script></body></html>
