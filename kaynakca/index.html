@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaynakça Denetçisi · Alper Yıldız</title>
+<meta name="description" content="Makale ve tezlerde metin içi atıflarla kaynakçayı karşılaştırır. Eksik ve atıfsız kaynakları, yıl ve yazım uyuşmazlıklarını, DLT ve KB gibi eser kısaltmalarını denetler. Ücretsizdir, metniniz tarayıcınızda kalır.">
+<link rel="canonical" href="https://starepla.github.io/kaynakca/">
+<meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta property="og:title" content="Kaynakça Denetçisi"><meta property="og:description" content="Makale ve tezlerde metin içi atıflarla kaynakçayı karşılaştırır. Eksik ve atıfsız kaynakları, yıl ve yazım uyuşmazlıklarını, DLT ve KB gibi eser kısaltmalarını denetler. Ücretsizdir, metniniz tarayıcınızda kalır."><meta property="og:url" content="https://starepla.github.io/kaynakca/"><meta property="og:image" content="https://starepla.github.io/og.png">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#1547d5">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%20-27%20192%20192%22%3E%3Crect%20y%3D%22-27%22%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2234%22%20fill%3D%22white%22%2F%3E%3Cg%20fill%3D%22%23343434%22%3E%3Cpath%20d%3D%22M11.5%2084%2073%2022.7Q74.7%2021%2077%2021H110.5L49%2082.4Q47.5%2084%2045%2084ZM81.5%20117.2%20142.8%2056Q144.6%2054.3%20147%2054.3H180.5L119.3%20115.5Q117.5%20117.2%20115.2%20117.2Z%22%2F%3E%3Ccircle%20cx%3D%2295.4%22%20cy%3D%2269.45%22%20r%3D%2212.65%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kaynakça Denetçisi","url":"https://starepla.github.io/kaynakca/","applicationCategory":"EducationalApplication","operatingSystem":"Tarayıcı","inLanguage":"tr","isAccessibleForFree":true,"author":{"@type":"Person","name":"Alper Yıldız","url":"https://starepla.github.io/"}}</script>
+<link rel="stylesheet" href="../ortak/site.css">
+<style>
+.kutu{display:grid;grid-template-columns:1fr;gap:22px}.kutu.ayri{grid-template-columns:1.4fr 1fr}#metin,#kay{height:300px;margin-top:8px}#kis{height:92px;margin-top:8px;font-family:var(--mono);font-size:14px}
+#durum{min-height:1.6em;color:var(--uyari);margin:6px 0}
+.ozet{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--paper);margin:22px 0 8px}.ozet div{padding:14px 16px;border-right:1px solid var(--line)}.ozet div:last-child{border:0}.ozet b{display:block;font-size:30px;letter-spacing:-.03em;line-height:1.15;font-variant-numeric:tabular-nums}.ozet span{font-size:14px;color:var(--muted)}
+.grup{border-top:1px solid var(--line);padding:18px 0}.grup>summary{display:flex;gap:12px;align-items:baseline;font-size:19px;letter-spacing:-.02em;list-style:none}.grup>summary::-webkit-details-marker{display:none}.grup>summary:before{content:"+";color:var(--red);width:14px}.grup[open]>summary:before{content:"–"}.grup>summary em{font:14px var(--mono);color:var(--muted)}
+.grup>p{color:var(--muted);font-size:15px;margin:8px 0 6px 26px}
+.md{display:grid;grid-template-columns:1fr auto;gap:2px 18px;padding:13px 0;margin-left:26px;border-top:1px solid var(--line)}.md b{font-size:16px}.md div{grid-column:1;overflow-wrap:anywhere}.md .msg{font-size:15px}.md .ctx{font-size:14px;color:var(--muted)}.md mark{background:var(--wash);color:var(--ink);padding:1px 3px}.md button{grid-column:2;grid-row:1;font-size:14px}
+.temiz{margin:8px 0 0 26px;color:var(--muted)}
+#soru{background:var(--paper);border:1px solid var(--line);padding:22px;max-width:760px}#soru h3{margin:6px 0 14px}#soru small{font:13px var(--mono);color:var(--muted)}#secenek{display:grid;gap:8px}#secenek button{border:1px solid var(--line);border-radius:3px;padding:11px 14px;text-align:left}#secenek button:enabled:hover{border-color:var(--red)}#secenek .dogru{background:#daff78;color:#172131;opacity:1}#secenek .yanlis{background:#ffdbcb;color:#76270e;opacity:1}
+.sss details{border-top:1px solid var(--line);padding:14px 0}.sss p{color:var(--muted)}ul.liste{padding-left:20px;margin:10px 0}ul.liste li{margin:7px 0;max-width:68ch}
+#atif{font:14px/1.6 var(--mono);background:var(--paper);border:1px solid var(--line);padding:12px 14px;max-width:none;overflow-wrap:anywhere}
+@media(max-width:760px){.kutu.ayri{grid-template-columns:1fr}.ozet{grid-template-columns:1fr 1fr}.ozet div:nth-child(2){border-right:0}.ozet div:nth-child(-n+2){border-bottom:1px solid var(--line)}.md,.grup>p,.temiz{margin-left:0}}
+</style></head>
+<body>
+<header id="ust"><a class="logo" href="../" aria-label="Alper Yıldız ana sayfa"><svg viewBox="10 19 172 100" width="76" height="44" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M11.5 84 73 22.7Q74.7 21 77 21H110.5L49 82.4Q47.5 84 45 84ZM81.5 117.2 142.8 56Q144.6 54.3 147 54.3H180.5L119.3 115.5Q117.5 117.2 115.2 117.2Z"/><circle cx="95.4" cy="69.45" r="12.65"/></svg></a><nav aria-label="Site"><a href="../#araclar">Araçlar</a><a href="../#yayinlar">Yayınlar</a><a href="../#profil">Akademik profil</a><a href="../#iletisim">İletişim</a></nav><button id="theme" aria-label="Koyu temayı aç" title="Temayı değiştir"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button></header>
+<main>
+<p class="yol"><a href="../#araclar">Araştırma araçları</a> / Kaynakça Denetçisi</p>
+<div class="giris"><h1>Kaynakça Denetçisi</h1><p>Metindeki atıflarla kaynakçayı karşılaştırır. Kaynakçada olmayan atıfları, atıf yapılmayan kaynakları, yıl ve yazım uyuşmazlıklarını gösterir. Türkoloji yayınlarında kullanılan eser kısaltmalarını da tanır.</p></div>
+<section aria-label="Denetim">
+<div class="sira"><button class="btn" id="dosya">Word veya TXT aç</button><button class="ln" id="ornek">Örnekle dene</button><button class="ln" id="ayir" aria-pressed="false">Kaynakçayı ayrı yapıştır</button><button class="ln" id="sil">Temizle</button><input type="file" id="f" accept=".docx,.txt,text/plain" hidden></div>
+<div class="kutu" id="kutu"><label><span id="etiket">Metnin tamamı, kaynakça dâhil</span><textarea id="metin" spellcheck="false" placeholder="Makalenizi veya tez bölümünüzü kaynakçasıyla birlikte yapıştırın…"></textarea></label>
+<label id="kayKutu" hidden>Kaynakça<textarea id="kay" spellcheck="false" placeholder="Her kayıt ayrı satırda…"></textarea></label></div>
+<details style="margin-top:16px"><summary>Eser kısaltmaları</summary><p class="ipucu">Metinde yılsız kullandığınız kısaltmaları kaynakçadaki kayda bağlayın. Her satıra bir kısaltma yazın.</p><textarea id="kis" spellcheck="false" aria-label="Eser kısaltmaları" placeholder="DLT = Ercilasun ve Akkoyunlu, 2014&#10;KB = Arat, 1947"></textarea></details>
+<div class="sira"><button class="btn" id="git">Denetle</button><span class="ipucu">Metniniz tarayıcınızda işlenir, hiçbir yere gönderilmez.</span></div>
+<p id="durum" role="status"></p>
+<div id="sonuc" hidden><h2 tabindex="-1" id="sbas">Sonuç</h2><div class="ozet" id="ozet"></div><div class="sira"><button class="ln" id="word">Raporu Word olarak indir ↓</button><button class="ln" id="kopya">Raporu kopyala</button><button class="ln" id="geri" hidden></button></div><div id="gruplar"></div></div>
+</section>
+<section class="iki"><h2>Neleri denetler?</h2><div><ul class="liste">
+<li>Metinde geçip kaynakçada bulunmayan atıflar ve kaynakçada olup metinde hiç geçmeyen kayıtlar</li>
+<li>Yıl uyuşmazlığı, eksik “2012a / 2012b” harfleri, <em>Nevâyî / Nevayi</em> gibi yazım farkları</li>
+<li>İki yazarlı kaynakta eksik ad, üç ve daha çok yazarlı kaynakta “vd.” kullanımı</li>
+<li>Alfabetik sıra (Türk alfabesine göre), yinelenen kayıtlar, DOI biçimi, yayın yeri</li>
+<li>“akt.” ile verilen ikincil kaynaklar: yalnızca elinizdeki kaynak kaynakçada aranır</li>
+<li>(Ergin, 1993, s. 45), (Ergin 1993: 45) ve “Ergin’e göre (1993)” yazımlarının üçü de</li></ul></div></section>
+<section class="iki"><h2>Sınırları</h2><div><p>Yazar–tarih düzeniyle çalışır. Numaralı atıfları ve dipnotla kaynak gösterme düzenini eşleştirmez; Word dosyasındaki dipnotların içindeki yazar–tarih atıflarını okur.</p><p>Kaynağın gerçekten var olup olmadığını ve künyenin doğruluğunu araştırmaz. Biçim önerileri APA 7’yi esas alır; derginizin veya enstitünüzün kılavuzu farklıysa ona uyun. Sonuçları gözden geçirmeden metninizi değiştirmeyin.</p></div></section>
+<section class="iki" id="alistirma"><h2>Öğrenci alıştırması</h2><div id="soru"><small id="sno" aria-live="polite"></small><h3 id="sm" tabindex="-1"></h3><div id="secenek"></div><p id="acik" role="status"></p><button class="btn" id="ileri" hidden></button></div></section>
+<section class="iki"><h2>Sık sorulanlar</h2><div class="sss">
+<details><summary>Metnim bir sunucuya gidiyor mu?</summary><p>Hayır. Dosya okuma, karşılaştırma ve rapor hazırlama kendi tarayıcınızda yapılır. Sayfa açıldıktan sonra internet bağlantısı kesilse de araç çalışır.</p></details>
+<details><summary>Kaynakça bölümü bulunamadı diyor. Ne yapmalıyım?</summary><p>Araç “Kaynakça”, “Kaynaklar” veya “References” gibi tek başına bir satırda duran başlığı arar. Başlığınız farklıysa “Kaynakçayı ayrı yapıştır” seçeneğini kullanın.</p></details>
+<details><summary>PDF’den kopyaladığım metin çalışır mı?</summary><p>Çoğunlukla çalışır. Satır sonlarında bölünen kaynakça kayıtları birleştirilir. Yine de en güvenilir sonuç Word dosyasından alınır.</p></details>
+<details><summary>Atıf olmayan bir parantezi atıf saydı.</summary><p>Maddenin yanındaki “Yok say” düğmesiyle listeden ve rapordan çıkarabilirsiniz.</p></details></div></section>
+<section class="iki"><h2>Atıf</h2><div><p id="atif"></p><button class="ln" id="atifK">Atfı kopyala</button></div></section>
+</main>
+<footer><span>© 2026 Alper Yıldız</span><a href="../">Ana sayfa</a></footer>
+<script src="../ortak/site.js"></script><script src="denetci.js"></script><script src="sayfa.js"></script>
+</body></html>
