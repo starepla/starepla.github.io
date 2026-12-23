@@ -5,14 +5,10 @@ const DON={kok:['Köktürk',8],kar:['Karahanlı',11],cag:['Çağatay',15],ozb:['
 const KOL={bati:['kok','eat','osm','tt'],dogu:['kok','kar','cag','ozb']}
 /* köşeli ayraç: açıklamada izlenen ses */
 const S={
- ayak:{sira:'ADBK',vurgu:'D',oku:{kok:'a[d]aḳ',kar:'a[ḏ]aḳ',cag:'a[y]aġ',ozb:'o[y]oq',eat:'a[y]aḳ',osm:'a[y]aḳ',tt:'a[y]ak'},
-  not:'Köktürkçedeki d, Karahanlıda ḏ olur, sonra iki kolda da y’ye döner. Kâşgarlı Mahmud 11. yüzyılda y’li ve z’li biçimleri de boy boy kaydeder.'},
- su:{sira:'SUB',vurgu:'B',oku:{kok:'su[b]',kar:'su[w]',cag:'su',ozb:'su[v]',eat:'ṣu',osm:'ṣu',tt:'su'},
-  not:'Sondaki b önce w olur, Özbekçede v olarak yaşar, Batı kolunda düşer. İzi bugün “suyu” ve “suyun” derken araya giren y’de duyulur.'},
- tanrı:{sira:'TENRI',vurgu:'N',oku:{kok:'te[ŋ]ri',kar:'te[ŋ]ri',cag:'te[ŋ]ri',ozb:'ta[ng]ri',eat:'ta[ŋ]rı',osm:'ta[ŋ]rı',tt:'ta[n]rı'},
-  not:'Orhun yazıtlarında hem gök hem Tanrı demektir. Batı kolunda ünlüler kalınlaşır, geniz n’si (ŋ) bugün n’ye dönmüştür.'},
- göz:{sira:'KOZ',vurgu:'K',oku:{kok:'[k]öz',kar:'[k]öz',cag:'[k]öz',ozb:'[k]oʻz',eat:'[g]öz',osm:'[g]öz',tt:'[g]öz'},
-  not:'Batı kolunda söz başındaki k, g’ye döner. Arap harfli yazı ikisini ayırmadığı için değişim yazıda görünmez, yalnızca okunuşta kalır.'}}
+ ayak:{sira:'ADBK',vurgu:'D',oku:{kok:'a[d]aḳ',kar:'a[ḏ]aḳ',cag:'a[y]aġ',ozb:'o[y]oq',eat:'a[y]aḳ',osm:'a[y]aḳ',tt:'a[y]ak'}},
+ su:{sira:'SUB',vurgu:'B',oku:{kok:'su[b]',kar:'su[w]',cag:'su',ozb:'su[v]',eat:'ṣu',osm:'ṣu',tt:'su'}},
+ tanrı:{sira:'TENRI',vurgu:'N',oku:{kok:'te[ŋ]ri',kar:'te[ŋ]ri',cag:'te[ŋ]ri',ozb:'ta[ng]ri',eat:'ta[ŋ]rı',osm:'ta[ŋ]rı',tt:'ta[n]rı'}},
+ göz:{sira:'KOZ',vurgu:'K',oku:{kok:'[k]öz',kar:'[k]öz',cag:'[k]öz',ozb:'[k]oʻz',eat:'[g]öz',osm:'[g]öz',tt:'[g]öz'}}}
 const UC=1.5,DUR=1,GEC=1.8,TOP=2*UC+2*DUR+3*GEC
 const bas=[0,UC+GEC,UC+2*GEC+DUR,UC+3*GEC+2*DUR],son=[UC,UC+GEC+DUR,UC+2*GEC+2*DUR,TOP],orta=bas.map((b,i)=>(b+son[i])/2)
 const el=(t,s,c)=>{let x=document.createElement(t);if(s!=null)x.textContent=s;if(c)x.className=c;return x}
@@ -67,11 +63,10 @@ function ciz(){
  G.forEach(([id])=>svg.append(yol[id]))
  let e=u>0&&u<1&&i<3?Math.sin(Math.PI*yum(u))**.8*8.5*G.guc:0;if(e>.25){bulan.setAttribute('stdDeviation',e.toFixed(2));svg.setAttribute('filter','url(#sAkis)')}else svg.removeAttribute('filter')
  for(let id in yol)if(!var_.has(id)){yol[id].remove();delete yol[id]}
- let s=u>=.5&&i<3?i+1:i,d=D[s],yy=Math.round(DON[D[i]][1]+(i<3?DON[D[i+1]][1]-DON[D[i]][1]:0)*(i<3?u:0))
- cubuk.value=t;cubuk.style.setProperty('--p',t/TOP*100+'%');$('sYuz').textContent=yy+'. yüzyıl'
- if(gosteri!==soz+d){gosteri=soz+d;$('sOku').replaceChildren(...S[soz].oku[d].split(/(\[.*?\])/).filter(Boolean).map(z=>z[0]==='['?el('b',z.slice(1,-1)):z));$('sDonem').textContent=DON[d][0]
-  cubuk.setAttribute('aria-valuetext',DON[d][0]+', '+DON[d][1]+'. yüzyıl: '+S[soz].oku[d].replace(/[\[\]]/g,''));dis.setAttribute('aria-label',DON[d][0]+' yazısıyla '+soz)
-  ;[...$('sDur').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===s))}
+ let s=u>=.5&&i<3?i+1:i,d=D[s]
+ cubuk.value=t;cubuk.style.setProperty('--p',t/TOP*100+'%')
+ if(gosteri!==soz+d){gosteri=soz+d;$('sOku').replaceChildren(...S[soz].oku[d].split(/(\[.*?\])/).filter(Boolean).map(z=>z[0]==='['?el('b',z.slice(1,-1)):z));$('sDonem').textContent=DON[d][0]+(DON[d][1]===21?'':', '+DON[d][1]+'. yüzyıl')
+  cubuk.setAttribute('aria-valuetext',DON[d][0]+', '+DON[d][1]+'. yüzyıl: '+S[soz].oku[d].replace(/[\[\]]/g,''));dis.setAttribute('aria-label',DON[d][0]+' yazısıyla '+soz)}
 }
 function kare(z){
  let dt=Math.min(.05,(z-ist)/1000);ist=z
@@ -84,14 +79,22 @@ function dugme(){$('sOyna').innerHTML=oynuyor?'<svg viewBox="0 0 256 256" aria-h
 function dur(){oynuyor=false;dugme()}
 function oynat(){let calis=oynuyor||hedef!=null;if(t>=TOP)t=0;hedef=null;oynuyor=true;dugme();if(!calis)basla()}
 function git(x,s,h=3.2){let calis=oynuyor||hedef!=null;dur();hedef={t:x,s,h:Math.max(h,Math.abs(x-t)/1.4)};if(!calis)basla()}
-function duraklar(){$('sDur').replaceChildren(...KOL[kol].map((d,k)=>{let b=el('button');b.style.left=orta[k]/TOP*100+'%';b.append(el('strong',S[soz].oku[d].replace(/[\[\]]/g,'')),el('span',DON[d][0]),el('small',DON[d][1]===21?'bugün':DON[d][1]+'. yüzyıl'));b.onclick=()=>git(orta[k]);return b}));gosteri=''}
-function sec(){for(let b of $('sSec').children)b.setAttribute('aria-pressed',b.textContent===soz);for(let b of $('sKol').children)b.setAttribute('aria-pressed',b.dataset.k===kol);$('sNot').textContent=S[soz].not;duraklar()}
+function duraklar(){$('sDur').replaceChildren(...KOL[kol].map((d,k)=>{let b=el('i');b.style.left=orta[k]/TOP*100+'%';return b}));gosteri=''}
+function sec(){for(let b of $('sSec').children)b.setAttribute('aria-pressed',b.textContent===soz);for(let b of $('sKol').children)b.setAttribute('aria-pressed',b.dataset.k===kol);duraklar()}
 Object.keys(S).forEach(k=>{let b=el('button',k);b.onclick=()=>{if(k===soz)return oynat();dur();hedef=null;dis.classList.add('sil');setTimeout(()=>{soz=k;t=0;sec();ciz();dis.classList.remove('sil');setTimeout(oynat,250)},220)};$('sSec').append(b)})
 for(let b of $('sKol').children)b.onclick=()=>{if(b.dataset.k===kol)return;let yeni=()=>{kol=b.dataset.k;t=0;sec();ciz();oynat()};t>son[0]?git(0,yeni,9):yeni()}
 $('sOyna').onclick=()=>oynuyor?dur():oynat()
 const adim=y=>{let i=orta.findIndex(o=>Math.abs(o-t)<.12);git(y>0?orta.find(o=>o>t+.12)??TOP:[...orta].reverse().find(o=>o<t-.12)??0)}
 $('sGeri').onclick=()=>adim(-1);$('sIleri').onclick=()=>adim(1)
 cubuk.max=TOP;cubuk.oninput=()=>{dur();hedef=null;t=+cubuk.value;ciz()}
+/* kontroller: farede üzerine gelince, dokunmatikte dokununca görünür */
+const kap=$('soz');let sakla=0
+const ac=(v,sn)=>{clearTimeout(sakla);kap.classList.toggle('acik',v);if(v&&sn)sakla=setTimeout(()=>oynuyor?ac(false):ac(true,sn),sn*1000)}
+kap.onpointerenter=e=>{if(e.pointerType==='mouse')ac(true)};kap.onpointerleave=e=>{if(e.pointerType==='mouse'&&!e.buttons)ac(false)}
+let fare=true;kap.addEventListener('pointerdown',e=>{fare=e.pointerType==='mouse'})
+addEventListener('pointerup',e=>{if(e.pointerType==='mouse'&&!kap.contains(e.target))ac(false)})
+kap.onclick=e=>{let ic=e.target.closest('.sOynatici');if(fare){if(!ic)oynuyor?dur():oynat()}else ac(ic?true:!kap.classList.contains('acik'),4)}
+document.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'&&!kap.contains(e.target))ac(false)})
 sec();ciz();dugme();window.sozcukGit=(s,k,x)=>{dur();hedef=null;soz=s;kol=k;t=x;sec();ciz()}
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setTimeout(()=>{if(!scrollY&&t===0)oynat()},500)
 })()
