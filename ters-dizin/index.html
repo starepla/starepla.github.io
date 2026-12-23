@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ters Dizin · Alper Yıldız</title>
+<meta name="description" content="Metninizin veya sözcük listenizin ters dizinini (tersine sözlük) hazırlar. Türk alfabesine ve çeviri yazı harflerine göre sondan başa sıralar, -lIk ve -CI gibi ek kalıplarını arar, Word çıktısı verir. Ücretsizdir.">
+<link rel="canonical" href="https://starepla.github.io/ters-dizin/">
+<meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta property="og:title" content="Ters Dizin"><meta property="og:description" content="Metninizin veya sözcük listenizin ters dizinini (tersine sözlük) hazırlar. Türk alfabesine ve çeviri yazı harflerine göre sondan başa sıralar, -lIk ve -CI gibi ek kalıplarını arar, Word çıktısı verir. Ücretsizdir."><meta property="og:url" content="https://starepla.github.io/ters-dizin/"><meta property="og:image" content="https://starepla.github.io/og.png">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#1547d5">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%20-27%20192%20192%22%3E%3Crect%20y%3D%22-27%22%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2234%22%20fill%3D%22white%22%2F%3E%3Cg%20fill%3D%22%23343434%22%3E%3Cpath%20d%3D%22M11.5%2084%2073%2022.7Q74.7%2021%2077%2021H110.5L49%2082.4Q47.5%2084%2045%2084ZM81.5%20117.2%20142.8%2056Q144.6%2054.3%20147%2054.3H180.5L119.3%20115.5Q117.5%20117.2%20115.2%20117.2Z%22%2F%3E%3Ccircle%20cx%3D%2295.4%22%20cy%3D%2269.45%22%20r%3D%2212.65%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Ters Dizin","url":"https://starepla.github.io/ters-dizin/","applicationCategory":"EducationalApplication","operatingSystem":"Tarayıcı","inLanguage":"tr","isAccessibleForFree":true,"author":{"@type":"Person","name":"Alper Yıldız","url":"https://starepla.github.io/"}}</script>
+<link rel="stylesheet" href="../ortak/site.css">
+<style>
+#metin{height:220px;margin-top:8px}.sec{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin:16px 0}.sec label{font-weight:400;display:flex;gap:8px;align-items:center}.sec select{width:auto;padding:7px 9px}.sec input[type=number]{width:74px;background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:7px 9px}
+#durum{min-height:1.6em;color:var(--uyari);margin:6px 0}
+#ara{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:12px 20px;align-items:center;margin:22px 0 6px}#ek{font-size:19px}
+.hap{display:flex;flex-wrap:wrap;gap:6px}.hap button{border:1px solid var(--line);border-radius:3px;padding:5px 11px;font-size:15px}.hap button:hover,.hap button[aria-pressed=true]{background:var(--wash);color:var(--red);border-color:var(--red)}
+#harf{margin:16px 0 0}#harf button{min-width:38px;padding:5px 8px}#harf small{color:var(--muted);font-size:12px;margin-left:4px}
+#say{margin:18px 0 8px;font-weight:600}
+#liste{background:var(--paper);border:1px solid var(--line);padding:20px 22px;columns:190px;column-gap:34px;column-rule:1px solid var(--line)}#liste.uzun{columns:1}
+#liste h3{color:var(--red);font-size:24px;break-after:avoid;border-bottom:1px solid var(--line);padding-bottom:3px;margin:16px 0 6px}#liste h3:first-child{margin-top:0}
+#liste div{display:flex;justify-content:space-between;gap:12px;break-inside:avoid;line-height:1.62}#liste i{font:13px/1.9 var(--mono);color:var(--muted);font-style:normal}#liste span{text-align:right;overflow-wrap:anywhere;font-size:17px;margin-left:auto}#liste mark{background:none;color:var(--red);font-weight:600}#liste p{margin:0;column-span:all}
+#sonlar{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:2px 34px;margin-top:14px}#sonlar button{display:grid;grid-template-columns:64px 1fr 44px;gap:10px;align-items:center;text-align:left;padding:5px 0;font-size:16px}#sonlar button:hover b{text-decoration:underline}#sonlar b{text-align:right;color:var(--red)}#sonlar em{height:9px;background:var(--wash);display:block}#sonlar em i{display:block;height:100%;background:var(--red)}#sonlar span{font:13px var(--mono);text-align:right}
+table{border-collapse:collapse;width:100%;max-width:620px;font-size:16px}td,th{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--muted)}td:first-child{font-family:var(--mono);color:var(--red);white-space:nowrap}
+#soru{background:var(--paper);border:1px solid var(--line);padding:22px;max-width:760px}#soru h3{margin:6px 0 14px}#soru small{font:13px var(--mono);color:var(--muted)}#secenek{display:grid;gap:8px}#secenek button{border:1px solid var(--line);border-radius:3px;padding:11px 14px;text-align:left}#secenek button:enabled:hover{border-color:var(--red)}#secenek .dogru{background:#daff78;color:#172131;opacity:1}#secenek .yanlis{background:#ffdbcb;color:#76270e;opacity:1}
+.sss details{border-top:1px solid var(--line);padding:14px 0}.sss p{color:var(--muted)}
+#atif{font:14px/1.6 var(--mono);background:var(--paper);border:1px solid var(--line);padding:12px 14px;max-width:none;overflow-wrap:anywhere}
+@media(max-width:760px){#ara{grid-template-columns:1fr}#liste{columns:140px;padding:16px;column-gap:26px}}
+</style></head>
+<body>
+<header id="ust"><a class="logo" href="../" aria-label="Alper Yıldız ana sayfa"><svg viewBox="10 19 172 100" width="76" height="44" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M11.5 84 73 22.7Q74.7 21 77 21H110.5L49 82.4Q47.5 84 45 84ZM81.5 117.2 142.8 56Q144.6 54.3 147 54.3H180.5L119.3 115.5Q117.5 117.2 115.2 117.2Z"/><circle cx="95.4" cy="69.45" r="12.65"/></svg></a><nav aria-label="Site"><a href="../#araclar">Araçlar</a><a href="../#yayinlar">Yayınlar</a><a href="../#profil">Akademik profil</a><a href="../#iletisim">İletişim</a></nav><button id="theme" aria-label="Koyu temayı aç" title="Temayı değiştir"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button></header>
+<main>
+<p class="yol"><a href="../#araclar">Araştırma araçları</a> / Ters Dizin</p>
+<div class="giris"><h1>Ters Dizin</h1><p>Sözcükleri sondan başa doğru sıralar. Aynı ekle biten sözcükler ve aynı kafiyeyi taşıyan dizeler yan yana gelir. Türk alfabesini ve çeviri yazı harflerini tanır.</p></div>
+<section aria-label="Ters dizin oluştur">
+<div class="sira"><button class="btn" id="dosya">Dosya aç</button><button class="ln" id="ornek">Örnekle dene</button><button class="ln" id="sil">Temizle</button><span class="ipucu">Word, TXT veya Dizin aracının proje dosyası (.json)</span><input type="file" id="f" accept=".docx,.txt,.json,text/plain" hidden></div>
+<label>Metin, sözcük listesi veya dizeler<textarea id="metin" spellcheck="false" placeholder="Metninizi yapıştırın. Liste kullanıyorsanız her satıra bir sözcük, madde başı veya dize yazın…"></textarea></label>
+<div class="sec"><label>Girdi <select id="tur"><option value="">Kendiliğinden belirle</option><option value="metin">Akan metin</option><option value="liste">Liste (her satır bir kayıt)</option></select></label><label>En az <input type="number" id="enaz" min="1" value="1"> kez geçen</label><label><input type="checkbox" id="kesme"> Kesmeden sonraki eki at</label><label><input type="checkbox" id="ayri"> Çeviri yazı harflerini ayrı sırala (k, ḳ)</label></div>
+<div class="sira"><button class="btn" id="git">Ters dizini oluştur</button><span class="ipucu">Metniniz tarayıcınızda işlenir, hiçbir yere gönderilmez.</span></div>
+<p id="durum" role="status"></p>
+<div id="sonuc" hidden>
+<h2 tabindex="-1" id="sbas">Sonuç</h2>
+<div id="ara"><input type="text" id="ek" aria-label="Son ses veya ek kalıbı" placeholder="Ek ara: -lIk, -CI, mış" autocomplete="off" spellcheck="false"><div class="hap" id="hazir"></div></div>
+<p class="ipucu">Büyük A, I, D, C, G, K değişen sesleri karşılar: -lIk araması -lık, -lik, -luk, -lük biçimlerini bulur.</p>
+<div class="hap" id="harf" aria-label="Son harf"></div>
+<p id="say" aria-live="polite"></p>
+<div id="liste"></div>
+<div class="sira"><button class="ln" id="cok" hidden>Daha fazla göster</button></div>
+<div class="sira"><button class="ln" id="word">Word olarak indir ↓</button><button class="ln" id="txt">TXT ↓</button><button class="ln" id="csv">CSV ↓</button><span class="ipucu">Görünen seçim indirilir.</span></div>
+<h3 style="margin-top:34px">En sık son sesler</h3><div class="sira hap" id="uz"></div><div id="sonlar"></div></div>
+</section>
+<section class="iki"><h2>Ne işe yarar?</h2><div><p><strong>Biçim bilgisi:</strong> Bir ekle biten bütün biçimleri toplar. Hangi ekin metinde ne kadar işlek olduğunu görürsünüz.</p><p><strong>Tarihî metinler:</strong> Okunması güç, sonu belli sözcüklerde aday biçimleri gösterir. Dizin aracında hazırladığınız madde başlarını doğrudan alır.</p><p><strong>Şiir:</strong> Dizeleri satır satır yapıştırın. Kafiye ve redifi ortak olanlar bir araya gelir.</p></div></section>
+<section class="iki"><h2>Ek kalıpları</h2><div><table><thead><tr><th>Yazılan</th><th>Karşıladığı sesler</th><th>Örnek</th></tr></thead><tbody>
+<tr><td>A</td><td>a, e</td><td>-lAr: kuşlar, evler</td></tr><tr><td>I</td><td>ı, i, u, ü</td><td>-lIk: kitaplık, gözlük</td></tr><tr><td>U</td><td>u, ü</td><td>-Um: kuzum, yüzüm</td></tr><tr><td>D</td><td>d, t</td><td>-DA: evde, sokakta</td></tr><tr><td>C</td><td>c, ç</td><td>-CI: kapıcı, sözlükçü</td></tr><tr><td>G</td><td>g, ğ, k</td><td>-GAn: çalışkan, girgen</td></tr><tr><td>K</td><td>k, g, ğ</td><td>-mAK: gelmek</td></tr><tr><td>( )</td><td>düşebilen ses</td><td>-(I)ş: gülüş, bakış</td></tr></tbody></table></div></section>
+<section class="iki"><h2>Sınırları</h2><div><p>Arama yazılışa bakar, çözümleme yapmaz. “-lIk” kalıbı <em>kitaplık</em> ile birlikte <em>balık</em> sözcüğünü de getirir. Ek olup olmadığına siz karar verirsiniz.</p><p>Akan metinde sözcükler çekimli biçimleriyle listelenir. Madde başlarının ters dizini için liste veya Dizin projesi kullanın.</p></div></section>
+<section class="iki" id="alistirma"><h2>Öğrenci alıştırması</h2><div id="soru"><small id="sno" aria-live="polite"></small><h3 id="sm" tabindex="-1"></h3><div id="secenek"></div><p id="acik" role="status"></p><button class="btn" id="ileri" hidden></button></div></section>
+<section class="iki"><h2>Sık sorulanlar</h2><div class="sss">
+<details><summary>Sıralama hangi kurala göre yapılıyor?</summary><p>Son harften başlanır, harfler Türk alfabesindeki sırayla karşılaştırılır. <em>Ağaç</em> sözcüğü <em>ilaç</em>tan önce gelir, çünkü sondan üçüncü harfte ğ, l’den öncedir. Kesme, kısa çizgi, ayın ve hemze sıralamaya katılmaz.</p></details>
+<details><summary>Çeviri yazı harfleri nereye giriyor?</summary><p>Kendiliğinden asıl harfin yanına girer: ḳ, k ile; ḫ ve ḥ, h ile; ā, a ile sıralanır. “Ayrı sırala” seçeneğinde bunlar asıl harften sonra gelen bağımsız harfler sayılır.</p></details>
+<details><summary>Sıklıkları olan bir listem var.</summary><p>Her satıra “gözlük;12” biçiminde yazın. Excel’den kopyalanan iki sütun da çalışır.</p></details></div></section>
+<section class="iki"><h2>Atıf</h2><div><p id="atif"></p><button class="ln" id="atifK">Atfı kopyala</button></div></section>
+</main>
+<footer><span>© 2026 Alper Yıldız</span><a href="../">Ana sayfa</a></footer>
+<script src="../ortak/site.js"></script><script src="motor.js"></script><script src="sayfa.js"></script>
+</body></html>
