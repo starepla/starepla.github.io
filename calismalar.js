@@ -1,6 +1,21 @@
 /* Akademik çalışmalar: listeden seçilen çalışmanın özeti, içeriğinden bir kesit ve künyesi gösterilir. */
 ;(()=>{
 const W=[
+{id:'yemin',yil:2026,tur:'Kitap bölümü',k:'bolum',m:'ant',ad:'A Comparative Analysis of the Concept of Oath Taking in Turkish Literature and World Literature',yer:'From World Mythology to National Literature: Rewriting World Myths in Turkish Literature, Cambridge Scholars Publishing',ortak:'Seyfettin Özdemirel ve Demet Canarslan Yıldız ile',
+ oz:'Yemini Türk edebiyatında ve Sümer, Yunan ve Çin geleneklerinde karşılaştırıyor. Önce ant sözcüğünün Eski Türkçeden bugüne izini sürüyor, sonra Yaşar Kemal’in Ağrı Dağı Efsanesi ile Üç Anadolu Efsanesi’ne bakıyor. Bölümün dili İngilizce.',
+ ic:['Yaşar Kemal’de yemin hangi biçimlerde görülüyor?','etiket',['söz verme','adak','kan kardeşliği','tören','deyimler','kutsal değerler üzerine ant']],
+ apa:'Yıldız, A., Özdemirel, S. ve Canarslan Yıldız, D. (2026). A comparative analysis of the concept of oath taking in Turkish literature and world literature. V. Kılıç (Ed.), From world mythology to national literature: Rewriting world myths in Turkish literature içinde. Cambridge Scholars Publishing.',
+ bag:[['Bölümün sayfası','https://www.academia.edu/172810326/'],['Yayınevi sayfası','https://www.cambridgescholars.com/product/978-1-0364-8062-2']]},
+{id:'derlem-tasarimi',yil:2026,tur:'Bildiri özeti',k:'inceleme',m:'</>',ad:'Yapay Zekâ Çağında Araştırmacı Olmak: Balkan Türkçesi İçin Sezgisel Kodlama ile Derlem Tasarımı',yer:'II. Uluslararası Balkanlarda Türk Dili, Edebiyatı ve Kültürü Sempozyumu Bildiriler Kitabı, s. 499-500',
+ oz:'Programlama bilgisi sınırlı bir dil araştırmacısının, yapay zekâ desteğiyle kendi derlemini nasıl hazırlayabileceğini tartışıyor. Yapay zekâ çıktıları kesin çözümleme değil, araştırmacının denetleyeceği aday veri sayılıyor.',
+ ic:['Dört uygulama senaryosu','adim',['Dijital kaynaklardan üst verileriyle metin derlemek','Ses kayıtlarının ilk yazıya dökümünü otomatik yapmak','Soru eki olmadan kurulan soru cümlelerini aday olarak taramak','Alıntı sözcükleri bağlamlı dizinle belirlemek']],
+ apa:'Yıldız, A. (2026). Yapay zekâ çağında araştırmacı olmak: Balkan Türkçesi için sezgisel kodlama ile derlem tasarımı [Bildiri özeti]. S. Arslan ve A. Yıldız (Ed.), II. Uluslararası Balkanlarda Türk Dili, Edebiyatı ve Kültürü Sempozyumu bildiriler kitabı içinde (s. 499-500). Çağ Üniversitesi Yayınları.',
+ bag:[['Kitabı aç','https://openaccess.cag.edu.tr/items/450c7555-967c-46bd-a1ea-07392bbbd549']]},
+{id:'anadolu-motifleri',yil:2026,tur:'Bildiri özeti',k:'inceleme',m:'dağ',ad:'Anadolu Sözlü Kültüründe Motiflerin Kültürel Bellekten Dijital Temsile Dönüşümü: Yapay Zekâ Destekli Metinler Üzerine Bir İnceleme',yer:'Uluslararası Gelenekten Geleceğe Anadolu Motifleri Sempozyumu Özet Metinler Kitabı',
+ oz:'Yol, kader, dağ, ateş ve hayvan motiflerini iki yerde karşılaştırıyor: atasözleri ile deyimlerde ve yapay zekânın ürettiği metinlerde.',
+ ic:['Motif iki metinde ne yapıyor?','karsi',[['Gelenek','toplumsal deneyimi yoğunlaştırıyor, kuşaktan kuşağa aktarıyor'],['Yapay zekâ','tanıdık bir hava ve estetik çağrışım vermekle kalıyor']]],
+ apa:'Yıldız, A. (2026). Anadolu sözlü kültüründe motiflerin kültürel bellekten dijital temsile dönüşümü: Yapay zekâ destekli metinler üzerine bir inceleme [Bildiri özeti]. Uluslararası Gelenekten Geleceğe Anadolu Motifleri Sempozyumu özet metinler kitabı içinde.',
+ bag:[['Özeti oku','https://www.academia.edu/176445586/']]},
 {id:'oyun-dili',yil:2025,tur:'Kitap',k:'kitap',m:'söz',ad:'Sosyal Medya ve Bilgisayar Oyunlarında Kullanılan Sözlerin Günlük Dile Yansıması',yer:'Paradigma Akademi Yayınları',ortak:'Şirvan Kalsın, Seyfettin Özdemirel ve Demet Canarslan Yıldız ile',
  oz:'Sosyal medyada ve oyunlarda doğan sözlerin gündelik Türkçeye nasıl geçtiğini, hangi anlamlarla yerleştiğini ve ne kadar benimsendiğini inceliyor. Veriler Çağ Üniversitesi öğrencilerinden toplandı.',
  ic:['Araştırma nasıl yürütüldü?','adim',['Öğrenciler sosyal medyada ve oyunlarda kullandıkları sözleri yazdı.','Yeterince sık geçen sözler bir ankete dönüştürüldü.','Ankette bu sözlerin ne sıklıkta kullanıldığı ve nasıl anlaşıldığı ölçüldü.']],
@@ -11,6 +26,10 @@ const W=[
  ic:['Metin iki tarafı nasıl sunuyor?','karsi',[['Yönetenler','adaletli, Tanrı’nın desteklediği'],['İsyancılar','olumsuz adlandırma ve mecazlarla dışlanan']]],
  apa:'Yıldız, A. (2025). Son dönem Çağatay Türkçesinde bir karşı-propaganda metni: “Veli Han Töre İsyanı” ve siyasi söylem. Ş. Kalsın (Ed.), Tarihî metinler tanıklığında siyaset okumaları içinde (s. 403-425). Paradigma Akademi Yayınları.',
  bag:[['Bölümü oku','https://www.academia.edu/166248142/']]},
+{id:'internet-mem',yil:2024,tur:'Kitap bölümü',k:'bolum',m:'mem',ad:'İnternet Mem (Meme) Kültüründe Türkçe',yer:'Türk Dili Alanında Uluslararası Araştırmalar-I, Eğitim Yayınevi',
+ oz:'Uluslararası mem kültürüne giren Türkçe sözcük ve ifadeleri inceliyor. Bu sözlerin memlerde hangi bağlamlarda kullanıldığını, yabancılarca nasıl algılandığını ve dolaşırken nasıl bir anlam kazandığını araştırıyor.',
+ apa:'Yıldız, A. (2024). İnternet mem (meme) kültüründe Türkçe. Ş. Yıldız (Ed.), Türk dili alanında uluslararası araştırmalar-I içinde. Eğitim Yayınevi.',
+ bag:[['Bölümü oku','https://www.academia.edu/127080645/'],['Yayınevi sayfası','https://www.egitimyayinevi.com/turk-dili-alaninda-uluslararasi-arastirmalar-i']]},
 {id:'atasozleri',yil:2024,tur:'Kitap bölümü',k:'bolum',m:'“ ”',ad:'Sosyal Medyada Atasözlerinin Anlam Değişmeleri: Twitter (X) Örneği',yer:'Yapı, Anlam ve Kullanım Özellikleri Bakımından Türk Atasözleri, s. 455-462',
  oz:'Atasözlerinin X’te bilerek değiştirilmesini, yani aykırı atasözlerini inceliyor. Örnekler anlam, yapı ve bağlam bakımından karşılaştırılıyor. Değiştirilen sözler en çok siyaset üzerine; özgün atasözü ise arka planda hep tanınır kalıyor.',
  ic:['Atasözüne dokunun, X’teki biçimini görün','cevir',[['Armut dibine düşer','Jelibon dibine düşer','bir siyasetçinin çocuğu için'],['Sona kalan dona kalır','Seçimden sonraya kalan dona kalır','tutulmayan seçim vaatleri için'],['Tatlı dil yılanı deliğinden çıkarır','Tatlı dil yasayı torbadan çıkarır','torba yasa için'],['Emek olmadan yemek olmaz','Emek olmadan #finansalözgür olunmaz','finansal özgürlük söylemi için']]],
@@ -31,11 +50,16 @@ const W=[
  ic:['Divandaki şiirler','cubuk',[['gazel',676],['rubai',133],['kıta',50],['öteki biçimler',7]]],
  apa:'Yıldız, A. (2021). Ġarāibü’ṣ-Ṣıġar Dîvânı’nın söz varlığı [Yüksek lisans tezi, Atatürk Üniversitesi].',
  bag:[['Tezi oku','https://www.academia.edu/113969660/']]},
-{id:'turk-dunyasi',yil:2025,tur:'Bildiriler kitabı',k:'editor',m:'22.05',ad:'Uluslararası Türk Dünyasında Dil, Edebiyat ve Kültürel Etkileşim Sempozyumu Bildiriler Kitabı',yer:'Çağ Üniversitesi Yayınları',
+{id:'balkan-2',yil:2026,tur:'Bildiriler kitabı, editör',k:'editor',m:'01.06',ad:'II. Uluslararası Balkanlarda Türk Dili, Edebiyatı ve Kültürü Sempozyumu Bildiriler Kitabı',yer:'Çağ Üniversitesi Yayınları',ortak:'Sevin Arslan ile',
+ oz:'1 Haziran 2026’da düzenlenen sempozyumun tam metinlerini ve bildiri özetlerini bir araya getiriyor. Bildiriler Türkiye Türkçesi, Azerbaycan Türkçesi ve İngilizce.',
+ ic:['Kitaptaki konular','etiket',['Balkan Türk ağızları','dil etkileşimi','edebiyat tarihi','yazma eserler','halk bilimi','kültürel bellek']],
+ apa:'Arslan, S. ve Yıldız, A. (Ed.). (2026). II. Uluslararası Balkanlarda Türk Dili, Edebiyatı ve Kültürü Sempozyumu bildiriler kitabı. Çağ Üniversitesi Yayınları.',
+ bag:[['Kitabı aç','https://openaccess.cag.edu.tr/items/450c7555-967c-46bd-a1ea-07392bbbd549'],['Academia','https://www.academia.edu/180940670/']]},
+{id:'turk-dunyasi',yil:2025,tur:'Bildiriler kitabı, editör yardımcısı',k:'editor',m:'22.05',ad:'Uluslararası Türk Dünyasında Dil, Edebiyat ve Kültürel Etkileşim Sempozyumu Bildiriler Kitabı',yer:'Çağ Üniversitesi Yayınları',
  oz:'22 Mayıs 2025’te düzenlenen sempozyumun tam metin ve özet bildiri kitapları. Editör: Şirvan Kalsın.',
  apa:'Kalsın, Ş. (Ed.). (2025). Uluslararası Türk Dünyasında Dil, Edebiyat ve Kültürel Etkileşim Sempozyumu tam metin bildiriler kitabı. Çağ Üniversitesi Yayınları.',
  bag:[['Tam metin kitabı','https://www.academia.edu/145711792/'],['Özet kitabı','https://www.academia.edu/145711755/']]},
-{id:'balkan',yil:2025,tur:'Bildiriler kitabı',k:'editor',m:'28.04',ad:'I. Uluslararası Balkan Türklerinin Dili, Edebiyatı ve Kültürü Sempozyumu Bildiriler Kitabı',yer:'Çağ Üniversitesi Yayınları',
+{id:'balkan',yil:2025,tur:'Bildiriler kitabı, editör yardımcısı',k:'editor',m:'28.04',ad:'I. Uluslararası Balkan Türklerinin Dili, Edebiyatı ve Kültürü Sempozyumu Bildiriler Kitabı',yer:'Çağ Üniversitesi Yayınları',
  oz:'28 Nisan 2025’te düzenlenen sempozyumun tam metin ve özet bildiri kitapları. Tam metin kitabının editörü: Sevin Arslan.',
  apa:'Arslan, S. (Ed.). (2025). I. Uluslararası Balkan Türklerinin Dili, Edebiyatı ve Kültürü Sempozyumu tam metin bildiriler kitabı. Çağ Üniversitesi Yayınları.',
  bag:[['Tam metin kitabı','https://www.academia.edu/143767723/'],['Özet kitabı','https://www.academia.edu/143767582/']]}
@@ -43,7 +67,7 @@ const W=[
 const el=(t,s,c)=>{let x=document.createElement(t);if(s!=null)x.textContent=s;if(c)x.className=c;return x}
 const liste=$('cListe'),yan=$('cYan'),dar=matchMedia('(max-width:900px)'),p=el('article',null,'cDetay');p.id='cDetay'
 let secili=null
-W.forEach(w=>{if(w.id==='turk-dunyasi')liste.append(el('li','Editör yardımcılığı','cAra'));let li=el('li'),b=el('button'),s=el('span',null,'cMetin');b.append(el('span',w.yil,'cYil'));s.append(el('strong',w.ad),el('span',w.tur));b.append(s);b.onclick=()=>sec(dar.matches&&secili===w?null:w,true);li.append(b);liste.append(li);w.b=b;w.li=li})
+W.forEach(w=>{if(w.id==='balkan-2')liste.append(el('li','Editörlük','cAra'));let li=el('li'),b=el('button'),s=el('span',null,'cMetin');b.append(el('span',w.yil,'cYil'));s.append(el('strong',w.ad),el('span',w.tur));b.append(s);b.onclick=()=>sec(dar.matches&&secili===w?null:w,true);li.append(b);liste.append(li);w.b=b;w.li=li})
 function icerik([bas,tur,v]){
  let d=el('div',null,'cIc');d.append(el('h4',bas))
  if(tur==='adim'){let o=el('ol');v.forEach(x=>o.append(el('li',x)));d.append(o)}
