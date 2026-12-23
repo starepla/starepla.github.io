@@ -1,7 +1,7 @@
 /* Akademik çalışmalar: listeden seçilen çalışmanın özeti, içeriğinden bir kesit ve künyesi gösterilir. */
 ;(()=>{
 const W=[
-{id:'oyun-dili',yil:2025,tur:'Kitap',k:'kitap',m:'@',ad:'Sosyal Medya ve Bilgisayar Oyunlarında Kullanılan Sözlerin Günlük Dile Yansıması',yer:'Paradigma Akademi Yayınları',ortak:'Şirvan Kalsın, Seyfettin Özdemirel ve Demet Canarslan Yıldız ile',
+{id:'oyun-dili',yil:2025,tur:'Kitap',k:'kitap',m:'söz',ad:'Sosyal Medya ve Bilgisayar Oyunlarında Kullanılan Sözlerin Günlük Dile Yansıması',yer:'Paradigma Akademi Yayınları',ortak:'Şirvan Kalsın, Seyfettin Özdemirel ve Demet Canarslan Yıldız ile',
  oz:'Sosyal medyada ve oyunlarda doğan sözlerin gündelik Türkçeye nasıl geçtiğini, hangi anlamlarla yerleştiğini ve ne kadar benimsendiğini inceliyor. Veriler Çağ Üniversitesi öğrencilerinden toplandı.',
  ic:['Araştırma nasıl yürütüldü?','adim',['Öğrenciler sosyal medyada ve oyunlarda kullandıkları sözleri yazdı.','Yeterince sık geçen sözler bir ankete dönüştürüldü.','Ankette bu sözlerin ne sıklıkta kullanıldığı ve nasıl anlaşıldığı ölçüldü.']],
  apa:'Kalsın, Ş., Özdemirel, S., Yıldız, A. ve Canarslan Yıldız, D. (2025). Sosyal medya ve bilgisayar oyunlarında kullanılan sözlerin günlük dile yansıması. Paradigma Akademi Yayınları.',
