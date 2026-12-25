@@ -1,14 +1,15 @@
 /* Bir sözcüğün 1300 yılı. Aynı sesi karşılayan harfler dönemden döneme birbirine dönüşür.
    Yazıda gösterilmeyen ses komşu harfin içinden doğar, düşen ses komşusuna karışır. */
 ;(()=>{
-const DON={kok:['Köktürk',8],kar:['Karahanlı',11],cag:['Çağatay',15],ozb:['Özbekçe',21],eat:['Eski Anadolu',14],osm:['Osmanlı',19],tt:['Türkiye Türkçesi',21]}
+const DON={uyg:['Eski Uygur',10],kok:['Köktürk',8],kar:['Karahanlı',11],cag:['Çağatay',15],ozb:['Özbekçe',21],eat:['Eski Anadolu',14],osm:['Osmanlı',19],tt:['Türkiye Türkçesi',21]}
 const KOL={bati:['kok','eat','osm','tt'],dogu:['kok','kar','cag','ozb']}
 /* köşeli ayraç: açıklamada izlenen ses */
 const S={
- ayak:{sira:'ADBK',vurgu:'D',oku:{kok:'a[d]aḳ',kar:'a[ḏ]aḳ',cag:'a[y]aġ',ozb:'o[y]oq',eat:'a[y]aḳ',osm:'a[y]aḳ',tt:'a[y]ak'}},
- su:{sira:'SUB',vurgu:'B',oku:{kok:'su[b]',kar:'su[w]',cag:'su',ozb:'su[v]',eat:'ṣu',osm:'ṣu',tt:'su'}},
- tanrı:{sira:'TENRI',vurgu:'N',oku:{kok:'te[ŋ]ri',kar:'te[ŋ]ri',cag:'te[ŋ]ri',ozb:'ta[ng]ri',eat:'ta[ŋ]rı',osm:'ta[ŋ]rı',tt:'ta[n]rı'}},
- göz:{sira:'KOZ',vurgu:'K',oku:{kok:'[k]öz',kar:'[k]öz',cag:'[k]öz',ozb:'[k]oʻz',eat:'[g]öz',osm:'[g]öz',tt:'[g]öz'}}}
+ Alper:{sira:'ALPR',vurgu:'R',oku:{kok:'alp [er]',kar:'alp [er]',cag:'alp [er]',ozb:'alp [er]',eat:'alp [er]',osm:'alp [er]',tt:'Alp[er]'}},
+ Yıldız:{ilk:'uyg',sira:'YULDVZ',vurgu:'D',oku:{uyg:'yul[t]uz',kar:'yul[d]uz',cag:'yul[d]uz',ozb:'yul[d]uz',eat:'yıl[d]uz',osm:'yıl[d]ız',tt:'Yıl[d]ız'}},
+ dil:{sira:'DIL',vurgu:'D',oku:{kok:'[t]il',kar:'[t]il',cag:'[t]il',ozb:'[t]il',eat:'[d]il',osm:'[d]il',tt:'[d]il'}}}
+/* yazıtlarda geçmeyen sözcük kendi en eski yazısıyla başlar */
+const ilkDon=w=>S[w].ilk||'kok',donemler=(w,k)=>[ilkDon(w),...KOL[k].slice(1)]
 const UC=1.5,DUR=1,GEC=1.8,TOP=2*UC+2*DUR+3*GEC
 const bas=[0,UC+GEC,UC+2*GEC+DUR,UC+3*GEC+2*DUR],son=[UC,UC+GEC+DUR,UC+2*GEC+2*DUR,TOP],orta=bas.map((b,i)=>(b+son[i])/2)
 const el=(t,s,c)=>{let x=document.createElement(t);if(s!=null)x.textContent=s;if(c)x.className=c;return x}
@@ -49,12 +50,12 @@ function gecis(soz,x,y){
 }
 const yum=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2
 /* --- oynatıcı --- */
-/* döngü: ileri oynar, bugünden 8. yüzyıla geri sarar, orada sıradaki sözcüğe dönüşüp yeniden başlar */
+/* döngü: ileri oynar, bugünden en eski yazıya geri sarar, orada sıradaki sözcüğe dönüşüp yeniden başlar */
 const GERI=3.4,ARA=1.7
-let soz='ayak',kol='bati',t=0,oynuyor=false,ist=0,hedef=null,gosteri='',evre='ileri',e_=0,yeni=null,serbest=true,suruyor=false,gorunur=true,cizili=''
+let soz='Alper',kol='bati',t=0,oynuyor=false,ist=0,hedef=null,gosteri='',evre='ileri',e_=0,yeni=null,serbest=true,suruyor=false,gorunur=true,cizili=''
 const yol={}
 function ciz(){
- let D=KOL[kol],i=3;while(i&&t<bas[i])i--
+ let D=donemler(soz,kol),i=3;while(i&&t<bas[i])i--
  let u=0;if(i<3&&t>son[i])u=(t-son[i])/GEC;let j=Math.min(3,i+(u>0?1:0)),x=D[i],y=D[u>0?j:Math.min(3,i+1)]
  let G=i===3&&!u?gecis(soz,D[2],D[3]):gecis(soz,x,y);if(i===3&&!u)u=1
  cubuk.value=t;cubuk.style.setProperty('--p',t/TOP*100+'%')
@@ -70,17 +71,17 @@ function ciz(){
  let s=u>=.5&&i<3?i+1:i,d=D[s]
  yazi(soz,d)
 }
-/* iki ayrı sözcüğün Köktürk harfleri sırayla birbirine dönüşür */
+/* iki ayrı sözcüğün en eski harfleri sırayla birbirine dönüşür */
 const eslem=new Map()
 function sozGecisi(a,b,u){
  let k=a+'>'+b,G=eslem.get(k)
- if(!G){let A=SOZ_VERI[a].kok,B=SOZ_VERI[b].kok,p=[...S[a].sira].filter(i=>A[i]),q=[...S[b].sira].filter(i=>B[i]),n=Math.max(p.length,q.length),sec_=(l,i)=>l[Math.min(l.length-1,Math.floor(i*l.length/n))]
+ if(!G){let A=SOZ_VERI[a][ilkDon(a)],B=SOZ_VERI[b][ilkDon(b)],p=[...S[a].sira].filter(i=>A[i]),q=[...S[b].sira].filter(i=>B[i]),n=Math.max(p.length,q.length),sec_=(l,i)=>l[Math.min(l.length-1,Math.floor(i*l.length/n))]
   G=Array.from({length:n},(_,i)=>{let x=sec_(p,i),y=sec_(q,i);return [harf(A[x],B[y]),x===S[a].vurgu?1:0,y===S[b].vurgu?1:0]});eslem.set(k,G)}
  let v=yum(u);svg.replaceChildren(...G.map(([cs,c0,c1])=>{let d='';for(let [p,q] of cs){d+='M';for(let k=0;k<p.length;k+=2)d+=(k?'L':'')+(p[k]+(q[k]-p[k])*v).toFixed(1)+' '+(p[k+1]+(q[k+1]-p[k+1])*v).toFixed(1);d+='Z'}
   let c=c0+(c1-c0)*v,y=document.createElementNS(NS,'path');y.setAttribute('d',d);y.style.fill=`rgb(255 ${Math.round(255-100*c)} ${Math.round(255-127*c)})`;return y}))
  for(let id in yol)delete yol[id];cizili=''
  let e=Math.sin(Math.PI*v)**.8*9;if(e>.25){bulan.setAttribute('stdDeviation',e.toFixed(2));svg.setAttribute('filter','url(#sAkis)')}else svg.removeAttribute('filter')
- $('sOku').parentNode.style.opacity=Math.abs(2*u-1);if(u>=.5)yazi(b,'kok')
+ $('sOku').parentNode.style.opacity=Math.abs(2*u-1);if(u>=.5)yazi(b,ilkDon(b))
 }
 function yazi(w,d){if(gosteri===w+d)return;gosteri=w+d;$('sOku').replaceChildren(...S[w].oku[d].split(/(\[.*?\])/).filter(Boolean).map(z=>z[0]==='['?el('b',z.slice(1,-1)):z));$('sDonem').textContent=DON[d][0]+(DON[d][1]===21?'':', '+DON[d][1]+'. yüzyıl')
  cubuk.setAttribute('aria-valuetext',DON[d][0]+', '+DON[d][1]+'. yüzyıl: '+S[w].oku[d].replace(/[\[\]]/g,''));dis.setAttribute('aria-label',DON[d][0]+' yazısıyla '+w)}

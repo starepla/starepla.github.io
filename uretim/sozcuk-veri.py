@@ -1,6 +1,6 @@
 """Açılıştaki sözcük yolculuğunun harf çizimlerini üretir -> sozcuk-veri.js
 Her dönemdeki yazılış, seslere göre harf harf işaretlenir; aynı ses kimliği dönemler arasında birbirine dönüşür.
-Kullanım: python3 uretim/sozcuk-veri.py ESKI_TURK.woff2 AMIRI.woff2 SOURCE_SERIF.woff2 [SERIF_EXT.woff2]
+Kullanım: python3 uretim/sozcuk-veri.py ESKI_TURK.woff2 ESKI_UYGUR.woff2 AMIRI.woff2 SOURCE_SERIF.woff2 [SERIF_EXT.woff2]
 Gerekenler: fonttools brotli uharfbuzz skia-pathops"""
 import sys,io,json
 import uharfbuzz as hb, pathops
@@ -9,19 +9,24 @@ from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.basePen import BasePen
 # yazılış: [(harf dizisi, ses kimliği)...]
 W={
-'ayak':dict(kok=[('𐰑','D'),('𐰴','K')],kar=[('ا','A'),('َ','A'),('ذ','D'),('َ','B'),('ق','K'),('ْ','K')],cag=[('ا','A'),('ی','D'),('ا','B'),('غ','K')],ozb=[('o','A'),('y','D'),('o','B'),('q','K')],
-  eat=[('ا','A'),('ی','D'),('ا','B'),('ق','K')],osm=[('آ','A'),('ی','D'),('ا','B'),('ق','K')],tt=[('a','A'),('y','D'),('a','B'),('k','K')]),
-'su':dict(kok=[('𐰽','S'),('𐰆','U'),('𐰉','B')],kar=[('س','S'),('ُ','U'),('ڤ','B'),('ْ','B')],cag=[('س','S'),('و','U')],ozb=[('s','S'),('u','U'),('v','B')],
-  eat=[('ص','S'),('و','U')],osm=[('ص','S'),('و','U')],tt=[('s','S'),('u','U')]),
-'tanrı':dict(kok=[('𐱅','T'),('𐰭','N'),('𐰼','R'),('𐰃','I')],kar=[('ت','T'),('َ','E'),('ن','N'),('ْ','N'),('ك','N'),('ْ','N'),('ر','R'),('ی','I')],cag=[('ت','T'),('ی','E'),('ن','N'),('گ','N'),('ر','R'),('ی','I')],
-  ozb=[('t','T'),('a','E'),('n','N'),('g','N'),('r','R'),('i','I')],eat=[('ت','T'),('ك','N'),('ر','R'),('ی','I')],osm=[('ت','T'),('ڭ','N'),('ر','R'),('ی','I')],tt=[('t','T'),('a','E'),('n','N'),('r','R'),('ı','I')]),
-'göz':dict(kok=[('𐰚','K'),('𐰇','O'),('𐰔','Z')],kar=[('ك','K'),('ُ','O'),('و','O'),('ز','Z'),('ْ','Z')],cag=[('ك','K'),('و','O'),('ز','Z')],ozb=[('k','K'),('o','O'),('ʻ','O'),('z','Z')],
-  eat=[('ك','K'),('و','O'),('ز','Z')],osm=[('ك','K'),('و','O'),('ز','Z')],tt=[('g','K'),('ö','O'),('z','Z')])}
+# alp + er: iki sözcük zamanla tek ada dönüşür
+'Alper':dict(kok=[('𐰞','L'),('𐰯','P'),('\u205a','P'),('𐰼','R')],
+  kar=[('ا','A'),('َ','A'),('ل','L'),('ْ','L'),('ب','P'),('ْ','P'),(' ','P'),('ا','R'),('َ','R'),('ر','R'),('ْ','R')],
+  cag=[('ا','A'),('ل','L'),('پ','P'),(' ','P'),('ا','R'),('ی','R'),('ر','R')],ozb=[('a','A'),('l','L'),('p','P'),(' ','P'),('er','R')],
+  eat=[('ا','A'),('َ','A'),('ل','L'),('ب','P'),(' ','P'),('ا','R'),('َ','R'),('ر','R')],osm=[('ا','A'),('ل','L'),('پ','P'),(' ','P'),('ا','R'),('ر','R')],
+  tt=[('A','A'),('l','L'),('p','P'),('er','R')]),
+# Orhun yazıtlarında geçmediği için Eski Uygur yazısıyla başlar: y w l t w z
+'Yıldız':dict(uyg=[('\U00010F76','Y'),('\U00010F73','U'),('\U00010F81','L'),('\U00010F80','D'),('\U00010F73','V'),('\U00010F74','Z')],
+  kar=[('ي','Y'),('ُ','U'),('ل','L'),('ْ','L'),('د','D'),('ُ','V'),('ز','Z'),('ْ','Z')],cag=[('ی','Y'),('و','U'),('ل','L'),('د','D'),('و','V'),('ز','Z')],
+  ozb=[('y','Y'),('u','U'),('l','L'),('d','D'),('u','V'),('z','Z')],eat=[('ی','Y'),('ل','L'),('د','D'),('و','V'),('ز','Z')],
+  osm=[('ی','Y'),('ل','L'),('د','D'),('ز','Z')],tt=[('Y','Y'),('ı','U'),('l','L'),('d','D'),('ı','V'),('z','Z')]),
+'dil':dict(kok=[('𐱅','D'),('𐰃','I'),('𐰠','L')],kar=[('ت','D'),('ِ','I'),('ل','L'),('ْ','L')],cag=[('ت','D'),('ی','I'),('ل','L')],
+  ozb=[('t','D'),('i','I'),('l','L')],eat=[('د','D'),('ِ','I'),('ل','L')],osm=[('د','D'),('ل','L')],tt=[('d','D'),('i','I'),('l','L')])}
 def yukle(p,**ax):
     f=TTFont(p);f.flavor=None
     if ax:f=instantiateVariableFont(f,ax)
     b=io.BytesIO();f.save(b);f=TTFont(io.BytesIO(b.getvalue()));return dict(tt=f,gs=f.getGlyphSet(),cm=f.getBestCmap(),hb=hb.Font(hb.Face(b.getvalue())),upm=f['head'].unitsPerEm)
-GOK,ARAP=yukle(sys.argv[1]),yukle(sys.argv[2]);LAT=[yukle(p,wght=600) for p in sys.argv[3:]]
+GOK,UYG,ARAP=(yukle(p) for p in sys.argv[1:4]);LAT=[yukle(p,wght=600) for p in sys.argv[4:]]
 class Duz(BasePen):
     """eğrileri kısa doğru parçalarına böler"""
     def __init__(s,gs,dx,dy,k):super().__init__(gs);s.o=[];s.d=(dx,dy,k)
@@ -38,9 +43,9 @@ class Duz(BasePen):
 alan=lambda c:sum(c[i-1][0]*c[i][1]-c[i][0]*c[i-1][1] for i in range(len(c)))/2
 def ciz(tok,don):
     txt=''.join(t for t,_ in tok);kim=[k for t,k in tok for _ in t]
-    F=GOK if don=='kok' else LAT[0] if don in('ozb','tt') else ARAP
+    F=GOK if don=='kok' else UYG if don=='uyg' else LAT[0] if don in('ozb','tt') else ARAP
     if F is LAT[0]:F=next(f for f in LAT if all(ord(c) in f['cm'] for c in txt))
-    b=hb.Buffer();b.add_str(txt);b.guess_segment_properties();b.cluster_level=hb.BufferClusterLevel.CHARACTERS
+    b=hb.Buffer();b.add_str(txt);b.guess_segment_properties();b.direction,b.script=('rtl','Ougr') if don=='uyg' else (b.direction,b.script);b.cluster_level=hb.BufferClusterLevel.CHARACTERS
     hb.shape(F['hb'],b,{'kern':True,'liga':False,'dlig':False,'calt':F is not ARAP,'clig':False})
     x=0;L=[]
     for g,p in zip(b.glyph_infos,b.glyph_positions):
@@ -63,5 +68,5 @@ def ciz(tok,don):
     return {i:[[n for p in c for n in p] for c in v] for i,v in S.items()}
 D={w:{d:ciz(t,d) for d,t in v.items()} for w,v in W.items()}
 s=json.dumps(D,ensure_ascii=False,separators=(',',':')).replace('.0,',',').replace('.0]',']')
-open('sozcuk-veri.js','w',encoding='utf-8').write('/* uretim/sozcuk-veri.py ile üretilir. Çizimler: Noto Sans Old Turkic, Amiri, Source Serif (OFL) */\nconst SOZ_VERI='+s+'\n')
+open('sozcuk-veri.js','w',encoding='utf-8').write('/* uretim/sozcuk-veri.py ile üretilir. Çizimler: Noto Sans Old Turkic, Noto Serif Old Uyghur, Amiri, Source Serif (OFL) */\nconst SOZ_VERI='+s+'\n')
 print(len(s)//1024,'KB',file=sys.stderr)
