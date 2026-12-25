@@ -15,6 +15,7 @@ section{padding:clamp(56px,7vw,104px) 0}
 .identity h1{font-size:clamp(50px,5.9vw,88px);font-weight:600;letter-spacing:-.03em;line-height:1.01;margin:0 0 22px}
 .identity p{color:#d5def2;font-size:clamp(18px,1.4vw,20px);line-height:1.55;margin:0 0 14px;max-width:40ch}.identity .row{margin-top:28px}
 .identity .btn{background:#fff;color:var(--lacivert)}.identity .btn:hover{background:var(--acik);color:#0e1f47}.identity .uline:hover{color:var(--acik)}:root .identity .btn{color:#0e1f47}
+#adYaz{padding:26px 0;background:var(--wash);border:0}#adYaz form{display:flex;align-items:center;justify-content:space-between;gap:16px 34px;flex-wrap:wrap}#adYaz h2{font-size:clamp(22px,2vw,28px)}.ayGir{display:flex;gap:8px;width:min(440px,100%)}#ayAd{flex:1;width:0;min-width:0;font:500 20px var(--serif);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:10px 14px}
 .soz{--k:2px;--b:0;cursor:pointer;-webkit-tap-highlight-color:transparent}.soz h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #sSvg{display:block;width:100%;height:auto;fill:#fff;overflow:visible;transition:opacity .2s}#sSvg.sil{opacity:0}#sSvg .sV{fill:#ff9b80}
 .sBilgi{display:flex;align-items:baseline;justify-content:center;gap:14px;min-height:46px}#sOku{font:500 29px var(--serif)}#sOku b{color:#ff9b80;font-weight:600}#sDonem{color:#d5def2}
@@ -80,6 +81,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:7px;borde
 <div class="sAlt"><div class="sDugme"><button id="sGeri" aria-label="Önceki dönem"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M208,47.88V208.12a16,16,0,0,1-24.43,13.43L64,146.77V216a8,8,0,0,1-16,0V40a8,8,0,0,1,16,0v69.23L183.57,34.45A15.95,15.95,0,0,1,208,47.88Z"/></svg></button><button id="sOyna"></button><button id="sIleri" aria-label="Sonraki dönem"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M208,40V216a8,8,0,0,1-16,0V146.77L72.43,221.55A15.95,15.95,0,0,1,48,208.12V47.88A15.95,15.95,0,0,1,72.43,34.45L192,109.23V40a8,8,0,0,1,16,0Z"/></svg></button></div><div id="sSec" class="sGrup" role="group" aria-label="Sözcük seçin"></div><div id="sKol" class="sGrup" role="group" aria-label="Kol seçin"><button data-k="bati">Batı</button><button data-k="dogu">Doğu</button></div></div></div></section></div></div>
 <main>
 </div>
+<section id="adYaz" aria-labelledby="ayBas"><form class="sar" action="adini-yaz/"><h2 id="ayBas">Adınızı 1300 yıl önceki harflerle yazın</h2><div class="ayGir"><input type="text" id="ayAd" aria-label="Adınız" placeholder="Adınız" maxlength="28" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="go"><button class="btn">Dönüştür</button></div></form></section>
 <section id="araclar"><div class="sar"><div class="bas"><h2>Araştırma araçları</h2><p>Kurulum ve üyelik gerekmez. Metniniz tarayıcınızda işlenir, hiçbir yere gönderilmez.</p></div>
 <div class="takim">
 <div class="kume"><h3>Metni inceleyin</h3><div class="kutular">
@@ -496,4 +498,4 @@ link.onclick=()=>toggle(el('').hidden);el('Close').onclick=()=>toggle(false);if(
  $('citeText').textContent='Yıldız, A. (2026). '+t+' [Web uygulaması].'+(h?' Türkoloji araştırma araçları içinde.':'')+' https://starepla.github.io/'+h+' (Erişim tarihi: '+d+')'}
  $('citeTool').onchange=cite;cite();$('copyCite').onclick=()=>copyValue($('citeText').textContent,$('copyCite'),'Atfı kopyala')
 })()
-</script><script src="sozcuk-veri.js?v=bae0e3a4"></script><script src="sozcuk.js?v=0394fbc2"></script><script src="calismalar.js?v=194d9891"></script></body></html>
+</script><script>document.querySelector('#adYaz form').onsubmit=e=>{e.preventDefault();let a=document.getElementById('ayAd').value.trim();location.href='adini-yaz/'+(a?'#'+encodeURIComponent(a):'')}</script><script src="ortak/morf.js?v=e2706040"></script><script src="sozcuk-veri.js?v=bae0e3a4"></script><script src="sozcuk.js?v=1c281802"></script><script src="calismalar.js?v=194d9891"></script></body></html>
