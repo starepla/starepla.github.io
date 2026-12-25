@@ -70,3 +70,15 @@ for a in H:
 print('ayrı',[hex(ord(x)) for x in D['ayri']]);print(len(fark),[(k[0]!='-' and hex(ord(k[0])),hex(ord(k[1])),*k[2:],n) for k,n in fark.most_common(24)])
 s=json.dumps(D,ensure_ascii=False,separators=(',',':'))
 open('adini-yaz/harf-veri.js','w',encoding='utf-8').write('/* uretim/harf-veri.py ile üretilir. Çizimler: Noto Sans Old Turkic, Noto Serif Old Uyghur, Source Serif (OFL) */\nconst HARF_VERI='+s+'\n');print(len(s.encode())//1024,'KB',len(D['kern']))
+
+# Ses Değişimi Motoru için çeviri yazı harfleri; yazı tipinde bulunmayan uzun ünlüler harf ile çizgiden kurulur
+import unicodedata
+X={}
+for c in "abcçdefgğhıijklmnoöpqrsştuüvwxyzəŋśźăĕāēīōūȫǖȳǟäéʻ":
+    F=next((F for F in LAT if ord(c) in F['cm']),None)
+    if F:X[c]=kayit(F,F['cm'][ord(c)]);continue
+    t={'ȳ':'ı'}.get(c) or unicodedata.normalize('NFD',c)[0:-1] and unicodedata.normalize('NFC',unicodedata.normalize('NFD',c)[:-1])
+    g=next(F for F in LAT if ord(t) in F['cm']);k=kayit(g,g['cm'][ord(t)]);ust=min(v for q in k[1] for v in q[1::2]);w=k[0]
+    X[c]=[w,k[1]+[[round(w*.2),ust-110,round(w*.8),ust-110,round(w*.8),ust-52,round(w*.2),ust-52]]];print('kuruldu',c,t)
+s=json.dumps(X,ensure_ascii=False,separators=(',',':'))
+open('ses-degisimi/harf-veri.js','w',encoding='utf-8').write('/* uretim/harf-veri.py ile üretilir. Çizimler: Source Serif (OFL) */\nconst LATIN_VERI='+s+'\n');print(len(s)//1024,'KB')
