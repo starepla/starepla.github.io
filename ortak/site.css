@@ -1,4 +1,4 @@
-@import url(temel.css?v=74cfafe3);
+@import url(temel.css?v=0206852e);
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55}
 main,footer,.kapak{width:min(1220px,90%);margin:auto}
