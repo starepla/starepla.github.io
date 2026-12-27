@@ -30,7 +30,7 @@ table{border-collapse:collapse;width:100%;max-width:620px;font-size:16px}td,th{t
 <div class="kapak"><p class="yol"><a href="../#araclar">Araştırma araçları</a> / Ters Dizin</p><h1>Ters Dizin</h1><p>Sözcükleri sondan başa doğru sıralar. Aynı ekle biten sözcükler ve aynı kafiyeyi taşıyan dizeler yan yana gelir. Türk alfabesini ve çeviri yazı harflerini tanır.</p></div></div>
 <main>
 <section aria-label="Ters dizin oluştur">
-<div class="sira"><button class="btn" id="dosya">Dosya aç</button><button class="ln" id="ornek">Örnekle dene</button><button class="ln" id="sil">Temizle</button><span class="ipucu">Word, TXT veya Dizin aracının proje dosyası (.json)</span><input type="file" id="f" accept=".docx,.txt,.json,text/plain" hidden></div>
+<div class="sira"><button class="btn" id="dosya">Dosya aç</button><button class="ln" id="ornek">Örnekle dene</button><button class="ln" id="sil">Temizle</button><span class="ipucu">Word, düz metin (.txt) ya da Dizin aracından kaydettiğiniz proje</span><input type="file" id="f" accept=".docx,.txt,.json,text/plain" hidden></div>
 <label>Metin, sözcük listesi veya dizeler<textarea id="metin" spellcheck="false" placeholder="Metninizi yapıştırın. Liste kullanıyorsanız her satıra bir sözcük, madde başı veya dize yazın…"></textarea></label>
 <div class="sec"><label>Girdi <select id="tur"><option value="">Kendiliğinden belirle</option><option value="metin">Akan metin</option><option value="liste">Liste (her satır bir kayıt)</option></select></label><label>En az <input type="number" id="enaz" min="1" value="1"> kez geçen</label><label><input type="checkbox" id="kesme"> Kesmeden sonraki eki at</label><label><input type="checkbox" id="ayri"> Çeviri yazı harflerini ayrı sırala (k, ḳ)</label></div>
 <div class="sira"><button class="btn" id="git">Ters dizini oluştur</button><span class="ipucu">Metniniz tarayıcınızda işlenir, hiçbir yere gönderilmez.</span></div>
@@ -43,7 +43,7 @@ table{border-collapse:collapse;width:100%;max-width:620px;font-size:16px}td,th{t
 <p id="say" aria-live="polite"></p>
 <div id="liste"></div>
 <div class="sira"><button class="ln" id="cok" hidden>Daha fazla göster</button></div>
-<div class="sira"><button class="ln" id="word">Word olarak indir ↓</button><button class="ln" id="txt">TXT ↓</button><button class="ln" id="csv">CSV ↓</button><span class="ipucu">Görünen seçim indirilir.</span></div>
+<div class="sira"><button class="ln" id="word">Word olarak indir ↓</button><button class="ln" id="txt">Düz metin olarak indir ↓</button><button class="ln" id="csv">Excel için indir ↓</button><span class="ipucu">Görünen seçim indirilir.</span></div>
 <h3 style="margin-top:34px">En sık son sesler</h3><div class="sira hap" id="uz"></div><div id="sonlar"></div></div>
 </section>
 <section class="iki"><h2>Ne işe yarar?</h2><div><p><strong>Biçim bilgisi:</strong> Bir ekle biten bütün biçimleri toplar. Hangi ekin metinde ne kadar işlek olduğunu görürsünüz.</p><p><strong>Tarihî metinler:</strong> Okunması güç, sonu belli sözcüklerde aday biçimleri gösterir. Dizin aracında hazırladığınız madde başlarını doğrudan alır.</p><p><strong>Şiir:</strong> Dizeleri satır satır yapıştırın. Kafiye ve redifi ortak olanlar bir araya gelir.</p></div></section>
