@@ -19,7 +19,7 @@ section{padding:clamp(56px,7vw,104px) 0}
 #sesCanli{display:flex;flex-direction:column}#scSec{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 18px}#scSec button{font:500 19px var(--serif);padding:5px 14px 7px;border-radius:5px;border:1px solid var(--line)}#scSec button:hover{border-color:var(--red)}#scSec button[aria-pressed=true]{background:var(--mavi);border-color:var(--mavi);color:#fff}
 #scHarita{display:block;width:100%;height:auto;margin:auto 0}#scHarita .kara{fill:#d6dff0}.dark #scHarita .kara{fill:#222d49}#scHarita circle{fill:var(--mavi)}.dark #scHarita circle{fill:#8fabe6}#scHarita text{font:600 27px var(--serif);fill:var(--ink);paint-order:stroke;stroke:var(--zemin);stroke-width:6px;stroke-linejoin:round}#scHarita .eski{font-size:62px}#scHarita .cag{font:500 23px var(--yazi);fill:var(--muted)}.dg{fill:var(--uyari);color:var(--uyari)}#scHarita a:hover text{text-decoration:underline}
 #scListe{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);list-style:none;margin:0;padding:0}.cAlt{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 28px;margin-top:14px}.cAlt p{margin:0;font-size:15.5px}
-#adYaz{display:flex;flex-direction:column;background:var(--lacivert);color:#fff;border-radius:8px;padding:clamp(22px,2.4vw,34px)}#ayKok{flex:1;display:grid;place-items:center;min-height:150px;font:400 clamp(58px,6vw,92px)/1.1 "Eski Turk";direction:rtl;unicode-bidi:isolate-override;text-align:center;overflow-wrap:anywhere}#ayNot{color:#d5def2;font-size:15.5px;margin:0 0 16px;min-height:1.55em}.ayGir{display:grid;gap:8px}#ayAd{width:100%;font:500 21px var(--serif);background:#fff;color:#141b2d;border:0;border-radius:5px;padding:11px 14px}#adYaz .btn{background:var(--mavi)}#adYaz .btn:hover{background:#2a5ad0}.dark #adYaz .btn:hover{background:#4a6db9}#adYaz :focus-visible{outline-color:var(--acik)}
+#sgCanli{display:flex;flex-direction:column;background:var(--lacivert);color:#fff;border-radius:8px;padding:clamp(22px,2.4vw,34px)}#sgCanli p{color:#d5def2;font-size:16px;margin:10px 0 14px}#sgGir{height:132px;resize:none;background:#fff;color:#141b2d;border:0;border-radius:5px;padding:11px 14px;font:16.5px/1.6 var(--metin)}#sgBul{flex:1;list-style:none;margin:14px 0 18px;padding:0;min-height:112px;font-size:16px;line-height:1.45}#sgBul li{padding:3px 0}#sgBul b{color:#ff9b80;font-weight:600}#sgCanli .btn{background:#fff;color:#0e1f47;text-align:center}#sgCanli .btn:hover{background:var(--acik)}#sgCanli :focus-visible{outline-color:var(--acik)}
 .soz{--k:2px;--b:0;cursor:pointer;-webkit-tap-highlight-color:transparent}.soz h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #sSvg{display:block;width:100%;height:auto;fill:#fff;overflow:visible;transition:opacity .2s}#sSvg.sil{opacity:0}#sSvg .sV{fill:#ff9b80}
 .sBilgi{display:flex;align-items:baseline;justify-content:center;gap:14px;min-height:46px}#sOku{font:500 29px var(--serif)}#sOku b{color:#ff9b80;font-weight:600}#sDonem{color:#d5def2}
@@ -89,7 +89,10 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:7px;borde
 <div id="sesCanli"><h3>Bir sözcük, on beş lehçe</h3><div id="scSec" role="group" aria-label="Eski Türkçe sözcük seçin"></div>
 <svg id="scHarita" viewBox="0 0 1200 560" aria-hidden="true"></svg><ul id="scListe" aria-live="polite"></ul>
 <div class="cAlt"><p>Kırmızı harfler, Eski Türkçeden sonra değişen sesleri gösterir.</p><a class="btn" id="scGit" href="ses-degisimi/">Ses Değişimi Motoru’nu aç</a></div></div>
-<form id="adYaz" action="adini-yaz/"><h3><label for="ayAd">Adınızı 1300 yıl önceki harflerle yazın</label></h3><output id="ayKok" for="ayAd"></output><p id="ayNot"></p><div class="ayGir"><input type="text" id="ayAd" placeholder="Adınız" maxlength="28" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="go"><button class="btn">Adını Yaz’ı aç</button></div></form>
+<div id="sgCanli"><h3><label for="sgGir">Dizininizdeki göndermeler tutuyor mu?</label></h3><p>Bir maddeyi yapıştırın ya da örnekteki sayıları değiştirin.</p><textarea id="sgGir" spellcheck="false" autocapitalize="off">gel- (f.) gelmek
+g. 12a/4, 12b/7, 13a/3 [=4]
+g.-di 12a/4, 13a/3 [=2]
+g.-ür 12b/9</textarea><ul id="sgBul" aria-live="polite"></ul><a class="btn" href="saglama/">Sağlama’yı aç</a></div>
 </div>
 <div class="takim">
 <div class="grup"><h3>Metni hazırlama</h3><div>
@@ -105,6 +108,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:7px;borde
 <a class="arac" href="arastirma.html#tanik"><strong>Tanık</strong><span>Kendi derleminizde yazar, dönem ve türe göre arar</span></a>
 </div></div>
 <div class="grup"><h3>Yayına hazırlama</h3><div>
+<a class="arac" href="saglama/"><strong>Sağlama</strong><span>Dizindeki yanlış ve eksik göndermeleri bulur</span></a>
 <button class="arac" id="dizin" aria-expanded="false" aria-controls="dx"><strong>Dizin ve sözlük</strong><span>Tarihî bir metinden tanıklı dizin hazırlar</span></button>
 <a class="arac" href="kaynakca/"><strong>Kaynakça denetçisi</strong><span>Metindeki atıflarla kaynakçayı karşılaştırır</span></a>
 </div></div>
@@ -519,13 +523,13 @@ link.onclick=()=>toggle(el('').hidden);el('Close').onclick=()=>toggle(false);if(
  const route=()=>{let h=location.hash,i=hashes.indexOf(h)
  if(i>=0)show(i);else if(h==='#sorgu'&&$('lab').hidden)labOpen(true);else if(h==='#klavye'&&!$('keyboard').open){$('keyboard').showModal();ed.focus()}}
  route();window.addEventListener('hashchange',route)
- const tools=[['Türkoloji araştırma araçları',''],['Türkçe sözcük sorgulama','#sorgu'],['Çeviri yazı klavyesi','#klavye'],['Çeviri yazı denetçisi','#denetci'],['Bağlamlı dizin','#kwic'],['Sözcük sıklığı','#siklik'],['Metin temizleme','#temizleme'],['Dizin','#dizin'],['Kaynakça Denetçisi','kaynakca/'],['Ters Dizin','ters-dizin/'],['Tanık','arastirma.html#tanik'],['Yerine','arastirma.html#yerine'],['Çerçeve','arastirma.html#cerceve']]
+ const tools=[['Türkoloji araştırma araçları',''],['Türkçe sözcük sorgulama','#sorgu'],['Çeviri yazı klavyesi','#klavye'],['Çeviri yazı denetçisi','#denetci'],['Bağlamlı dizin','#kwic'],['Sözcük sıklığı','#siklik'],['Metin temizleme','#temizleme'],['Dizin','#dizin'],['Kaynakça Denetçisi','kaynakca/'],['Sağlama','saglama/'],['Ters Dizin','ters-dizin/'],['Tanık','arastirma.html#tanik'],['Yerine','arastirma.html#yerine'],['Çerçeve','arastirma.html#cerceve']]
  $('citeTool').innerHTML=tools.map((t,i)=>'<option value="'+i+'">'+(i?t[0]:'Tüm araçlar')+'</option>').join('')
  const cite=()=>{let [t,h]=tools[$('citeTool').value],d=new Date().toLocaleDateString('tr-TR',{day:'2-digit',month:'2-digit',year:'numeric'})
  $('citeText').textContent='Yıldız, A. (2026). '+t+' [Web uygulaması].'+(h?' Türkoloji araştırma araçları içinde.':'')+' https://starepla.github.io/'+h+' (Erişim tarihi: '+d+')'}
  $('citeTool').onchange=cite;cite();$('copyCite').onclick=()=>copyValue($('citeText').textContent,$('copyCite'),'Atfı kopyala')
 })()
-</script><script src="adini-yaz/motor.js?v=2d7ee96d"></script><script src="ses-degisimi/harita.js?v=407c268e"></script><script src="ses-degisimi/ornekler.js?v=c74795c2"></script><script src="canli.js?v=280b6695"></script><script src="ortak/morf.js?v=e2706040"></script><script src="sozcuk-veri.js?v=bae0e3a4"></script><script src="sozcuk.js?v=1c281802"></script><script src="calismalar.js?v=194d9891"></script><script>
+</script><script src="saglama/motor.js?v=162bb6d2"></script><script src="ses-degisimi/harita.js?v=407c268e"></script><script src="ses-degisimi/ornekler.js?v=c74795c2"></script><script src="canli.js?v=bafec00d"></script><script src="ortak/morf.js?v=e2706040"></script><script src="sozcuk-veri.js?v=bae0e3a4"></script><script src="sozcuk.js?v=1c281802"></script><script src="calismalar.js?v=194d9891"></script><script>
 ;(()=>{
 const get=k=>document.getElementById('kd'+k),field=document.getElementById('editor'),dlg=document.getElementById('keyboard'),hint=get('Hint').textContent,msg=t=>get('Status').textContent=t,make=(tag,t='')=>{let e=document.createElement(tag);e.textContent=t;return e},act=(name,f)=>{let b=make('button',name);b.type='button';b.onclick=f;return b},defaults=get('Config').value;
 const seg=typeof Intl.Segmenter==='function'?new Intl.Segmenter('tr',{granularity:'grapheme'}):null,parts=s=>seg?Array.from(seg.segment(s),x=>x.segment):s.match(/\P{M}\p{M}*|\p{M}+/gu)||[],norm=s=>s.normalize('NFC'),code=s=>[...s].map(c=>'U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0')).join(' '),bad=/[\u00ad\u200b-\u200f\u2060\ufeff\ufffd\p{Co}]/u,display=s=>bad.test(s)?code(s):s;

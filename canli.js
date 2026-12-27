@@ -1,4 +1,4 @@
-/* Ana sayfadaki iki canlı araç: lehçe haritası ve Köktürk harfli ad */
+/* Ana sayfadaki iki canlı araç: lehçe haritası ve dizin denetimi */
 ;(()=>{
 const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg',sade=matchMedia('(prefers-reduced-motion:reduce)').matches
 const LEHCE={tr:['Türkiye Türkçesi',0,-20,'middle'],az:['Azerbaycan Türkçesi',0,38,'middle'],tk:['Türkmence',-6,38,'middle'],uz:['Özbekçe',14,-16,'middle'],ug:['Yeni Uygurca',18,36,'middle'],kk:['Kazakça',0,-20,'middle'],ky:['Kırgızca',16,-18,'start'],tt:['Tatarca',4,-24,'middle'],ba:['Başkurtça',18,20,'start'],krc:['Karaçay-Balkarca',2,-20,'middle'],alt:['Altayca',-16,30,'end'],kjh:['Hakasça',-6,-22,'end'],tyv:['Tuvaca',18,16,'start'],sah:['Yakutça (Saha)',0,44,'middle'],chv:['Çuvaşça',-18,2,'end']}
@@ -28,9 +28,10 @@ function goster(s){
 }
 for(let s of SEC){let b=document.createElement('button');b.textContent=s;b.type='button';b.onclick=()=>goster(s);$('scSec').append(b)}
 goster('adak')
-/* ad: yazdıkça Köktürk harflerine döner */
-const ad=$('ayAd'),temiz=s=>s.normalize('NFC').replace(/[^\p{L}\s]/gu,'').replace(/\s+/g,' ').trim()
-function yaz(){let s=temiz(ad.value),t=s||'Bilge';$('ayKok').textContent=Yazi.metin(Yazi.kok(t));$('ayNot').textContent=s?'Sağdan sola okunur.':'Örnek: Bilge. Sağdan sola okunur.'}
-ad.oninput=yaz;yaz()
-$('adYaz').onsubmit=e=>{e.preventDefault();let a=temiz(ad.value);location.href='adini-yaz/'+(a?'#'+encodeURIComponent(a):'')}
+/* dizin: yazdıkça denetlenir */
+const gir=$('sgGir')
+function denetle(){let M=Saglama.oku(gir.value),n=M.flatMap(m=>m.satir).reduce((a,s)=>a+(s.g?s.g.length:0),0),B=Saglama.ic(M,true),L=B.slice(0,3).map(b=>{let li=document.createElement('li'),k=document.createElement('b');k.textContent=b.satir.match(/^\S+/)[0]+' ';li.append(k,b.not);return li})
+ if(!L.length||B.length>3){let li=document.createElement('li');li.textContent=!n?'12a/4 ya da 171/206-7 biçiminde bir gönderme yazın.':B.length>3?(B.length-3)+' uyarı daha var.':n+' gönderme okundu, hepsi tutuyor.';L.push(li)}
+ $('sgBul').replaceChildren(...L)}
+gir.oninput=denetle;denetle()
 })()
