@@ -1,0 +1,630 @@
+#237
+ab|av|ad|KÇ B 9
+abla-|avlanmak|fiil|KÇ B 9
+aç-|açmak|fiil|T 28
+āç|aç|sıfat|BK D 38
+āç-|acıkmak|fiil|BK K 6
+adak|ayak|ad|KT K 7, BK D 30
+adaş|arkadaş|ad|Açura 10
+adgır|aygır|ad|KT D 36
+adıg|ayı|ad|IB 6
+adınçıg|olağanüstü|sıfat|KT G 12, BK K 14
+adrıl-|ayrılmak|fiil|T 12
+ag-|yükselmek, tırmanmak|fiil|BK D 37
+agı|ipekli kumaş|ad|KT G 5
+agıl|ağıl|ad|Suci 5
+agır|ağır, önemli|sıfat|BK D 2, BK G 15
+agış|servet, mal|ad|KT GB
+agıt-|bozguna uğratmak|fiil|KT K 7
+agrı-|hastalanmak|fiil|BK G 9
+agtur-|tırmandırmak|fiil|T 25
+ak|ak, kır (at)|sıfat|KT D 36
+akıt-|akına göndermek|fiil|KT K 8, T 35
+al-|almak, ele geçirmek|fiil|BK D 24
+āla|alaca|sıfat|IB 2
+alkın-|tükenmek|fiil|KT G 9
+alp|yiğit; güç, zor|sıfat|
+altı|altı|sayı|
+altmış|altmış|sayı|
+altun|altın|ad|
+amtı|şimdi|zarf|KT G 3
+ança|öyle, o kadar|zarf|
+#238
+anta|orada|zarf|
+antag|öyle, onun gibi|zarf|
+aŋar|ona|zamir|KT G 11
+aŋaru|ona doğru|zamir|T 20
+añıg|kötü; çok, pek|sıfat|KT G 3, IB 5
+apa|ata; büyük (unvan)|ad|
+ar-|aldatmak|fiil|KT G 5, BK K 4
+ar-|yorulmak|fiil|IB 17
+ara|arasında|ilgeç|KT D 1
+arıl-|azalmak, yok olmak|fiil|KT G 9
+arka|arka, sırt|ad|KÇ D 9
+arkış|kervan|ad|KT G 8
+arkuy|kale|ad|T 53
+armakçı|aldatıcı|sıfat|KT D 6
+artat-|yıkmak, bozmak|fiil|KT D 22, BK D 19
+artuk|fazla, çok|sıfat|KT D 33, T 20
+artur-|aldanmak|fiil|KT G 6, BK K 5
+aruk|yorgun|sıfat|Tar. K 1
+as|kakım|ad|Uybat VI 6
+asıg|yarar|ad|IB 32
+asra|aşağıda|zarf|KT D 1
+aş|aş, yemek|ad|T 8
+aş-|aşmak|fiil|T 26
+aşa|ötesinde|zarf|KT D 17, BK D 15
+āt|ad, unvan|ad|BK D 41, KT D 7
+at|at|ad|KT D 33
+at-|atmak|fiil|Altınköl I 4
+ata|baba|ad|O 4
+ata-|unvan vermek|fiil|MÇ D 12
+#239
+atı|yeğen|ad|KT G 13
+atlan-|ata binmek|fiil|KÇ D 8
+atlat-|ata bindirmek|fiil|T 25
+atlıg|atlı|sıfat|BK G 1
+ay|ay|ad|BK G 10
+ay-|söylemek|fiil|T 5, T 31
+ayak|kadeh, tas|ad|IB 42
+ayguçı|sözcü, danışman|ad|T 10, T 29
+ayıt-|sormak|fiil|BK D 41
+az|az|sıfat|KT G 10, IB 57
+az-|yoldan çıkmak|fiil|T 19, IB 15
+azça|birkaç|sıfat|T 43
+azıg|azı dişi|ad|IB 6
+azu|yoksa|bağlaç|KT G 10
+azuk|azık|ad|KT D 39
+ba-|bağlamak|fiil|T 27, IB 14
+bag|boylar birliği|ad|Bay-Bulun II 4
+balbal|dikilen taş|ad|
+balık|şehir|ad|
+balık|balçık|ad|KT K 8
+bar|var|sıfat|
+bar-|varmak, gitmek|fiil|
+barım|mal mülk|ad|
+bark|ev, anıt mezar|ad|
+bars|pars|ad|
+bas-|basmak, baskın yapmak|fiil|
+#240
+baş|baş; doruk; önder|ad|
+başgu|alnı akıtmalı (at)|sıfat|
+başla-|başında olmak|fiil|
+başlayu|ilk olarak|zarf|
+başlıg|başlı, mağrur|sıfat|
+bat|kötü|sıfat|O 7
+bat-|batmak|fiil|
+batsık|gün batımı|ad|
+bay|zengin|sıfat|
+baz|bağımlı|sıfat|
+bädiz|süs, resim|ad|
+bädizçi|ressam, heykelci|ad|
+bädük|büyük|sıfat|O 6
+bäg|bey|ad|
+bäglik|bey olacak|sıfat|
+bälgü|belirti, işaret|ad|
+bän|ben|zamir|
+bäŋgü|sonsuz|sıfat|
+bäŋi|sevinç|ad|KÇ B 3
+ber-|vermek|fiil|
+beş|beş|sayı|
+bıç-|biçmek, kesmek|fiil|BK G 12
+bıŋ|bin|sayı|T 16, T 18
+bi|kısrak|ad|IB 5
+biçin|maymun (yıl adı)|ad|KT KD
+bil-|bilmek|fiil|
+bilgä|bilge|sıfat|
+bilig|bilgi|ad|
+biligsiz|bilgisiz|sıfat|
+bin-|binmek|fiil|T 25
+#241
+bir|bir|sayı|
+birgärü|güneye doğru|zarf|
+birlä|ile, birlikte|ilgeç|
+biryä|güneyde|zarf|
+biş-|pişmek|fiil|IB 53
+biti-|yazmak|fiil|
+bitig|yazı, yazıt|ad|
+biz|biz|zamir|
+bod|boy, kabile|ad|
+bodun|halk, boylar|ad|
+boguz|boğaz|ad|
+bol-|olmak|fiil|
+bor|boran, tipi|ad|KT D 37, BK D 27
+boş|serbest, boş|sıfat|
+boşgur-|öğretmek|fiil|
+boz|boz|sıfat|
+bök-|doymak|fiil|
+böri|kurt|ad|
+bu|bu|zamir|
+bugra|erkek deve|ad|T 20
+buka|boğa|ad|T 6
+bul-|bulmak|fiil|KT D 31, T 23
+bulga-|karıştırmak|fiil|
+bulgak|isyankâr, karışık|sıfat|
+bulıt|bulut|ad|IB 52, IB 53
+bulun|tutsak|ad|KÇ B 5
+buluŋ|köşe, yön|ad|
+bunça|bunca|zarf|
+#242
+bunta|burada|zarf|
+buŋ|sıkıntı, dert|ad|
+buŋsuz|sıkıntısız, bol|sıfat|
+buyruk|kumandan, görevli|ad|
+buz-|bozmak, yenmek|fiil|
+bük|köşe|ad|IB 9
+büt-|bitmek, kanmak|fiil|Açura 12
+çabış|yaver, komutan|ad|
+çärig|ordu|ad|
+çıgañ|yoksul|sıfat|
+çıkan|teyze oğlu|ad|
+çıt|çit|ad|KÇ D 8
+çorak|çorak yer|ad|
+çöl|bozkır|ad|
+çub|bölge|ad|
+äb|ev, çadır|ad|
+äbir-|çevresini dolanmak|fiil|
+äçü|ata, dede|ad|
+ädgü|iyi|sıfat|
+ädgüti|iyice|zarf|
+ägir-|kuşatmak|fiil|KT K 6, BK K 6
+ägri|eğri|sıfat|
+#243
+äkä|abla|ad|
+älig|el|ad|
+älig|elli|sayı|
+älik|geyik|ad|IB 63
+ämgäk|eziyet, sıkıntı|ad|
+ämig|meme|ad|IB 24
+är|er, adam|ad|
+är-|olmak (i-)|fiil|
+ärdäm|erdem, yiğitlik|ad|
+ärän|erler, adamlar|ad|
+ärinç|kuşkusuz|zarf|
+ärklig|güçlü|sıfat|
+ärt-|geçmek|fiil|
+ärtiŋü|pek, çok|zarf|
+äsän|esen, sağ|sıfat|IB 15
+äsri|alacalı, benekli|sıfat|IB 4
+ät|et|ad|IB 23
+äçi|ağabey, amca|ad|
+eki|iki|sayı|
+el|devlet, ülke|ad|
+elçi|elçi|ad|
+elsirä-|devletsiz kalmak|fiil|KT D 13
+elt-|iletmek, götürmek|fiil|
+er-|ermek, varmak|fiil|
+#244
+eşid-|işitmek|fiil|
+et-|düzenlemek, etmek|fiil|
+ı|ağaç, orman|ad|
+ıd-|göndermek|fiil|
+ıduk|kutsal|sıfat|
+ıgaç|ağaç|ad|
+ıgar|değerli|sıfat|
+ırak|uzak|sıfat|
+ırk|fal|ad|IB 57
+ıt|köpek|ad|BK G 10
+iç|iç|ad|
+içik-|bağımlı olmak|fiil|
+içrä|içinde|zarf|
+içräki|içerideki|sıfat|
+idi|sahip|ad|
+idiş|kap, bardak|ad|IB 42
+igid|yalan, yanlış|sıfat|
+igid-|beslemek|fiil|
+ilgärü|ileri, doğuya|zarf|
+ilig|hükümdar|ad|
+ilk|ilk|sıfat|
+ilki|birinci|sıfat|
+#245
+in|in|ad|IB 8
+in-|inmek|fiil|
+ingäk|inek|ad|IB 41
+ingän|dişi deve|ad|IB 5
+ini|küçük kardeş|ad|
+irkäk|erkek|ad|IB 24
+isig|sevgili, sıcak|sıfat|IB 67
+iş|iş|ad|
+eşgiti|ipekli kumaş|ad|
+kabış-|birleşmek|fiil|T 20
+kaç-|kaçmak|fiil|
+kaçan|ne zaman|zarf|T 20
+kadaş|akraba|ad|
+kadın|kayın, dünür|ad|Çaa-Höl V 2
+kagan|hakan|ad|
+kal-|kalmak|fiil|
+kalın|kalın, kalabalık|sıfat|T 13
+kaltı|nasıl|zarf|IB 45
+kamag|bütün, hep|sıfat|
+kamış|kamış|ad|IB 10
+#246
+kan|kan|ad|
+kan|han|ad|
+kaŋ|baba|ad|
+kanat|kanat|ad|IB 3
+kanı|hani, nerede|zarf|
+kap-|kapmak|fiil|IB 44
+kapıg|kapı, geçit|ad|
+kar|kar|ad|
+kara|kara; sıradan (halk)|sıfat|
+kargu|gözetleme kulesi|ad|T 34, T 53
+karı|yaşlı|sıfat|T 56
+karı-|yaşlanmak|fiil|KÇ B 3
+karın|karın|ad|IB 6
+karşı|rakip|ad|IB 19
+kaş|kaş|ad|
+kat|kat|ad|IB 9
+katıg|katı, sert|sıfat|IB 65
+katun|hatun|ad|
+kaya|kaya|ad|IB 40
+kazgan-|kazanmak|fiil|
+käç-|geçmek|fiil|
+käçig|geçit|ad|T 35
+kädim|giyim|ad|
+käl-|gelmek|fiil|
+kälin|gelin|ad|
+#247
+kälür-|getirmek|fiil|
+käm|kim|zamir|KT D 22
+käntü|kendi|zamir|
+käräkü|çadır|ad|IB 18
+kärgäk|gerek; yok|sıfat|
+käs-|kesmek|fiil|IB 8
+kerü|geri, batıya|zarf|KÇ 16
+kesrä|sonra|zarf|
+keş|okluk|ad|Uyuk-Turan 2
+keyik|yaban hayvanı|ad|
+kıd-|kıymak|fiil|KT G 6
+kıl-|kılmak, yapmak|fiil|
+kılıç|kılıç|ad|IB 8
+kılın-|yaratılmak|fiil|
+kırk|kırk|sayı|
+kısga|kısa|sıfat|
+kısıl|dar geçit|ad|BK D 37
+kış|kış|ad|
+kışın|kışın|zarf|BK G 2
+kışla-|kışlamak|fiil|
+kıyın|ceza|ad|T 32
+kız|kız|ad|
+kız-|kızmak|fiil|T 40
+kızıl|kızıl|sıfat|
+kiçä|akşamleyin|zarf|IB 1
+kiçig|küçük, az|sıfat|
+kidiz|keçe|ad|IB 33
+kigür-|sokmak|fiil|
+kir-|girmek|fiil|
+kisi|eş, kadın|ad|KÇ B 5, IB 29
+#248
+kiş|samur|ad|
+kişi|insan|ad|
+kod-|koymak, bırakmak|fiil|
+kol|kol|ad|Kızıl Çıraa II 1
+kol-|dilemek|fiil|
+koñ|koyun|ad|
+kon-|konmak, yerleşmek|fiil|
+kop|hep, bütünüyle|zarf|
+kop-|havalanmak|fiil|IB 43
+kopın|hep birlikte|zarf|
+korgan|kale|ad|
+kork-|korkmak|fiil|
+kotay|ipekli kumaş|ad|
+köbürgä|davul|ad|
+köç-|göçmek|fiil|Tar. B 4
+kök|gök, mavi|sıfat|
+köl|göl|ad|
+köläk|gölet|ad|T 15
+köŋül|gönül|ad|
+kör-|görmek; bağlı olmak|fiil|
+kötür-|kaldırmak|fiil|
+köz|göz|ad|
+kubrat-|toplamak|fiil|
+kudı|aşağıya|zarf|
+kudruk|kuyruk|ad|IB 50
+kugu|kuğu|ad|IB 35
+kul|erkek köle|ad|
+#249
+kulkak|kulak|ad|
+kulun|tay|ad|IB 24
+kum|kum|ad|
+kunçuy|prenses|ad|
+kurıgaru|batıya doğru|zarf|KT G 2
+kurıya|batıda|zarf|T 14, KT K 12
+kuş|kuş|ad|IB 3
+kut|kut, talih|ad|
+kutlug|kutlu, talihli|sıfat|IB 23
+kuz|dağın kuzey yamacı|ad|
+kuzgun|kuzgun|ad|IB 14
+kü|ün, haber|ad|KT D 12
+küç|güç|ad|
+küçlüg|güçlü|sıfat|
+kül|Kül Tigin adında geçer|özel ad|
+külüg|ünlü|sıfat|
+kümüş|gümüş|ad|
+kün|gün, güneş|ad|
+küŋ|cariye|ad|
+küntüz|gündüz|zarf|
+küräg|kaçak|ad|
+küz|güz|ad|Hoytu-Tamır X 3
+#250
+matı|sadık|sıfat|KT G 11
+män|ben|zamir|
+nä|ne|zamir|
+näkä|niçin|zarf|T 38
+nänçä|nice, onca|zarf|
+näŋ|hiç|zarf|
+oçok|ocak|ad|T 8
+oglan|oğullar|ad|
+oglıt|oğullar|ad|
+ogrı|hırsız|ad|IB 16
+ogul|oğul|ad|
+ok|ok; boy|ad|
+okı-|çağırmak|fiil|BK D 28
+ol|o|zamir|
+olor-|oturmak, tahta çıkmak|fiil|
+on|on|sayı|T 26
+opla-|ileri atılmak|fiil|KT D 6
+ordu|karargâh|ad|KT K 8
+orto|orta|ad|
+oruk|yol, patika|ad|
+ot|ateş|ad|
+ot|ot|ad|IB 17
+otuz|otuz|sayı|
+#251
+oz-|öne geçmek, kurtulmak|fiil|
+ö-|düşünmek|fiil|KT G 5
+öd|zaman|ad|KT K 10
+ög|anne|ad|
+ög-|övmek|fiil|BK G 15
+ögir-|sevinmek|fiil|
+ögläş-|danışmak|fiil|T 20
+ögsüz|öksüz|sıfat|
+ökün-|pişman olmak|fiil|
+öküz|öküz|ad|Abakan 12
+öl-|ölmek|fiil|
+ölüg|ölü|sıfat|
+ölüm|ölüm|ad|IB 13
+ölür-|öldürmek|fiil|
+öŋrä|önde, doğuda|zarf|
+ört|ateş, alev|ad|T 40
+ötrü|sonra|zarf|T 12
+ötüg|rica|ad|IB 19
+ötün-|arz etmek|fiil|
+öz|öz, kendi|zamir|
+öz|vadi|ad|
+sab|söz, haber|ad|
+sabçı|haberci|ad|IB 11
+saç|saç|ad|
+sakın-|düşünmek; yas tutmak|fiil|
+#252
+san|sayı|ad|
+sanç-|mızraklamak|fiil|
+saŋa|sana|zamir|
+sarıg|sarı|sıfat|IB 11
+sayu|her|sıfat|
+säb-|sevmek|fiil|IB 3
+säbin-|sevinmek|fiil|
+säkiz|sekiz|sayı|
+sämiz|semiz|sıfat|
+sän|sen|zamir|
+säŋün|general|ad|
+sı-|kırmak|fiil|
+sıgıt|ağıt, feryat|ad|
+sıgta-|ağlamak|fiil|
+sıgun|geyik|ad|BK B 5, IB 60
+sık-|sıkmak|fiil|MÇ D 4
+sıŋar|yarı|ad|
+siŋil|kız kardeş|ad|
+siz|siz|zamir|
+sokuş-|rastlamak|fiil|IB 2
+sök-|sökmek|fiil|
+sökür-|çöktürmek|fiil|
+söz|söz|ad|IB 7
+sub|su, ırmak|ad|
+suk|haset, hırs|ad|BK D 38
+suk-|sokmak|fiil|IB 33
+sü|ordu, asker|ad|
+süçig|tatlı|sıfat|
+sülä-|sefere çıkmak|fiil|
+süŋök|kemik|ad|BK D 20
+süŋüg|mızrak|ad|
+süŋüş|savaş|ad|
+süŋüş-|savaşmak|fiil|
+#253
+sür-|sürmek|fiil|
+tabar|davar, mal|ad|MÇ G 5
+tabışgan|tavşan|ad|T 8, IB 44
+tag|dağ|ad|
+tagık-|dağa çıkmak|fiil|
+takı|dahi, daha|bağlaç|KT G 3
+takıgu|tavuk (yıl adı)|ad|
+taloy|deniz|ad|
+tam|duvar|ad|KT GD
+tamgaçı|mühürdar|ad|
+taŋ|tan, şafak|ad|IB 26
+tapa|-e doğru|ilgeç|
+tapla-|beğenmek|fiil|BK D 35
+tarıg|ekin|ad|IB 53
+taş|taş|ad|
+taş|dış|ad|
+taşık-|çıkmak|fiil|
+taşra|dışarı|zarf|
+täbä|deve|ad|IB 5
+täblig|hilekâr|sıfat|
+täg|gibi|ilgeç|
+täg-|değmek, saldırmak|fiil|
+tägi|-e kadar|ilgeç|
+tägiş|çatışma|ad|KT K 5
+#254
+tägrä|çevrede|zarf|
+tägür-|ulaştırmak|fiil|IB 35
+tälin-|delinmek|fiil|KT D 22, BK D 18
+täŋri|gök; tanrı|ad|
+tär|ter|ad|
+täri|deri|ad|IB 44
+täz-|kaçmak|fiil|
+te-|demek|fiil|
+teyin|diye|zarf|
+tıd-|engellemek|fiil|
+tıl|haberci, bilgi|ad|
+tigin|prens|ad|
+tik-|dikmek|fiil|
+tilä-|dilemek|fiil|
+tilkü|tilki|ad|IB 46
+tir-|dermek, toplamak|fiil|
+tirig|diri|sıfat|
+tiril-|dirilmek|fiil|
+tirkiş|kervan|ad|
+tiz|diz|ad|IB 60
+tod-|doymak|fiil|
+tog-|aşmak|fiil|
+togan|doğan|ad|IB 4
+#255
+tok|tok|sıfat|
+tokı-|vurmak, dövmek|fiil|
+tokuz|dokuz|sayı|
+ton|giysi|ad|
+tonlug|giyimli|sıfat|
+tonsuz|giysisiz|sıfat|
+toŋ-|donmak|fiil|
+toŋuz|domuz|ad|Uybat VI 3
+topul-|delmek|fiil|
+torug|doru|sıfat|
+toruk|zayıf|sıfat|
+toz|toz|ad|IB 15
+tök-|dökmek|fiil|
+töpö|tepe|ad|
+törö|töre|ad|
+tört|dört|sayı|
+törü-|yaratılmak|fiil|
+tug|sancak|ad|MÇ D 5
+tug|engel|ad|T 26
+tug-|doğmak|fiil|IB 26
+tugsık|gün doğusu|ad|
+tul|dul|sıfat|Talas I 2
+tuman|duman, sis|ad|IB 15
+tur-|kalkmak, durmak|fiil|IB 15
+tut-|tutmak|fiil|
+#256
+tuy-|duymak|fiil|
+tuzak|tuzak|ad|IB 61
+tü|tüy|ad|IB 3
+tüg-|düğümlemek|fiil|
+tükäl|tam, eksiksiz|sıfat|IB 15
+tükäti|tamamıyla|zarf|
+tümän|on bin|sayı|
+tün|gece|ad|
+türk|Türk|özel ad|
+türük|Türk|özel ad|
+tüş-|inmek, düşmek|fiil|
+tüz|düz, uyumlu|sıfat|
+tüzsüz|uyumsuz|sıfat|
+u|uyku|ad|
+u-|yapabilmek|fiil|
+ubut|utanç|ad|T 37
+uç|uç, kanat|ad|
+uç-|uçmak, ölmek|fiil|
+uçuz|kolay|sıfat|
+ud-|izlemek|fiil|
+udı-|uyumak|fiil|
+uduz-|sevk etmek|fiil|
+ugur|zaman|ad|
+uguş|boy, soy|ad|
+ulayu|ve, ilk olarak|bağlaç|
+ulug|ulu, büyük|sıfat|
+uluş|şehir|ad|
+una-|onaylamak|fiil|T 35
+ur-|vurmak; yazmak|fiil|
+urı|erkek çocuk|ad|
+#257
+uruş|savaş|ad|O 10
+utru|karşı|zarf|IB 2
+uz|süs, desen|ad|
+uzun|uzun|sıfat|T 52, IB 22
+üç|üç|sayı|
+üçün|için|ilgeç|
+üçünç|üçüncü|sayı|
+ügüz|ırmak|ad|
+üküş|çok|sıfat|
+ülüg|pay, kısmet|ad|
+ün-|çıkmak, yükselmek|fiil|IB 49
+ürüŋ|ak, beyaz|sıfat|BK K 11
+üz-|kırmak, koparmak|fiil|
+üzä|üstte, yukarıda|zarf|
+yabız|kötü|sıfat|
+yablak|kötü|sıfat|
+yadag|yaya|sıfat|
+yag-|yağmak|fiil|IB 53
+yagı|düşman|ad|
+yagız|yağız|sıfat|
+yagru|yakın|zarf|
+yaguk|yakın|sıfat|
+yagut-|yaklaştırmak|fiil|
+yaka|kıyı, sınır|ad|
+yalabaç|elçi|ad|BK D 39, IB 11
+#258
+yalaŋ|çıplak|sıfat|
+yan|yan|ad|
+yan-|dönmek|fiil|
+yana|yine|zarf|
+yaŋı|yeni|sıfat|
+yaŋıl-|yanılmak|fiil|
+yap-|yapmak|fiil|IB 28
+yara-|yaramak|fiil|T 23
+yaraklıg|silahlı|sıfat|
+yarat-|yaratmak, düzenlemek|fiil|
+yarık|zırh|ad|KT D 33
+yaru-|parlamak|fiil|IB 21
+yaruk|parlak, aydınlık|sıfat|
+yaş|yaş (ömür)|ad|
+yāş|yaş, taze|sıfat|IB 17
+yaşa-|yaşamak|fiil|
+yaşıl|yeşil|sıfat|IB 51
+yat-|yatmak|fiil|
+yay|yaz mevsimi|ad|
+#259
+yaz|ilkbahar|ad|
+yazı|ova|ad|
+yazın-|hata etmek|fiil|BK D 16
+yäl-|at sürmek|fiil|T 26
+yälmä|öncü birlik|ad|
+yämä|ve, dahi|bağlaç|
+ye-|yemek|fiil|
+yeg|daha iyi|sıfat|
+yegirmi|yirmi|sayı|
+yer|yer, toprak|ad|
+yerçi|kılavuz|ad|
+yeti|yedi|sayı|
+yetmiş|yetmiş|sayı|
+yıg-|yığmak, toplamak|fiil|
+yıl|yıl|ad|
+yılan|yılan|ad|IB 8
+yılkı|at sürüsü|ad|
+yıpar|misk|ad|
+yır|kuzey|ad|
+yırya|kuzeyde|zarf|
+yış|ormanlı dağ|ad|
+yiçä|yeniden|zarf|KT D 16, BK D 14
+yigit|genç|ad|
+yimşak|yumuşak|sıfat|KT G 5
+yinçgä|ince|sıfat|T 13
+#260
+yit-|yitmek|fiil|
+yitür-|yitirmek|fiil|
+yog|cenaze töreni|ad|
+yogan|kalın, yoğun|sıfat|
+yogla-|yas tutmak|fiil|
+yok|yok|sıfat|
+yol|yol|ad|
+yolı|kez, kere|ad|
+yorı-|yürümek|fiil|
+yunt|at|ad|IB 5
+yurt|yurt, konak yeri|ad|
+yut|kıtlık|ad|BK D 31
+yuyka|yufka, ince|sıfat|
+yügärü|yukarı|zarf|
+yügür-|koşmak|fiil|
+yük|yük|ad|Altınköl I 3
+yükün-|baş eğmek|fiil|
+yüz|yüz, çehre|ad|KT D 33
+yüz|yüz (100)|sayı|

@@ -112,6 +112,10 @@ g.-ür 12b/9</textarea><ul id="sgBul" aria-live="polite"></ul><a class="btn" hre
 <button class="arac" id="dizin" aria-expanded="false" aria-controls="dx"><strong>Dizin ve sözlük</strong><span>Tarihî bir metinden tanıklı dizin hazırlar</span></button>
 <a class="arac" href="kaynakca/"><strong>Kaynakça denetçisi</strong><span>Metindeki atıflarla kaynakçayı karşılaştırır</span></a>
 </div></div>
+<div class="grup"><h3>Eski Türkçe</h3><div>
+<a class="arac" href="nasil-okunur/"><strong>Nasıl okunur?</strong><span>Köktürk harfli bir yazılışın olası okuyuşlarını sıralar</span></a>
+<a class="arac" href="ses-degisimi/"><strong>Ses değişimi motoru</strong><span>Eski bir sözcüğün 15 lehçede geçirdiği değişimi gösterir</span></a>
+</div></div>
 <div class="grup" id="anlam"><h3>Anlam</h3><div>
 <a class="arac" href="arastirma.html#yerine"><strong>Yerine</strong><span>Bir sözcüğün yerine başkası gelince anlamın değişip değişmediğini kaydeder</span></a>
 <a class="arac" href="arastirma.html#cerceve"><strong>Çerçeve</strong><span>Cümledeki anlam çerçevesini ve rolleri işaretler</span></a>
@@ -523,7 +527,7 @@ link.onclick=()=>toggle(el('').hidden);el('Close').onclick=()=>toggle(false);if(
  const route=()=>{let h=location.hash,i=hashes.indexOf(h)
  if(i>=0)show(i);else if(h==='#sorgu'&&$('lab').hidden)labOpen(true);else if(h==='#klavye'&&!$('keyboard').open){$('keyboard').showModal();ed.focus()}}
  route();window.addEventListener('hashchange',route)
- const tools=[['Türkoloji araştırma araçları',''],['Türkçe sözcük sorgulama','#sorgu'],['Çeviri yazı klavyesi','#klavye'],['Çeviri yazı denetçisi','#denetci'],['Bağlamlı dizin','#kwic'],['Sözcük sıklığı','#siklik'],['Metin temizleme','#temizleme'],['Dizin','#dizin'],['Kaynakça Denetçisi','kaynakca/'],['Sağlama','saglama/'],['Ters Dizin','ters-dizin/'],['Tanık','arastirma.html#tanik'],['Yerine','arastirma.html#yerine'],['Çerçeve','arastirma.html#cerceve']]
+ const tools=[['Türkoloji araştırma araçları',''],['Türkçe sözcük sorgulama','#sorgu'],['Çeviri yazı klavyesi','#klavye'],['Çeviri yazı denetçisi','#denetci'],['Bağlamlı dizin','#kwic'],['Sözcük sıklığı','#siklik'],['Metin temizleme','#temizleme'],['Dizin','#dizin'],['Kaynakça Denetçisi','kaynakca/'],['Sağlama','saglama/'],['Nasıl okunur?','nasil-okunur/'],['Ses Değişimi Motoru','ses-degisimi/'],['Ters Dizin','ters-dizin/'],['Tanık','arastirma.html#tanik'],['Yerine','arastirma.html#yerine'],['Çerçeve','arastirma.html#cerceve']]
  $('citeTool').innerHTML=tools.map((t,i)=>'<option value="'+i+'">'+(i?t[0]:'Tüm araçlar')+'</option>').join('')
  const cite=()=>{let [t,h]=tools[$('citeTool').value],d=new Date().toLocaleDateString('tr-TR',{day:'2-digit',month:'2-digit',year:'numeric'})
  $('citeText').textContent='Yıldız, A. (2026). '+t+' [Web uygulaması].'+(h?' Türkoloji araştırma araçları içinde.':'')+' https://starepla.github.io/'+h+' (Erişim tarihi: '+d+')'}
