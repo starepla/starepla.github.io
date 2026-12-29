@@ -1,0 +1,1293 @@
+{
+ "aciklama": "Fiil kökü, sözü yazan kişi sayısı, en eski tanık günü (incelemenin son düzenleme günü) ve oyunu. Metin ve kullanıcı bilgisi içermez. durum: bekliyor / onaylı / ret (kararı hakem verir).",
+ "ilk_sayim": {
+  "gun": "2026-12-30",
+  "inceleme": 963147,
+  "kisi": 742315,
+  "oyun": 20,
+  "yil": {
+   "2010": 3,
+   "2011": 11,
+   "2012": 91,
+   "2013": 770,
+   "2014": 6644,
+   "2015": 20685,
+   "2016": 38353,
+   "2017": 70009,
+   "2018": 70146,
+   "2019": 77940,
+   "2020": 137694,
+   "2021": 87875,
+   "2022": 76973,
+   "2023": 104887,
+   "2024": 74165,
+   "2025": 95545,
+   "2026": 101356
+  }
+ },
+ "son": 1798578479,
+ "haftalar": [],
+ "fiil": {
+  "trol": {
+   "kisi": 770,
+   "ilk": "2014-07-17",
+   "oyun": "CS2",
+   "bicim": [
+    "trolleyen",
+    "trolleyenler",
+    "trollüyor"
+   ],
+   "yil": {
+    "2014": 2,
+    "2015": 32,
+    "2016": 85,
+    "2017": 124,
+    "2018": 111,
+    "2019": 67,
+    "2020": 116,
+    "2021": 58,
+    "2022": 30,
+    "2023": 52,
+    "2024": 24,
+    "2025": 34,
+    "2026": 52
+   },
+   "durum": "bekliyor"
+  },
+  "report": {
+   "kisi": 467,
+   "ilk": "2013-12-28",
+   "oyun": "CS2",
+   "bicim": [
+    "reportluyoruz",
+    "reportlayın",
+    "reportladım"
+   ],
+   "yil": {
+    "2013": 1,
+    "2015": 8,
+    "2016": 27,
+    "2017": 51,
+    "2018": 67,
+    "2019": 42,
+    "2020": 57,
+    "2021": 58,
+    "2022": 16,
+    "2023": 22,
+    "2024": 33,
+    "2025": 49,
+    "2026": 52
+   },
+   "durum": "bekliyor"
+  },
+  "kick": {
+   "kisi": 266,
+   "ilk": "2015-02-17",
+   "oyun": "CS2",
+   "bicim": [
+    "kickliyorlar",
+    "kickliyor",
+    "kicklediler"
+   ],
+   "yil": {
+    "2015": 20,
+    "2016": 50,
+    "2017": 50,
+    "2018": 36,
+    "2019": 17,
+    "2020": 27,
+    "2021": 15,
+    "2022": 11,
+    "2023": 21,
+    "2024": 16,
+    "2025": 18,
+    "2026": 20
+   },
+   "durum": "bekliyor"
+  },
+  "fix": {
+   "kisi": 239,
+   "ilk": "2015-01-04",
+   "oyun": "CS2",
+   "bicim": [
+    "fixleyin",
+    "fixlenmesi",
+    "fixleniyor"
+   ],
+   "yil": {
+    "2015": 3,
+    "2016": 6,
+    "2017": 38,
+    "2018": 66,
+    "2019": 22,
+    "2020": 23,
+    "2021": 15,
+    "2022": 9,
+    "2023": 11,
+    "2024": 15,
+    "2025": 23,
+    "2026": 14
+   },
+   "durum": "bekliyor"
+  },
+  "rush": {
+   "kisi": 211,
+   "ilk": "2015-05-09",
+   "oyun": "CS2",
+   "bicim": [
+    "rushlayıp",
+    "rushlamak",
+    "rushlayan"
+   ],
+   "yil": {
+    "2015": 2,
+    "2016": 17,
+    "2017": 31,
+    "2018": 47,
+    "2019": 16,
+    "2020": 46,
+    "2021": 26,
+    "2022": 12,
+    "2023": 11,
+    "2024": 16,
+    "2025": 13,
+    "2026": 5
+   },
+   "durum": "bekliyor"
+  },
+  "nerf": {
+   "kisi": 145,
+   "ilk": "2015-09-17",
+   "oyun": "CS2",
+   "bicim": [
+    "nerfleyin",
+    "nerflenmesi",
+    "nerfleyip"
+   ],
+   "yil": {
+    "2015": 2,
+    "2016": 3,
+    "2017": 8,
+    "2018": 7,
+    "2019": 13,
+    "2020": 14,
+    "2021": 12,
+    "2022": 12,
+    "2023": 17,
+    "2024": 16,
+    "2025": 20,
+    "2026": 28
+   },
+   "durum": "bekliyor"
+  },
+  "raid": {
+   "kisi": 143,
+   "ilk": "2016-01-18",
+   "oyun": "Rust",
+   "bicim": [
+    "raidlemek",
+    "raidledi",
+    "raidleyen"
+   ],
+   "yil": {
+    "2016": 3,
+    "2017": 4,
+    "2018": 9,
+    "2019": 13,
+    "2020": 18,
+    "2021": 19,
+    "2022": 8,
+    "2023": 14,
+    "2024": 13,
+    "2025": 35,
+    "2026": 23
+   },
+   "durum": "bekliyor"
+  },
+  "camp": {
+   "kisi": 124,
+   "ilk": "2016-09-27",
+   "oyun": "Dead by Daylight",
+   "bicim": [
+    "campleyen",
+    "campliyor",
+    "camplemek"
+   ],
+   "yil": {
+    "2017": 9,
+    "2018": 23,
+    "2019": 10,
+    "2020": 19,
+    "2021": 26,
+    "2022": 10,
+    "2023": 13,
+    "2024": 8,
+    "2025": 7,
+    "2026": 11
+   },
+   "durum": "bekliyor"
+  },
+  "loot": {
+   "kisi": 122,
+   "ilk": "2014-02-08",
+   "oyun": "Rust",
+   "bicim": [
+    "lootlayıp",
+    "lootluyoruz",
+    "lootlamak"
+   ],
+   "yil": {
+    "2014": 3,
+    "2015": 1,
+    "2017": 15,
+    "2018": 25,
+    "2019": 9,
+    "2020": 12,
+    "2021": 8,
+    "2022": 10,
+    "2023": 7,
+    "2024": 11,
+    "2025": 16,
+    "2026": 16
+   },
+   "durum": "bekliyor"
+  },
+  "feed": {
+   "kisi": 114,
+   "ilk": "2014-01-18",
+   "oyun": "Dota 2",
+   "bicim": [
+    "feedleyen",
+    "feedliyor",
+    "feedleyip"
+   ],
+   "yil": {
+    "2014": 4,
+    "2015": 9,
+    "2016": 13,
+    "2017": 14,
+    "2018": 10,
+    "2019": 11,
+    "2020": 14,
+    "2021": 11,
+    "2022": 4,
+    "2023": 9,
+    "2024": 7,
+    "2025": 2,
+    "2026": 7
+   },
+   "durum": "bekliyor"
+  },
+  "boost": {
+   "kisi": 102,
+   "ilk": "2015-01-27",
+   "oyun": "CS2",
+   "bicim": [
+    "boostlanmış",
+    "boostluyor",
+    "boostlanan"
+   ],
+   "yil": {
+    "2015": 7,
+    "2016": 6,
+    "2017": 13,
+    "2018": 10,
+    "2019": 12,
+    "2020": 24,
+    "2021": 7,
+    "2022": 8,
+    "2023": 3,
+    "2024": 2,
+    "2025": 6,
+    "2026": 9
+   },
+   "durum": "bekliyor"
+  },
+  "mod": {
+   "kisi": 75,
+   "ilk": "2016-05-06",
+   "oyun": "Mount&Blade Warband",
+   "bicim": [
+    "modlamaya",
+    "modlayıp",
+    "modlayın"
+   ],
+   "yil": {
+    "2016": 3,
+    "2017": 12,
+    "2018": 10,
+    "2019": 8,
+    "2020": 6,
+    "2021": 13,
+    "2022": 6,
+    "2023": 9,
+    "2024": 2,
+    "2025": 9,
+    "2026": 2
+   },
+   "durum": "bekliyor"
+  },
+  "farm": {
+   "kisi": 66,
+   "ilk": "2013-12-24",
+   "oyun": "Path of Exile",
+   "bicim": [
+    "farmlamak",
+    "farmlamaya",
+    "farmlayıp"
+   ],
+   "yil": {
+    "2016": 1,
+    "2017": 3,
+    "2018": 9,
+    "2019": 10,
+    "2020": 5,
+    "2021": 9,
+    "2022": 7,
+    "2023": 7,
+    "2024": 6,
+    "2025": 9,
+    "2026": 6
+   },
+   "durum": "bekliyor"
+  },
+  "spawn": {
+   "kisi": 66,
+   "ilk": "2015-06-13",
+   "oyun": "GTA V",
+   "bicim": [
+    "spawnlıyor",
+    "spawnlayan",
+    "spawnlanıyor"
+   ],
+   "yil": {
+    "2015": 1,
+    "2016": 3,
+    "2017": 7,
+    "2018": 8,
+    "2019": 7,
+    "2020": 10,
+    "2021": 8,
+    "2022": 4,
+    "2023": 7,
+    "2024": 5,
+    "2025": 4,
+    "2026": 3
+   },
+   "durum": "bekliyor"
+  },
+  "craft": {
+   "kisi": 47,
+   "ilk": "2014-01-25",
+   "oyun": "Rust",
+   "bicim": [
+    "craftlamak",
+    "craftlayıp",
+    "craftlıyorsunuz"
+   ],
+   "yil": {
+    "2014": 2,
+    "2015": 1,
+    "2016": 1,
+    "2017": 5,
+    "2018": 9,
+    "2019": 5,
+    "2020": 8,
+    "2021": 7,
+    "2022": 1,
+    "2023": 3,
+    "2024": 3,
+    "2025": 2,
+    "2026": 6
+   },
+   "durum": "bekliyor"
+  },
+  "mute": {
+   "kisi": 45,
+   "ilk": "2015-08-05",
+   "oyun": "CS2",
+   "bicim": [
+    "muteleyin",
+    "muteleyip",
+    "mutelemek"
+   ],
+   "yil": {
+    "2015": 1,
+    "2016": 2,
+    "2017": 8,
+    "2018": 6,
+    "2019": 5,
+    "2020": 7,
+    "2021": 5,
+    "2022": 1,
+    "2023": 2,
+    "2024": 3,
+    "2025": 3,
+    "2026": 3
+   },
+   "durum": "bekliyor"
+  },
+  "zorba": {
+   "kisi": 43,
+   "ilk": "2023-05-21",
+   "oyun": "CS2",
+   "bicim": [
+    "zorbalıyor",
+    "zorbalanıyorsunuz",
+    "zorbalamaya"
+   ],
+   "yil": {
+    "2023": 3,
+    "2024": 4,
+    "2025": 19,
+    "2026": 17
+   },
+   "durum": "bekliyor"
+  },
+  "buff": {
+   "kisi": 42,
+   "ilk": "2016-11-27",
+   "oyun": "Warframe",
+   "bicim": [
+    "bufflayın",
+    "bufflayıp",
+    "bufflıyorlar"
+   ],
+   "yil": {
+    "2016": 1,
+    "2017": 1,
+    "2018": 1,
+    "2019": 5,
+    "2020": 3,
+    "2021": 2,
+    "2023": 7,
+    "2024": 4,
+    "2025": 8,
+    "2026": 10
+   },
+   "durum": "bekliyor"
+  },
+  "main": {
+   "kisi": 40,
+   "ilk": "2018-12-17",
+   "oyun": "Rocket League",
+   "bicim": [
+    "mainleyin",
+    "mainlemeyin",
+    "mainledim"
+   ],
+   "yil": {
+    "2018": 1,
+    "2019": 2,
+    "2020": 1,
+    "2021": 3,
+    "2022": 1,
+    "2023": 2,
+    "2024": 7,
+    "2025": 13,
+    "2026": 12
+   },
+   "durum": "bekliyor"
+  },
+  "rep": {
+   "kisi": 35,
+   "ilk": "2016-12-01",
+   "oyun": "Paladins",
+   "bicim": [
+    "repleyin",
+    "repliyoruz",
+    "repliyorum"
+   ],
+   "yil": {
+    "2016": 1,
+    "2017": 1,
+    "2018": 1,
+    "2019": 2,
+    "2020": 4,
+    "2021": 3,
+    "2022": 3,
+    "2023": 4,
+    "2024": 5,
+    "2025": 9,
+    "2026": 5
+   },
+   "durum": "bekliyor"
+  },
+  "peek": {
+   "kisi": 32,
+   "ilk": "2017-12-21",
+   "oyun": "PUBG",
+   "bicim": [
+    "peekleyen",
+    "peeklemek",
+    "peekleyip"
+   ],
+   "yil": {
+    "2017": 1,
+    "2018": 3,
+    "2019": 1,
+    "2020": 2,
+    "2021": 4,
+    "2022": 2,
+    "2023": 3,
+    "2024": 4,
+    "2025": 7,
+    "2026": 5
+   },
+   "durum": "bekliyor"
+  },
+  "pick": {
+   "kisi": 28,
+   "ilk": "2016-11-03",
+   "oyun": "Dota 2",
+   "bicim": [
+    "pickleyip",
+    "pickleyen",
+    "pickliyor"
+   ],
+   "yil": {
+    "2016": 2,
+    "2017": 5,
+    "2018": 2,
+    "2019": 3,
+    "2020": 5,
+    "2021": 4,
+    "2023": 2,
+    "2024": 1,
+    "2025": 2,
+    "2026": 2
+   },
+   "durum": "bekliyor"
+  },
+  "tünel": {
+   "kisi": 28,
+   "ilk": "2018-07-26",
+   "oyun": "Dead by Daylight",
+   "bicim": [
+    "tünelleyen",
+    "tünelliyor",
+    "tünellemeyin"
+   ],
+   "yil": {
+    "2020": 5,
+    "2021": 9,
+    "2022": 3,
+    "2023": 3,
+    "2024": 2,
+    "2026": 4
+   },
+   "durum": "bekliyor"
+  },
+  "toxic": {
+   "kisi": 25,
+   "ilk": "2020-07-12",
+   "oyun": "R6 Siege",
+   "bicim": [
+    "toxicleyen",
+    "toxiclemek",
+    "toxiclemeye"
+   ],
+   "yil": {
+    "2020": 3,
+    "2021": 7,
+    "2022": 1,
+    "2023": 4,
+    "2024": 5,
+    "2025": 4,
+    "2026": 4
+   },
+   "durum": "bekliyor"
+  },
+  "push": {
+   "kisi": 22,
+   "ilk": "2017-09-28",
+   "oyun": "CS2",
+   "bicim": [
+    "pushlayan",
+    "pushlayıp",
+    "pushlamak"
+   ],
+   "yil": {
+    "2017": 2,
+    "2019": 2,
+    "2020": 4,
+    "2021": 3,
+    "2022": 1,
+    "2023": 2,
+    "2024": 2,
+    "2025": 6,
+    "2026": 2
+   },
+   "durum": "bekliyor"
+  },
+  "edit": {
+   "kisi": 20,
+   "ilk": "2015-02-05",
+   "oyun": "CS2",
+   "bicim": [
+    "editliyorum",
+    "editleyeceğim",
+    "editlenmiş"
+   ],
+   "yil": {
+    "2015": 2,
+    "2017": 3,
+    "2018": 3,
+    "2019": 3,
+    "2020": 2,
+    "2021": 1,
+    "2022": 4,
+    "2023": 1,
+    "2024": 2
+   },
+   "durum": "bekliyor"
+  },
+  "kamp": {
+   "kisi": 20,
+   "ilk": "2017-06-20",
+   "oyun": "Dead by Daylight",
+   "bicim": [
+    "kamplayan",
+    "kamplıyor",
+    "kamplamaya"
+   ],
+   "yil": {
+    "2017": 3,
+    "2019": 1,
+    "2020": 9,
+    "2021": 2,
+    "2022": 1,
+    "2023": 3,
+    "2025": 2,
+    "2026": 3
+   },
+   "durum": "bekliyor"
+  },
+  "block": {
+   "kisi": 19,
+   "ilk": "2017-10-11",
+   "oyun": "CS2",
+   "bicim": [
+    "blockluyor",
+    "blocklayıp",
+    "blockluyo"
+   ],
+   "yil": {
+    "2017": 2,
+    "2018": 4,
+    "2020": 2,
+    "2021": 4,
+    "2022": 1,
+    "2023": 1,
+    "2024": 2,
+    "2025": 2,
+    "2026": 1
+   },
+   "durum": "bekliyor"
+  },
+  "tunnel": {
+   "kisi": 18,
+   "ilk": "2019-12-24",
+   "oyun": "Dead by Daylight",
+   "bicim": [
+    "tunnelleyen",
+    "tunnelledi",
+    "tunnellayınca"
+   ],
+   "yil": {
+    "2019": 1,
+    "2020": 2,
+    "2021": 2,
+    "2022": 1,
+    "2023": 3,
+    "2024": 2,
+    "2025": 5,
+    "2026": 3
+   },
+   "durum": "bekliyor"
+  },
+  "bug": {
+   "kisi": 16,
+   "ilk": "2017-06-14",
+   "oyun": "Mount&Blade Warband",
+   "bicim": [
+    "buglanıyor",
+    "bugladı",
+    "buglanmaya"
+   ],
+   "yil": {
+    "2017": 3,
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 4
+   },
+   "durum": "bekliyor"
+  },
+  "grind": {
+   "kisi": 16,
+   "ilk": "2020-08-06",
+   "oyun": "Destiny 2",
+   "bicim": [
+    "grindladığın",
+    "grindlayıp",
+    "grindladığım"
+   ],
+   "yil": {
+    "2020": 4,
+    "2021": 2,
+    "2022": 2,
+    "2024": 2,
+    "2025": 3,
+    "2026": 4
+   },
+   "durum": "bekliyor"
+  },
+  "dodge": {
+   "kisi": 13,
+   "ilk": "2017-01-31",
+   "oyun": "CS2",
+   "bicim": [
+    "dodgelayın",
+    "dodgelayan",
+    "dodgelamak"
+   ],
+   "yil": {
+    "2017": 3,
+    "2018": 1,
+    "2020": 1,
+    "2021": 3,
+    "2022": 2,
+    "2023": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "durum": "bekliyor"
+  },
+  "raş": {
+   "kisi": 13,
+   "ilk": "2016-01-27",
+   "oyun": "Rocket League",
+   "bicim": [
+    "raşladım",
+    "raşlamak",
+    "raşlamayın"
+   ],
+   "yil": {
+    "2017": 2,
+    "2018": 5,
+    "2019": 1,
+    "2020": 5,
+    "2021": 1,
+    "2022": 1
+   },
+   "durum": "bekliyor"
+  },
+  "wipe": {
+   "kisi": 13,
+   "ilk": "2017-02-14",
+   "oyun": "Rust",
+   "bicim": [
+    "wipelanıyor",
+    "wipelanmıştır",
+    "wipelanması"
+   ],
+   "yil": {
+    "2017": 6,
+    "2018": 1,
+    "2019": 1,
+    "2020": 3,
+    "2021": 1,
+    "2023": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "durum": "bekliyor"
+  },
+  "counter": {
+   "kisi": 12,
+   "ilk": "2017-07-28",
+   "oyun": "Dota 2",
+   "bicim": [
+    "counterlanması",
+    "counterlayacak",
+    "counterlanıyor"
+   ],
+   "yil": {
+    "2017": 1,
+    "2020": 1,
+    "2022": 1,
+    "2023": 4,
+    "2025": 2,
+    "2026": 3
+   },
+   "durum": "bekliyor"
+  },
+  "eksi": {
+   "kisi": 12,
+   "ilk": "2017-04-10",
+   "oyun": "Paladins",
+   "bicim": [
+    "eksiliyor",
+    "eksileyen",
+    "eksilemek"
+   ],
+   "yil": {
+    "2017": 5,
+    "2018": 1,
+    "2021": 2,
+    "2022": 1,
+    "2025": 1,
+    "2026": 3
+   },
+   "durum": "bekliyor"
+  },
+  "heal": {
+   "kisi": 11,
+   "ilk": "2016-06-29",
+   "oyun": "Dead by Daylight",
+   "bicim": [
+    "heallamak",
+    "heallanıyorlar",
+    "heallayacak"
+   ],
+   "yil": {
+    "2016": 1,
+    "2018": 1,
+    "2020": 2,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 3
+   },
+   "durum": "bekliyor"
+  },
+  "loop": {
+   "kisi": 9,
+   "ilk": "2021-05-27",
+   "oyun": "Dead by Daylight",
+   "bicim": [
+    "looplamak",
+    "loopluyon",
+    "loopladım"
+   ],
+   "yil": {
+    "2021": 1,
+    "2022": 3,
+    "2025": 3,
+    "2026": 2
+   },
+   "durum": "bekliyor"
+  },
+  "trigger": {
+   "kisi": 8,
+   "ilk": "2017-07-19",
+   "oyun": "Rocket League",
+   "bicim": [
+    "triggerlanmak",
+    "triggerlayıp",
+    "triggerlanmalar"
+   ],
+   "yil": {
+    "2017": 1,
+    "2018": 2,
+    "2019": 2,
+    "2020": 1,
+    "2021": 1,
+    "2025": 1
+   },
+   "durum": "bekliyor"
+  },
+  "patch": {
+   "kisi": 8,
+   "ilk": "2016-02-21",
+   "oyun": "CS2",
+   "bicim": [
+    "patchleyip",
+    "patchlemek",
+    "patchlenmesi"
+   ],
+   "yil": {
+    "2016": 2,
+    "2017": 1,
+    "2018": 4,
+    "2023": 1,
+    "2025": 1
+   },
+   "durum": "bekliyor"
+  },
+  "tank": {
+   "kisi": 8,
+   "ilk": "2017-12-02",
+   "oyun": "Mount&Blade Warband",
+   "bicim": [
+    "tanklayın",
+    "tanklıyor",
+    "tanklayacak"
+   ],
+   "yil": {
+    "2017": 1,
+    "2019": 1,
+    "2020": 2,
+    "2023": 3,
+    "2026": 1
+   },
+   "durum": "bekliyor"
+  },
+  "vac": {
+   "kisi": 7,
+   "ilk": "2017-07-12",
+   "oyun": "CS2",
+   "bicim": [
+    "vaclıyor",
+    "vaclandım",
+    "vaclanıyorlar"
+   ],
+   "yil": {
+    "2017": 1,
+    "2018": 2,
+    "2019": 1,
+    "2020": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "durum": "bekliyor"
+  },
+  "takas": {
+   "kisi": 7,
+   "ilk": "2016-02-02",
+   "oyun": "Warframe",
+   "bicim": [
+    "takaslamak",
+    "takaslarsanız",
+    "takaslayın"
+   ],
+   "yil": {
+    "2016": 1,
+    "2017": 1,
+    "2018": 2,
+    "2020": 1,
+    "2025": 2
+   },
+   "durum": "bekliyor"
+  },
+  "flame": {
+   "kisi": 7,
+   "ilk": "2016-01-01",
+   "oyun": "CS2",
+   "bicim": [
+    "flame'leyen",
+    "flameleyenler",
+    "flame'leniyorsunuz"
+   ],
+   "yil": {
+    "2016": 2,
+    "2017": 3,
+    "2018": 1,
+    "2024": 1
+   },
+   "durum": "bekliyor"
+  },
+  "max": {
+   "kisi": 7,
+   "ilk": "2021-10-04",
+   "oyun": "Warframe",
+   "bicim": [
+    "maxlayıp",
+    "maxlayan",
+    "maxladım"
+   ],
+   "yil": {
+    "2021": 1,
+    "2022": 2,
+    "2025": 2,
+    "2026": 2
+   },
+   "durum": "bekliyor"
+  },
+  "reinforce": {
+   "kisi": 7,
+   "ilk": "2018-07-07",
+   "oyun": "R6 Siege",
+   "bicim": [
+    "reinforce'ladığınız",
+    "reinforcelayıp",
+    "reinforceladın"
+   ],
+   "yil": {
+    "2018": 1,
+    "2020": 1,
+    "2021": 3,
+    "2023": 1,
+    "2026": 1
+   },
+   "durum": "bekliyor"
+  },
+  "bait": {
+   "kisi": 6,
+   "ilk": "2020-04-12",
+   "oyun": "CS2",
+   "bicim": [
+    "baitliyor",
+    "baitlemeden",
+    "baitliyorlar"
+   ],
+   "yil": {
+    "2020": 2,
+    "2021": 3,
+    "2025": 1
+   },
+   "durum": "bekliyor"
+  },
+  "stun": {
+   "kisi": 6,
+   "ilk": "2016-06-29",
+   "oyun": "Dead by Daylight",
+   "bicim": [
+    "stunlamak",
+    "stunluyolar",
+    "stunlanıyorum"
+   ],
+   "yil": {
+    "2016": 1,
+    "2017": 1,
+    "2019": 2,
+    "2021": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "durum": "bekliyor"
+  },
+  "save": {
+   "kisi": 6,
+   "ilk": "2015-09-27",
+   "oyun": "Path of Exile",
+   "bicim": [
+    "savelemek",
+    "saveleyen",
+    "savelenmediyse"
+   ],
+   "yil": {
+    "2015": 1,
+    "2016": 2,
+    "2019": 3,
+    "2021": 2
+   },
+   "durum": "bekliyor"
+  },
+  "crash": {
+   "kisi": 6,
+   "ilk": "2014-03-26",
+   "oyun": "CS2",
+   "bicim": [
+    "crashlıyor",
+    "crashlenme",
+    "crashliyor"
+   ],
+   "yil": {
+    "2014": 1,
+    "2017": 1,
+    "2019": 1,
+    "2020": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "durum": "bekliyor"
+  },
+  "bully": {
+   "kisi": 6,
+   "ilk": "2020-05-10",
+   "oyun": "Dead by Daylight",
+   "bicim": [
+    "bullyliyor",
+    "bullyledim",
+    "bullylemiyorsa"
+   ],
+   "yil": {
+    "2020": 1,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1,
+    "2025": 1
+   },
+   "durum": "bekliyor"
+  },
+  "fight": {
+   "kisi": 6,
+   "ilk": "2020-12-21",
+   "oyun": "Apex",
+   "bicim": [
+    "fightliyoz",
+    "fightlayıp",
+    "fightlandı"
+   ],
+   "yil": {
+    "2020": 2,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "durum": "bekliyor"
+  },
+  "yılan": {
+   "kisi": 6,
+   "ilk": "2018-05-27",
+   "oyun": "PUBG",
+   "bicim": [
+    "yılanlayanlara",
+    "yılanlayanlar",
+    "yılanlayan"
+   ],
+   "yil": {
+    "2018": 1,
+    "2019": 1,
+    "2020": 2,
+    "2023": 1,
+    "2025": 1
+   },
+   "durum": "bekliyor"
+  },
+  "stalk": {
+   "kisi": 6,
+   "ilk": "2018-02-02",
+   "oyun": "PUBG",
+   "bicim": [
+    "stalklıyo",
+    "stalklayan",
+    "stalklıyorsunuz"
+   ],
+   "yil": {
+    "2018": 1,
+    "2019": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "durum": "bekliyor"
+  },
+  "peş": {
+   "kisi": 6,
+   "ilk": "2017-07-05",
+   "oyun": "GTA V",
+   "bicim": [
+    "peşliyorlar",
+    "peşledim",
+    "peşlediğimiz"
+   ],
+   "yil": {
+    "2017": 1,
+    "2018": 3,
+    "2020": 1,
+    "2021": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "durum": "bekliyor"
+  },
+  "ifşa": {
+   "kisi": 5,
+   "ilk": "2019-08-04",
+   "oyun": "CS2",
+   "bicim": [
+    "ifşalayan",
+    "ifşalamak",
+    "ifşalıyor"
+   ],
+   "yil": {
+    "2019": 1,
+    "2020": 1,
+    "2023": 1,
+    "2026": 2
+   },
+   "durum": "bekliyor"
+  },
+  "win": {
+   "kisi": 5,
+   "ilk": "2022-01-16",
+   "oyun": "Paladins",
+   "bicim": [
+    "winleyip",
+    "winliyonuz",
+    "winliyor"
+   ],
+   "yil": {
+    "2022": 1,
+    "2023": 2,
+    "2025": 2
+   },
+   "durum": "bekliyor"
+  },
+  "quit": {
+   "kisi": 5,
+   "ilk": "2022-07-01",
+   "oyun": "Destiny 2",
+   "bicim": [
+    "quitledi",
+    "quitleyip",
+    "quitledik"
+   ],
+   "yil": {
+    "2022": 1,
+    "2023": 1,
+    "2025": 3
+   },
+   "durum": "bekliyor"
+  },
+  "limit": {
+   "kisi": 5,
+   "ilk": "2019-01-08",
+   "oyun": "R6 Siege",
+   "bicim": [
+    "limitlemek",
+    "limitlemişler",
+    "limitlendiği"
+   ],
+   "yil": {
+    "2019": 2,
+    "2020": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "durum": "bekliyor"
+  },
+  "slug": {
+   "kisi": 5,
+   "ilk": "2021-02-12",
+   "oyun": "Dead by Daylight",
+   "bicim": [
+    "slugladı",
+    "sluglayıp",
+    "sluglayanından"
+   ],
+   "yil": {
+    "2021": 2,
+    "2026": 3
+   },
+   "durum": "bekliyor"
+  },
+  "chase": {
+   "kisi": 5,
+   "ilk": "2020-09-30",
+   "oyun": "Rocket League",
+   "bicim": [
+    "chaseliyo",
+    "chaselemiyorsun",
+    "chaselemeye"
+   ],
+   "yil": {
+    "2020": 1,
+    "2022": 1,
+    "2025": 1,
+    "2026": 3
+   },
+   "durum": "bekliyor"
+  }
+ },
+ "aday": {}
+}
