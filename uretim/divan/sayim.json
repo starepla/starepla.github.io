@@ -31,7 +31,7 @@
   "trol": {
    "kisi": 770,
    "ilk": "2014-07-17",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "trolleyen",
     "trolleyenler",
@@ -57,7 +57,7 @@
   "report": {
    "kisi": 467,
    "ilk": "2013-12-28",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "reportluyoruz",
     "reportlayın",
@@ -83,7 +83,7 @@
   "kick": {
    "kisi": 266,
    "ilk": "2015-02-17",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "kickliyorlar",
     "kickliyor",
@@ -108,7 +108,7 @@
   "fix": {
    "kisi": 239,
    "ilk": "2015-01-04",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "fixleyin",
     "fixlenmesi",
@@ -133,7 +133,7 @@
   "rush": {
    "kisi": 211,
    "ilk": "2015-05-09",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "rushlayıp",
     "rushlamak",
@@ -158,7 +158,7 @@
   "nerf": {
    "kisi": 145,
    "ilk": "2015-09-17",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "nerfleyin",
     "nerflenmesi",
@@ -281,7 +281,7 @@
   "boost": {
    "kisi": 102,
    "ilk": "2015-01-27",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "boostlanmış",
     "boostluyor",
@@ -405,7 +405,7 @@
   "mute": {
    "kisi": 45,
    "ilk": "2015-08-05",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "muteleyin",
     "muteleyip",
@@ -430,7 +430,7 @@
   "zorba": {
    "kisi": 43,
    "ilk": "2023-05-21",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "zorbalıyor",
     "zorbalanıyorsunuz",
@@ -601,7 +601,7 @@
   "push": {
    "kisi": 22,
    "ilk": "2017-09-28",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "pushlayan",
     "pushlayıp",
@@ -623,7 +623,7 @@
   "edit": {
    "kisi": 20,
    "ilk": "2015-02-05",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "editliyorum",
     "editleyeceğim",
@@ -666,7 +666,7 @@
   "block": {
    "kisi": 19,
    "ilk": "2017-10-11",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "blockluyor",
     "blocklayıp",
@@ -750,7 +750,7 @@
   "dodge": {
    "kisi": 13,
    "ilk": "2017-01-31",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "dodgelayın",
     "dodgelayan",
@@ -906,7 +906,7 @@
   "patch": {
    "kisi": 8,
    "ilk": "2016-02-21",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "patchleyip",
     "patchlemek",
@@ -942,7 +942,7 @@
   "vac": {
    "kisi": 7,
    "ilk": "2017-07-12",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "vaclıyor",
     "vaclandım",
@@ -979,7 +979,7 @@
   "flame": {
    "kisi": 7,
    "ilk": "2016-01-01",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "flame'leyen",
     "flameleyenler",
@@ -1031,7 +1031,7 @@
   "bait": {
    "kisi": 6,
    "ilk": "2020-04-12",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "baitliyor",
     "baitlemeden",
@@ -1083,7 +1083,7 @@
   "crash": {
    "kisi": 6,
    "ilk": "2014-03-26",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "crashlıyor",
     "crashlenme",
@@ -1193,7 +1193,7 @@
   "ifşa": {
    "kisi": 5,
    "ilk": "2019-08-04",
-   "oyun": "CS2",
+   "oyun": "CS:GO / CS2",
    "bicim": [
     "ifşalayan",
     "ifşalamak",

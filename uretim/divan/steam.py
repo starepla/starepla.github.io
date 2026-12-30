@@ -8,7 +8,7 @@ def al(app,cursor='*',**k):
         if r.status_code==200: return r.json()['response']
         time.sleep(5*(i+1))
     raise SystemExit(f'{r.status_code}')
-OYUN={570:'Dota 2',730:'CS2',578080:'PUBG',252490:'Rust',1172470:'Apex',271590:'GTA V',359550:'R6 Siege',381210:'Dead by Daylight',2357570:'Overwatch',2767030:'Marvel Rivals',230410:'Warframe',444090:'Paladins',386360:'Smite',252950:'Rocket League',1085660:'Destiny 2',582660:'Black Desert',306130:'ESO',1599340:'Lost Ark',238960:'Path of Exile',48700:'Mount&Blade Warband'}
+OYUN={570:'Dota 2',730:'CS:GO / CS2',578080:'PUBG',252490:'Rust',1172470:'Apex',271590:'GTA V',359550:'R6 Siege',381210:'Dead by Daylight',2357570:'Overwatch',2767030:'Marvel Rivals',230410:'Warframe',444090:'Paladins',386360:'Smite',252950:'Rocket League',1085660:'Destiny 2',582660:'Black Desert',306130:'ESO',1599340:'Lost Ark',238960:'Path of Exile',48700:'Mount&Blade Warband'}
 if __name__=='__main__':
     t=0
     for a,n in OYUN.items():
